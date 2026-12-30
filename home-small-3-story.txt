@@ -1,0 +1,630 @@
+Attributes: Application, 0x11c758140, pid: 25861, label: 'Morning Page'
+Element subtree:
+ →Application, 0x11c758140, pid: 25861, label: 'Morning Page'
+    Window (Main), 0x11c758000, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x11c758280, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x11c7583c0, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x11c758500, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x11c758640, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x11c758780, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x11c7588c0, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x11c758a00, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x11c758b40, {{0.0, 0.0}, {804.0, 1748.0}}
+                      Other, 0x11c758c80, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x11c758dc0, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x11c758f00, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x11c759040, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x11c759180, {{0.0, 0.0}, {402.0, 874.0}}
+                                Other, 0x11c7592c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x11c759400, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'BrowserView?IsPageLoaded=true&WebViewProcessID=26029'
+                                    Other, 0x11c759540, {{0.0, 62.0}, {402.0, 54.0}}, identifier: 'TopBrowserBar'
+                                      Button, 0x11c759680, {{16.0, 65.0}, {44.0, 44.0}}, identifier: 'Close', label: 'Close'
+                                      Button, 0x11c7597c0, {{26.0, 65.0}, {350.0, 44.0}}, identifier: 'URL', label: 'Address', value: ‎fredgao.com
+                                        Other, 0x11c759900, {{150.3, 74.7}, {101.3, 20.3}}, identifier: 'URL', label: 'Address', value: ‎fredgao.com
+                                        Button, 0x11c759a40, {{342.0, 65.0}, {44.0, 44.0}}, identifier: 'MoreMenuButton', label: 'Page Menu'
+                                    Other, 0x11c759b80, {{0.0, 0.0}, {402.0, 874.0}}
+                                      Other, 0x11c759cc0, {{0.0, 0.0}, {402.0, 874.0}}
+                                        WebView, 0x11c759e00, {{0.0, 0.0}, {402.0, 874.0}}
+                                          WebView, 0x11c759f40, {{0.0, 0.0}, {402.0, 874.0}}
+                                            Other, 0x11c75a080, {{0.0, 0.0}, {402.0, 116.0}}
+                                            Other, 0x11c75a1c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                              Other, 0x11c75a300, {{0.0, 0.0}, {402.0, 156.0}}
+                                              Other, 0x11c75a440, {{0.0, 758.0}, {402.0, 116.0}}
+                                            WebView, 0x11c75a580, {{0.0, 0.0}, {402.0, 874.0}}
+                                              Other, 0x11c75a6c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                                Other, 0x11c75a800, {{0.0, 0.0}, {402.0, 874.0}}
+                                                  Other, 0x11c75a940, {{0.0, 116.0}, {402.0, 874.0}}
+                                                    Other, 0x11c75aa80, {{0.0, 116.0}, {402.0, 18841.0}}, label: 'Inside the Mind of a DeepSeek Engineer - by Fred Gao', Focused
+                                                      Other, 0x11c75abc0, {{0.0, 116.0}, {402.0, 10.0}}, Focused
+                                                        Other, 0x11c75ad00, {{0.0, 0.0}, {0.0, 0.0}}, Focused
+                                                          Other, 0x11c75ae40, {{0.0, 116.0}, {1.0, 1.0}}, Focused
+                                                      Other, 0x11c75af80, {{0.0, 116.0}, {402.0, 151.0}}, label: 'navigation', Focused
+                                                        Link, 0x11c75b0c0, {{16.0, 144.0}, {32.0, 32.0}}, label: 'Inside China', Focused
+                                                          Image, 0x11c75b200, {{16.0, 144.0}, {32.0, 32.0}}, label: 'Inside China', Focused
+                                                        Other, 0x11c75b340, {{56.0, 148.0}, {132.0, 24.0}}, label: 'section header', Focused
+                                                          Link, 0x11c75b480, {{56.0, 147.0}, {109.0, 25.0}}, label: 'Inside China', Focused
+                                                            StaticText, 0x11c75b5c0, {{56.0, 147.0}, {109.0, 25.0}}, label: 'Inside China', value: Inside China, Focused
+                                                        Other, 0x11c75b700, {{195.0, 144.0}, {160.0, 32.0}}, Focused
+                                                          Button, 0x11c75b840, {{195.0, 144.0}, {87.0, 32.0}}, label: 'Subscribe', Focused
+                                                          Link, 0x11c75b980, {{299.0, 151.0}, {45.0, 18.0}}, label: 'Sign in', Focused
+                                                            StaticText, 0x11c75bac0, {{299.0, 151.0}, {45.0, 18.0}}, label: 'Sign in', value: Sign in, Focused
+                                                        Button, 0x11c75bc00, {{362.0, 140.0}, {32.0, 40.0}}, label: 'Open menu', Focused
+                                                        Other, 0x11c75bd40, {{16.0, 205.0}, {604.0, 62.0}}, Focused
+                                                          Link, 0x11c75be80, {{16.0, 225.0}, {48.0, 22.0}}, label: 'HOME', Focused
+                                                            StaticText, 0x11c740b40, {{16.0, 225.0}, {48.0, 22.0}}, label: 'HOME', value: HOME, Focused
+                                                          Link, 0x11c741680, {{87.0, 225.0}, {75.0, 22.0}}, label: 'PODCAST', Focused
+                                                            StaticText, 0x11c7426c0, {{87.0, 225.0}, {75.0, 22.0}}, label: 'PODCAST', value: PODCAST, Focused
+                                                          Link, 0x11c7430c0, {{185.0, 225.0}, {53.0, 22.0}}, label: 'NOTES', Focused
+                                                            StaticText, 0x11c743200, {{185.0, 225.0}, {53.0, 22.0}}, label: 'NOTES', value: NOTES, Focused
+                                                          Link, 0x11c742d00, {{261.0, 225.0}, {45.0, 22.0}}, label: 'CHAT', Focused
+                                                            StaticText, 0x11c743980, {{261.0, 225.0}, {45.0, 22.0}}, label: 'CHAT', value: CHAT, Focused
+                                                          Link, 0x11c743340, {{329.0, 225.0}, {72.0, 22.0}}, label: 'ARCHIVE', Focused
+                                                            StaticText, 0x11c743700, {{329.0, 225.0}, {72.0, 22.0}}, label: 'ARCHIVE', value: ARCHIVE, Focused
+                                                          Link, 0x11c742f80, {{424.0, 225.0}, {117.0, 22.0}}, label: 'LEADERBOARD', Focused
+                                                            StaticText, 0x11c741900, {{424.0, 225.0}, {117.0, 22.0}}, label: 'LEADERBOARD', value: LEADERBOARD, Focused
+                                                          Link, 0x11c7435c0, {{564.0, 225.0}, {56.0, 22.0}}, label: 'ABOUT', Focused
+                                                            StaticText, 0x11c741a40, {{564.0, 225.0}, {56.0, 22.0}}, label: 'ABOUT', value: ABOUT, Focused
+                                                          Button, 0x11c741b80, {{338.0, 205.0}, {64.0, 62.0}}, label: 'Scroll navigation right', Focused
+                                                      Other, 0x11c741400, {{0.0, 279.0}, {402.0, 18190.0}}, label: 'Post, main', Focused
+                                                        Other, 0x11c742e40, {{16.0, 279.0}, {375.0, 16021.0}}, Focused
+                                                          Button, 0x11c741540, {{16.0, 279.0}, {370.0, 48.0}}, label: 'Read distraction-free on Substack', Focused
+                                                          Other, 0x11c73fac0, {{16.0, 327.0}, {375.0, 15973.0}}, label: 'Inside the Mind of a DeepSeek Engineer, article', Focused
+                                                            Other, 0x11c73f980, {{29.0, 1398.0}, {344.0, 555.0}}, Focused
+                                                              Other, 0x11c73f840, {{29.0, 1398.0}, {344.0, 555.0}}, label: 'Subscribe modal, web dialog', Focused
+                                                                Button, 0x11c73f700, {{328.0, 1411.0}, {32.0, 32.0}}, label: 'close', Focused
+                                                                Other, 0x11c73f480, {{169.0, 1419.0}, {64.0, 64.0}}, Focused
+                                                                  Image, 0x11c73ed00, {{169.0, 1419.0}, {64.0, 64.0}}, label: 'User's avatar', Focused
+                                                                Other, 0x11c73d680, {{71.0, 1503.0}, {259.0, 24.0}}, Focused
+                                                                  StaticText, 0x11c73fd40, {{71.0, 1504.0}, {260.0, 22.0}}, label: 'Discover more from Inside China', value: Discover more from..., Focused
+                                                                StaticText, 0x11c73fc00, {{56.0, 1531.0}, {290.0, 40.0}}, label: 'A newsletter about Chinese politics, youth culture, economy, and society', value: A newsletter about..., Focused
+                                                                Other, 0x11c73f340, {{130.0, 1575.0}, {142.0, 44.0}}, Focused
+                                                                  StaticText, 0x11c73fe80, {{130.0, 1576.0}, {142.0, 18.0}}, label: 'Over 7,000 subscribers', value: Over 7,000 subscri..., Focused
+                                                                Other, 0x11c73f0c0, {{50.0, 1639.0}, {302.0, 240.0}}, label: 'form', Focused
+                                                                  TextField, 0x11c73f200, {{50.0, 1639.0}, {302.0, 40.0}}, label: 'Email', placeholderValue: 'Enter your email...', value: Enter your email..., Focused
+                                                                  Button, 0x11c73ee40, {{50.0, 1687.0}, {302.0, 40.0}}, label: 'Subscribe', Focused
+                                                                  Other, 0x11c73ef80, {{50.0, 1744.0}, {131.0, 2.0}}, Focused
+                                                                  Other, 0x11c745a40, {{192.0, 1735.0}, {18.0, 20.0}}, Focused
+                                                                    StaticText, 0x11c745b80, {{192.0, 1738.0}, {18.0, 14.0}}, label: 'OR', value: OR, Focused
+                                                                  Other, 0x11c746e40, {{221.0, 1744.0}, {131.0, 2.0}}, Focused
+                                                                  Button, 0x11c745cc0, {{50.0, 1763.0}, {302.0, 40.0}}, label: 'Subscribe with Substack', Focused
+                                                                  Other, 0x11c745e00, {{50.0, 1811.0}, {302.0, 10.0}}, Focused
+                                                                  Other, 0x11c745f40, {{50.0, 1819.0}, {302.0, 60.0}}, Focused
+                                                                    Other, 0x11c746d00, {{50.0, 1819.0}, {302.0, 60.0}}, Focused
+                                                                      StaticText, 0x11c746080, {{51.0, 1820.0}, {247.0, 18.0}}, label: 'By subscribing, you agree to Substack's', value: By subscribing, yo..., Focused
+                                                                      Link, 0x11c746a80, {{55.0, 1820.0}, {296.0, 38.0}}, label: 'Terms of Use', Focused
+                                                                        StaticText, 0x11c746bc0, {{55.0, 1820.0}, {296.0, 38.0}}, label: 'Terms of Use', value: Terms of Use, Focused
+                                                                      StaticText, 0x11c7457c0, {{78.0, 1840.0}, {136.0, 18.0}}, label: ', and acknowledge its', value: , and acknowledge ..., Focused
+                                                                      Link, 0x11c7466c0, {{122.0, 1840.0}, {225.0, 38.0}}, label: 'Information Collection Notice', Focused
+                                                                        StaticText, 0x11c7470c0, {{122.0, 1840.0}, {225.0, 38.0}}, label: 'Information Collection Notice', value: Information Collec..., Focused
+                                                                      StaticText, 0x11c747200, {{165.0, 1860.0}, {27.0, 18.0}}, label: 'and', value: and , Focused
+                                                                      Link, 0x11c747340, {{191.0, 1860.0}, {85.0, 18.0}}, label: 'Privacy Policy', Focused
+                                                                        StaticText, 0x11c746580, {{191.0, 1860.0}, {85.0, 18.0}}, label: 'Privacy Policy', value: Privacy Policy, Focused
+                                                                      StaticText, 0x11c747480, {{275.0, 1860.0}, {5.0, 18.0}}, label: '.', value: ., Focused
+                                                                StaticText, 0x11c747ac0, {{101.0, 1917.0}, {159.0, 18.0}}, label: 'Already have an account?', value: Already have an ac..., Focused
+                                                                Link, 0x11c747e80, {{259.0, 1917.0}, {42.0, 18.0}}, label: 'Sign in', Focused
+                                                                  StaticText, 0x11c747d40, {{259.0, 1917.0}, {42.0, 18.0}}, label: 'Sign in', value: Sign in, Focused
+                                                            Other, 0x11c7475c0, {{16.0, 327.0}, {370.0, 416.0}}, label: 'section header', Focused
+                                                              Other, 0x11c744a00, {{16.0, 364.0}, {370.0, 85.0}}, label: 'Inside the Mind of a DeepSeek Engineer', value: 1, Focused
+                                                                StaticText, 0x11c745540, {{47.0, 364.0}, {308.0, 85.0}}, label: 'Inside the Mind of a DeepSeek Engineer', value: Inside the Mind of..., Focused
+                                                              Other, 0x11c745180, {{16.0, 468.0}, {370.0, 145.0}}, Focused
+                                                                StaticText, 0x11c746800, {{23.0, 468.0}, {356.0, 145.0}}, label: 'In a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age', value: In a newly publish..., Focused
+                                                              Link, 0x11c746300, {{100.0, 634.0}, {29.0, 29.0}}, label: 'View Fred Gao's profile', Focused
+                                                                Link, 0x11c747700, {{100.0, 634.0}, {29.0, 29.0}}, label: 'View Fred Gao's profile', Focused
+                                                                  Link, 0x11c747980, {{100.0, 634.0}, {29.0, 29.0}}, label: 'View Fred Gao's profile', Focused
+                                                                    Image, 0x11c747c00, {{100.0, 634.0}, {29.0, 29.0}}, label: 'View Fred Gao's profile', Focused
+                                                              Other, 0x11c747840, {{140.0, 638.0}, {77.0, 21.0}}, Focused
+                                                                Link, 0x11c746940, {{140.0, 639.0}, {77.0, 19.0}}, label: 'FRED GAO', Focused
+                                                                  StaticText, 0x11c746f80, {{140.0, 639.0}, {77.0, 19.0}}, label: 'FRED GAO', value: FRED GAO, Focused
+                                                              Other, 0x11c745900, {{232.0, 636.0}, {70.0, 24.0}}, Focused
+                                                                StaticText, 0x11c75c000, {{232.0, 638.0}, {70.0, 21.0}}, label: 'DEC 28', value: DEC 28, Focused
+                                                              Link, 0x11c75c140, {{191.0, 693.0}, {40.0, 18.0}}, label: 'Listen to this post in the app', Focused
+                                                                StaticText, 0x11c75c280, {{191.0, 693.0}, {40.0, 18.0}}, label: 'Listen to this post in the app', value: Listen, Focused
+                                                            Other, 0x11c75c3c0, {{16.0, 327.0}, {375.0, 10.0}}, Focused
+                                                            Other, 0x11c75c500, {{16.0, 742.0}, {370.0, 231.0}}, Focused
+                                                              StaticText, 0x11c75c640, {{62.0, 742.0}, {322.0, 58.0}}, label: 'Today, I came across a year-end reflection by', value: Today, I came acro..., Focused
+                                                              Link, 0x11c75c780, {{85.0, 770.0}, {168.0, 30.0}}, label: 'Liu Shengyu (刘胜与)', Focused
+                                                                StaticText, 0x11c75c8c0, {{85.0, 770.0}, {168.0, 30.0}}, label: 'Liu Shengyu (刘胜与)', value: Liu Shengyu (刘胜与), Focused
+                                                              StaticText, 0x11c75ca00, {{16.0, 770.0}, {370.0, 203.0}}, label: ', a researcher at DeepSeek specializing in kernel development and optimization. I thought it would be worth sharing with readers as a window into how a Chinese AI engineer sees the debate over open- versus closed-source models, the China-US AI race, and his own place in it all.', value: , a researcher at ..., Focused
+                                                            Other, 0x11c75cb40, {{16.0, 992.0}, {370.0, 145.0}}, Focused
+                                                              StaticText, 0x11c75cc80, {{16.0, 992.0}, {363.0, 145.0}}, label: 'Liu is the former captain of Peking University’s Weiming Supercomputing Team. He joined DeepSeek in April 2025 and was responsible for delivering the primary attention kernel for DeepSeek V4.1.', value: Liu is the former ..., Focused
+                                                            Other, 0x11c75cdc0, {{16.0, 1156.0}, {370.0, 260.0}}, Focused
+                                                              StaticText, 0x11c75cf00, {{16.0, 1156.0}, {335.0, 59.0}}, label: 'In September, Liu published a widely read essay titled', value: In September, Liu ..., Focused
+                                                              Link, 0x11c75d040, {{108.0, 1185.0}, {276.0, 30.0}}, label: 'I Had to Bury My Talent in Yesterday', Focused
+                                                                StaticText, 0x11c75d180, {{108.0, 1185.0}, {276.0, 30.0}}, label: 'I Had to Bury My Talent in Yesterday', value: I Had to Bury My T..., Focused
+                                                              Link, 0x11c75d2c0, {{16.0, 1156.0}, {370.0, 10.0}}, Focused
+                                                              StaticText, 0x11c75d400, {{16.0, 1214.0}, {359.0, 202.0}}, label: '(《我不得不把才华埋葬在昨天》). Alongside his anxieties about the pace of AI development, he warned that a technological monopoly held by closed-source AI companies could usher in a dystopian society reminiscent of Cyberpunk 2077. He reserved some particularly harsh words for Anthropic:', value: (《我不得不把才华埋葬在昨天》). ..., Focused
+                                                            Other, 0x11c75d540, {{40.0, 1435.0}, {346.0, 145.0}}, Focused
+                                                              StaticText, 0x11c75d680, {{40.0, 1435.0}, {345.0, 145.0}}, label: 'To put it a little dramatically, the prospect of Anthropic possessing the most advanced AI, or AGI, is no less alarming than that of Hitler acquiring atomic bomb technology before the Allies.', value: To put it a little..., Focused
+                                                            Other, 0x11c75d7c0, {{16.0, 1599.0}, {370.0, 174.0}}, Focused
+                                                              StaticText, 0x11c75d900, {{16.0, 1599.0}, {370.0, 174.0}}, label: 'In the essay below, Liu reflects further on how AI might reshape human society, what he calls the “Big Sleep Theory,” and why he has chosen to stay at DeepSeek even as the technology he is helping build steadily renders his own expertise obsolete.', value: In the essay below..., Focused
+                                                            Other, 0x11c75da40, {{16.0, 1792.0}, {370.0, 87.0}}, Focused
+                                                              StaticText, 0x11c75db80, {{16.0, 1792.0}, {362.0, 87.0}}, label: 'What I particularly love about Liu’s writing is his optimistic spirit. It reminds me of a couplet by the Tang dynasty poet Liu Yuxi:', value: What I particularl..., Focused
+                                                            Other, 0x11c75dcc0, {{40.0, 1898.0}, {346.0, 117.0}}, Focused
+                                                              StaticText, 0x11c75de00, {{40.0, 1898.0}, {305.0, 59.0}}, label: 'A thousand sails glide past the sunken ship;', value: A thousand sails g..., Focused
+                                                              StaticText, 0x11c75df40, {{40.0, 1956.0}, {336.0, 59.0}}, label: 'Before the ailing tree, ten thousand others burst into spring.', value: Before the ailing ..., Focused
+                                                            Other, 0x11c75e080, {{40.0, 2034.0}, {346.0, 30.0}}, Focused
+                                                              StaticText, 0x11c75e1c0, {{40.0, 2033.0}, {270.0, 30.0}}, label: '沉舟侧畔千帆过，病树前头万木春', value: 沉舟侧畔千帆过，病树前头万木春, Focused
+                                                            Other, 0x11c75e300, {{16.0, 2082.0}, {370.0, 30.0}}, Focused
+                                                              StaticText, 0x11c75e440, {{16.0, 2082.0}, {202.0, 30.0}}, label: 'Or, as Liu himself puts it:', value: Or, as Liu himself..., Focused
+                                                            Other, 0x11c75e580, {{40.0, 2131.0}, {346.0, 116.0}}, Focused
+                                                              StaticText, 0x11c75e6c0, {{40.0, 2131.0}, {329.0, 116.0}}, label: 'After all, better to stage a revolution against myself than to let someone across the Pacific bury me. We must strive to grow stronger ourselves.', value: After all, better ..., Focused
+                                                            Other, 0x11c75e800, {{40.0, 2266.0}, {346.0, 88.0}}, Focused
+                                                              StaticText, 0x11c75e940, {{40.0, 2266.0}, {328.0, 88.0}}, label: 'Of course, I’d rather not be overthrown. But if I must be overthrown, I’d like to be the one who overthrows me.', value: Of course, I’d rat..., Focused
+                                                            Other, 0x11c75ea80, {{16.0, 2373.0}, {370.0, 174.0}}, Focused
+                                                              StaticText, 0x11c75ebc0, {{16.0, 2373.0}, {354.0, 174.0}}, label: 'I was also struck by his response to the “Big Sleep Theory” (大睡理论) — the increasingly popular idea that, given how quickly AI is advancing, you might as well get some sleep, take care of yourself, and wait for a more capable model to come along.', value: I was also struck ..., Focused
+                                                            Other, 0x11c75ed00, {{16.0, 2566.0}, {370.0, 116.0}}, Focused
+                                                              StaticText, 0x11c75ee40, {{16.0, 2565.0}, {368.0, 117.0}}, label: 'Liu knows that future models will soon render much of his current work pointless. The catch is that if he stops doing that work today, those future models may never arrive.', value: Liu knows that fut..., Focused
+                                                            Other, 0x11c75ef80, {{16.0, 2701.0}, {370.0, 174.0}}, Focused
+                                                              StaticText, 0x11c75f0c0, {{16.0, 2701.0}, {367.0, 174.0}}, label: 'He also believes that recursive self-improvement (RSI) will gradually remove humans from the AI development process altogether. “Wherever a human remains in the loop,” he writes, “that is where the bottleneck in the speed of evolution will be.”', value: He also believes t..., Focused
+                                                            Other, 0x11c75f200, {{16.0, 2893.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c75f340, {{16.0, 2893.0}, {358.0, 59.0}}, label: 'So why stay at DeepSeek and work so hard to make himself obsolete?', value: So why stay at Dee..., Focused
+                                                            Other, 0x11c75f480, {{40.0, 2971.0}, {346.0, 116.0}}, Focused
+                                                              StaticText, 0x11c75f5c0, {{40.0, 2971.0}, {335.0, 116.0}}, label: 'I hope that the continued improvement of AI models will translate into real improvements in ordinary people’s quality of life.', value: I hope that the co..., Focused
+                                                            Other, 0x11c75f700, {{40.0, 3106.0}, {346.0, 117.0}}, Focused
+                                                              StaticText, 0x11c75f840, {{40.0, 3106.0}, {345.0, 117.0}}, label: 'That is also why I have chosen to stay at DeepSeek. Of all the companies out there, I feel that DeepSeek’s ideals come closest to this wish of mine.', value: That is also why I..., Focused
+                                                            Other, 0x11c75f980, {{16.0, 3241.0}, {370.0, 174.0}}, Focused
+                                                              StaticText, 0x11c75fac0, {{16.0, 3241.0}, {364.0, 174.0}}, label: 'My reading is that he sees far greater promise for human progress in open-source models than in those developed by companies that may harbor ambitions of “deciding the fate of all humanity.” (Yes, I’m looking at you, Anthropic.)', value: My reading is that..., Focused
+                                                            Other, 0x11c75fc00, {{16.0, 3434.0}, {370.0, 174.0}}, Focused
+                                                              StaticText, 0x11c75fd40, {{16.0, 3434.0}, {367.0, 174.0}}, label: 'For my part, I think the US-China AI race is fundamentally a long game. Any attempt by either side to contain the other will only strengthen the latter’s resolve to become technologically self-reliant, unavoidably accelerating the very progress it seeks to slow.', value: For my part, I thi..., Focused
+                                                            Other, 0x11c75fe80, {{16.0, 3627.0}, {370.0, 318.0}}, Focused
+                                                              StaticText, 0x11c764000, {{16.0, 3627.0}, {370.0, 318.0}}, label: 'What worries me more is the mutual distrust that such efforts breed. It reminds me of the classic security dilemma that fueled the Cold War nuclear arms race, in which measures taken by one side to make itself more secure ultimately left both sides feeling less secure. I suspect some US AI companies are pushing us toward a similar dynamic in AI, one that could ultimately destabilize bilaterial relations and make any deceleration in AI virtually impossible.', value: What worries me mo..., Focused
+                                                            Other, 0x11c764140, {{16.0, 3964.0}, {370.0, 58.0}}, Focused
+                                                              StaticText, 0x11c764280, {{16.0, 3964.0}, {332.0, 58.0}}, label: 'Below is the English version of his essay I made with the help of AI:', value: Below is the Engli..., Focused
+                                                            Other, 0x11c7643c0, {{16.0, 4041.0}, {370.0, 41.0}}, label: 'form', Focused
+                                                              TextField, 0x11c764500, {{16.0, 4041.0}, {262.0, 41.0}}, label: 'Email', placeholderValue: 'Type your email...', value: Type your email..., Focused
+                                                              Button, 0x11c764640, {{277.0, 4041.0}, {110.0, 41.0}}, label: 'Subscribe', Focused, Disabled
+                                                              Other, 0x11c764780, {{16.0, 4041.0}, {370.0, 10.0}}, Focused
+                                                            Other, 0x11c7648c0, {{16.0, 4041.0}, {370.0, 10.0}}, Focused
+                                                            Other, 0x11c764a00, {{16.0, 4113.0}, {370.0, 2.0}}, label: 'separator', Focused, Disabled
+                                                            Other, 0x11c764b40, {{16.0, 4146.0}, {370.0, 59.0}}, Focused
+                                                              Link, 0x11c764c80, {{16.0, 4146.0}, {330.0, 59.0}}, label: 'My 2026 Year in Review — On This Vast Open Field, in the Tides of the Age', Focused
+                                                                StaticText, 0x11c764dc0, {{16.0, 4146.0}, {330.0, 59.0}}, label: 'My 2026 Year in Review — On This Vast Open Field, in the Tides of the Age', value: My 2026 Year in Re..., Focused
+                                                            Other, 0x11c764f00, {{16.0, 4224.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c765040, {{16.0, 4224.0}, {337.0, 59.0}}, label: 'Time really does fly. In the blink of an eye, 2026 is drawing to a close.', value: Time really does f..., Focused
+                                                            Other, 0x11c765180, {{16.0, 4302.0}, {374.0, 145.0}}, Focused
+                                                              StaticText, 0x11c7652c0, {{16.0, 4301.0}, {374.0, 146.0}}, label: 'I have a little tradition. At the end of each year, I pick one song from among my favorites whose lyrics and atmosphere best capture what I’ve been through that year, and give it the title of my “Song of the Year.”', value: I have a little tr..., Focused
+                                                            Other, 0x11c765400, {{16.0, 4466.0}, {370.0, 749.0}}, Focused
+                                                              StaticText, 0x11c765540, {{16.0, 4465.0}, {370.0, 750.0}}, label: 'In 2023, I chose Dual Ego from Honkai Impact 3rd, in remembrance of how I rescued my emotional self from the brink of oblivion and allowed it to be reborn. In 2024, I chose Yuezheng Ling’s Flower (《花》) to celebrate how, having regained my capacity to feel and settled on the principle of “never forgetting to savor the beauty of the present while laying the groundwork for the future,” my life gradually blossomed from the monochrome of my freshman and sophomore years into a world of vibrant colors, and I finally began to have a life of my own. In 2025, I chose Huantuan’s World’s End!! The March!! Goes On!!! (《世末!!步伐!!不停息!!!》) to capture my state of mind during those intensely stressful months of running “four tracks in parallel” — coursework, an internship, my undergraduate thesis, and an industry-sponsored research project. I would gaze at the faint light on the distant horizon and quietly remind myself that one day, all of this would come to an end. Come the summer of 2025, I would surely graduate without a hitch and make my way to Hangzhou, where my own “little miracle of summer” would be waiting for me.', value: In 2023, I chose D..., Focused
+                                                            Other, 0x11c765680, {{16.0, 5234.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c7657c0, {{16.0, 5234.0}, {354.0, 59.0}}, label: 'These songs differed wildly in style, but they all shared a sense of hope and optimism.', value: These songs differ..., Focused
+                                                            Other, 0x11c765900, {{16.0, 5312.0}, {370.0, 347.0}}, Focused
+                                                              StaticText, 0x11c765a40, {{16.0, 5312.0}, {370.0, 347.0}}, label: 'This year, as the tsunami of AI gradually engulfs more and more fields, including my own line of work — writing and optimizing kernels — as my job at the company increasingly begins to feel like digging my own grave, as intelligence grows ever cheaper, and as we all ponder what the societies, modes of production, and systems of distribution of the future might look like, I imagine that those of us living through this era, myself included, feel some mixture of uncertainty, loss, and helplessness.', value: This year, as the ..., Focused
+                                                            Other, 0x11c765b80, {{16.0, 5677.0}, {371.0, 433.0}}, Focused
+                                                              StaticText, 0x11c765cc0, {{16.0, 5677.0}, {371.0, 433.0}}, label: 'During the first half of the year, I had reached what was very nearly the pinnacle of my craft as a kernel developer. While overseeing the company’s Core Attention kernels on NVIDIA platforms, I had also managed to push tensor unit utilization in the Attention kernel I wrote for Huawei platforms to an almost unimaginable height — over 98%. Back then, I felt invincible. There wasn’t a kernel in the world I couldn’t write. It was as though I were standing inside a wooden cabin, looking out through the window at a vast expanse of farmland, heavy with golden wheat, stretching as far as the eye could see, mine to harvest to my heart’s content.', value: During the first h..., Focused
+                                                            Other, 0x11c765e00, {{16.0, 6129.0}, {370.0, 203.0}}, Focused
+                                                              StaticText, 0x11c765f40, {{16.0, 6129.0}, {368.0, 203.0}}, label: 'Then, in the second half of the year, the AI tsunami struck. At first, AI gradually took over the peripheral tasks of kernel development. Then, little by little, it began to make its way into the very heart of the craft — the design and implementation of kernels themselves.', value: Then, in the secon..., Focused
+                                                            Other, 0x11c766080, {{16.0, 6351.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c7661c0, {{16.0, 6351.0}, {369.0, 59.0}}, label: 'How the world changes. “Some deserts on this planet were oceans once.”', value: How the world chan..., Focused
+                                                            Other, 0x11c766300, {{16.0, 6429.0}, {370.0, 289.0}}, Focused
+                                                              StaticText, 0x11c766440, {{16.0, 6428.0}, {361.0, 290.0}}, label: 'The tranquil plains were slowly swallowed by unfathomably deep waters. Towering waves rose from the tide, engulfing the wheat fields and surging over the cabin. My little wooden cabin is still standing, barely, but it has long since slipped beneath the surface of the sea. There it lies, buried in the ocean floor's sediment, along with all my skills and memories of optimizing kernels by hand in the pre-AI era.', value: The tranquil plain..., Focused
+                                                            Other, 0x11c766580, {{16.0, 6737.0}, {370.0, 58.0}}, Focused
+                                                              StaticText, 0x11c7666c0, {{16.0, 6736.0}, {365.0, 59.0}}, label: 'My blade may still be as sharp as ever, but no one in this age uses blades anymore.', value: My blade may still..., Focused
+                                                            Other, 0x11c766800, {{16.0, 6814.0}, {370.0, 116.0}}, Focused
+                                                              StaticText, 0x11c766940, {{16.0, 6814.0}, {365.0, 116.0}}, label: 'And so, this year, I have chosen two Songs of the Year — COP’s Shattered Dreams (《碎梦》) and Cumulonimbus at World’s End (《世末积雨云》).', value: And so, this year,..., Focused
+                                                            Other, 0x11c766a80, {{40.0, 6949.0}, {346.0, 203.0}}, Focused
+                                                              StaticText, 0x11c766bc0, {{40.0, 6949.0}, {325.0, 59.0}}, label: 'I can no longer tell where my warm tears end and the rain begins.', value: I can no longer te..., Focused
+                                                              StaticText, 0x11c766d00, {{40.0, 7007.0}, {294.0, 59.0}}, label: 'Standing just one step away from the collapse,', value: Standing just one ..., Focused
+                                                              StaticText, 0x11c766e40, {{40.0, 7064.0}, {346.0, 59.0}}, label: 'Only then do I realize that the one I pushed away with my own hands', value: Only then do I rea..., Focused
+                                                              StaticText, 0x11c766f80, {{40.0, 7122.0}, {248.0, 30.0}}, label: 'Was once right here beside me.', value: Was once right her..., Focused
+                                                            Other, 0x11c7670c0, {{16.0, 7171.0}, {370.0, 231.0}}, Focused
+                                                              StaticText, 0x11c767200, {{16.0, 7171.0}, {366.0, 231.0}}, label: 'With Shattered Dreams, I try to describe how, despite knowing full well that I am hastening the day I lose my job, I am still doing everything I can to teach models how to write kernels, all in the hope of narrowing the gap between Chinese models and the world’s best. I review agent trajectories, generate training data, refine skills, and provide feedback.', value: With Shattered Dre..., Focused
+                                                            Other, 0x11c767340, {{40.0, 7421.0}, {346.0, 117.0}}, Focused
+                                                              StaticText, 0x11c767480, {{40.0, 7421.0}, {343.0, 59.0}}, label: 'The spring silkworm spins its silk until the day it dies,', value: The spring silkwor..., Focused
+                                                              StaticText, 0x11c7675c0, {{40.0, 7479.0}, {308.0, 59.0}}, label: 'The candle’s tears run dry only when it burns to ash.', value: The candle’s tears..., Focused
+                                                            Other, 0x11c767700, {{16.0, 7556.0}, {370.0, 203.0}}, Focused
+                                                              StaticText, 0x11c767840, {{16.0, 7556.0}, {369.0, 203.0}}, label: 'I am pouring everything I have learned in my life into DeepSeek’s models, substantially improving their capabilities in AI infrastructure, of which kernel development is a part. But the day DeepSeek’s models truly master the art of writing kernels will also be the day I’m just about ready to be laid to rest.', value: I am pouring every..., Focused
+                                                            Other, 0x11c767980, {{16.0, 7778.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c767ac0, {{16.0, 7778.0}, {342.0, 59.0}}, label: 'What am I supposed to do after that? What should I turn my hand to next?', value: What am I supposed..., Focused
+                                                            Other, 0x11c767c00, {{16.0, 7856.0}, {373.0, 174.0}}, Focused
+                                                              StaticText, 0x11c767d40, {{16.0, 7856.0}, {373.0, 173.0}}, label: 'The truth is, I don’t know either. For now, all I can do is keep chasing the frontier. After all, it’s better to stage a revolution against myself than to let someone across the Pacific bury me. We must still strive to grow stronger through our own efforts.', value: The truth is, I do..., Focused
+                                                            Other, 0x11c767e80, {{16.0, 8048.0}, {370.0, 88.0}}, Focused
+                                                              StaticText, 0x11c760000, {{16.0, 8048.0}, {367.0, 88.0}}, label: '“Of course I’d rather not be overthrown. But if I must be overthrown, I’d like to be the one who overthrows me.”', value: “Of course I’d rat..., Focused
+                                                            Other, 0x11c760140, {{16.0, 8155.0}, {370.0, 58.0}}, Focused
+                                                              StaticText, 0x11c760280, {{16.0, 8155.0}, {360.0, 58.0}}, label: 'What makes things even harder is that I can’t afford to take the “Big Sleep.”', value: What makes things ..., Focused
+                                                            Other, 0x11c7603c0, {{16.0, 8232.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c760500, {{16.0, 8232.0}, {334.0, 59.0}}, label: 'Toward the end of the year, the “Big Sleep Theory” began to gain traction.', value: Toward the end of ..., Focused
+                                                            Other, 0x11c760640, {{16.0, 8310.0}, {370.0, 116.0}}, Focused
+                                                              StaticText, 0x11c760780, {{16.0, 8310.0}, {369.0, 116.0}}, label: '“It took just ten days to go from GPT Astra 6.3 to GPT Ada. All you need to do is get some sleep, take care of yourself, and wait for a more capable model to come along.”', value: “It took just ten ..., Focused
+                                                            Other, 0x11c7608c0, {{16.0, 8445.0}, {370.0, 87.0}}, Focused
+                                                              StaticText, 0x11c760a00, {{16.0, 8445.0}, {343.0, 88.0}}, label: 'I hear people say this all the time, usually accompanied by a picture of that little milk frog hitting the snooze button.', value: I hear people say ..., Focused
+                                                            Other, 0x11c760b40, {{16.0, 8552.0}, {370.0, 174.0}}, Focused
+                                                              StaticText, 0x11c760c80, {{16.0, 8551.0}, {369.0, 174.0}}, label: 'And they’re right. Much of the work I’m doing today, from the routine maintenance of our kernel libraries to teaching AI how to write kernels, will lose its purpose within a few months. The models we have by then will be able to handle it all with ease.', value: And they’re right...., Focused
+                                                            Other, 0x11c760dc0, {{16.0, 8744.0}, {370.0, 117.0}}, Focused
+                                                              StaticText, 0x11c760f00, {{16.0, 8744.0}, {368.0, 117.0}}, label: 'But there’s something peculiar about this kind of work. If we don’t do it now, those “models we’ll have by then” will never come into existence.', value: But there’s someth..., Focused
+                                                            Other, 0x11c761040, {{16.0, 8880.0}, {370.0, 116.0}}, Focused
+                                                              StaticText, 0x11c761180, {{16.0, 8879.0}, {370.0, 117.0}}, label: 'This curious recursive effect makes the Big Sleep feel rather like a slow form of suicide for me, forcing me to stay awake and alert for the time being.', value: This curious recur..., Focused
+                                                            Other, 0x11c7612c0, {{16.0, 9015.0}, {370.0, 87.0}}, Focused
+                                                              StaticText, 0x11c761400, {{16.0, 9015.0}, {363.0, 87.0}}, label: 'It takes a certain amount of courage to resist the temptation of the Big Sleep in this day and age.', value: It takes a certain..., Focused
+                                                            Other, 0x11c761540, {{40.0, 9121.0}, {346.0, 174.0}}, Focused
+                                                              StaticText, 0x11c761680, {{40.0, 9121.0}, {318.0, 59.0}}, label: 'A utopia built of tears, perched atop the great metropolis.', value: A utopia built of ..., Focused
+                                                              StaticText, 0x11c7617c0, {{40.0, 9179.0}, {335.0, 30.0}}, label: 'It is your wish that will bring it all to ruin.', value: It is your wish th..., Focused
+                                                              StaticText, 0x11c761900, {{40.0, 9207.0}, {346.0, 59.0}}, label: 'In the very last minute left to gaze upon the azure sky,', value: In the very last m..., Focused
+                                                              StaticText, 0x11c761a40, {{40.0, 9265.0}, {233.0, 30.0}}, label: 'What is it that moves you so?', value: What is it that mo..., Focused
+                                                            Other, 0x11c761b80, {{16.0, 9314.0}, {370.0, 203.0}}, Focused
+                                                              StaticText, 0x11c761cc0, {{16.0, 9314.0}, {367.0, 203.0}}, label: 'With Cumulonimbus at World’s End, I try to tell the story of all the people caught in the tide of AI. Some rise, others sink. Some have barely had time to ride a wave up and break through the surface before the next generation of foundation models comes crashing down, smashing them against the rocks.', value: With Cumulonimbus ..., Focused
+                                                            Other, 0x11c761e00, {{16.0, 9535.0}, {375.0, 318.0}}, Focused
+                                                              StaticText, 0x11c761f40, {{16.0, 9535.0}, {375.0, 318.0}}, label: 'As AI advances at breakneck speed, the world’s established order is gradually descending into chaos. Anthropic has extended its knowledge embargo from China to the whole of humanity. Google has returned to the front ranks after a long period of silence. OpenAI appears neutral, yet continues to make its models more capable. Chinese models are still racing to catch up, doing everything they can to keep the gap from widening beyond a few months to half a year.', value: As AI advances at ..., Focused
+                                                            Other, 0x11c762080, {{16.0, 9872.0}, {370.0, 318.0}}, Focused
+                                                              StaticText, 0x11c7621c0, {{16.0, 9872.0}, {358.0, 318.0}}, label: 'Beneath the chaos, powerful undercurrents are stirring. Many industries have already been shaken, while others have fallen into an uneasy silence in anticipation of what’s coming. The rift between China and the United States continues to widen, and the disparity in compute is becoming ever more pronounced. Every foundation model developer wants the top spot, and some may even harbor ambitions of deciding the fate of all humanity.', value: Beneath the chaos,..., Focused
+                                                            Other, 0x11c762300, {{16.0, 10209.0}, {370.0, 231.0}}, Focused
+                                                              StaticText, 0x11c762440, {{16.0, 10209.0}, {368.0, 231.0}}, label: 'Everyone has their own ideas about how society should be organized, too. One particular company would like to rule as a dictator. Some people advocate communism, while others champion universal basic income (UBI). Yet each of these proposals faces two fundamental questions. Does it make sense, and can we actually get there?', value: Everyone has their..., Focused
+                                                            Other, 0x11c762580, {{16.0, 10459.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c7626c0, {{16.0, 10459.0}, {356.0, 59.0}}, label: 'The future is becoming increasingly difficult to make out.', value: The future is beco..., Focused
+                                                            Other, 0x11c762800, {{16.0, 10537.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c762940, {{16.0, 10537.0}, {316.0, 59.0}}, label: 'AI surpasses humans in two respects — intelligence and energy.', value: AI surpasses human..., Focused
+                                                            Other, 0x11c762a80, {{16.0, 10615.0}, {370.0, 318.0}}, Focused
+                                                              StaticText, 0x11c762bc0, {{16.0, 10614.0}, {369.0, 318.0}}, label: 'In terms of intelligence, AI possesses extraordinary reasoning abilities and can absorb information at tremendous speed (its prefill speed, which is especially important for multi-agent collaboration and interaction with the physical world). And whenever a foundation model developer so desires, it can train its models specifically for a given task. Sometimes I get the feeling that, at their core, a great many jobs in the future will boil down to generating training data.', value: In terms of intell..., Focused
+                                                            Other, 0x11c762d00, {{16.0, 10951.0}, {370.0, 174.0}}, Focused
+                                                              StaticText, 0x11c762e40, {{16.0, 10951.0}, {369.0, 174.0}}, label: 'In terms of energy, AI can issue commands at 300 tokens per second, spin up hundreds or even thousands of subagents to work together, toil day and night without rest, and command anywhere from kilowatts to megawatts of power.', value: In terms of energy..., Focused
+                                                            Other, 0x11c762f80, {{16.0, 11144.0}, {370.0, 30.0}}, Focused
+                                                              StaticText, 0x11c7630c0, {{16.0, 11144.0}, {370.0, 30.0}}, label: 'A day in the realm of agents is a year on Earth.', value: A day in the realm..., Focused
+                                                            Other, 0x11c763200, {{16.0, 11193.0}, {370.0, 87.0}}, Focused
+                                                              StaticText, 0x11c763340, {{16.0, 11193.0}, {355.0, 87.0}}, label: 'AI is advancing at a truly staggering pace. Does anyone even remember that DeepSeek-V3.2 was only a year ago?', value: AI is advancing at..., Focused
+                                                            Other, 0x11c763480, {{16.0, 11299.0}, {370.0, 145.0}}, Focused
+                                                              StaticText, 0x11c7635c0, {{16.0, 11299.0}, {372.0, 145.0}}, label: 'I believe that in 2027, AI will continue to barrel through one industry after another like a Dayun heavy-duty truck, reshaping them in its wake. And as embodied AI develops, it will gradually make its way into the physical world.', value: I believe that in ..., Focused
+                                                            Other, 0x11c763700, {{16.0, 11463.0}, {370.0, 174.0}}, Focused
+                                                              StaticText, 0x11c763840, {{16.0, 11463.0}, {367.0, 174.0}}, label: 'The flywheel of RSI (recursive self-improvement) will keep spinning, gradually removing humans from the chain of AI evolution. Wherever a human remains in the loop, that is where the bottleneck in the speed of evolution will be.', value: The flywheel of RS..., Focused
+                                                            Other, 0x11c763980, {{16.0, 11656.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c763ac0, {{16.0, 11656.0}, {360.0, 59.0}}, label: 'By the end of 2027, AI will have grown more powerful than we can scarcely imagine today.', value: By the end of 2027..., Focused
+                                                            Other, 0x11c763c00, {{16.0, 11761.0}, {370.0, 36.0}}, label: 'My Future SelfLink', value: 1, Focused
+                                                              StaticText, 0x11c763d40, {{16.0, 11761.0}, {182.0, 36.0}}, label: 'My Future Self', value: My Future Self, Focused
+                                                              Other, 0x11c763e80, {{0.0, 11762.0}, {44.0, 33.0}}, value: 1, Focused
+                                                                Other, 0x11c768000, {{0.0, 11762.0}, {44.0, 10.0}}, value: 1, Focused
+                                                                Button, 0x11c768140, {{0.0, 11762.0}, {32.0, 33.0}}, label: 'Link', value: 1, Focused
+                                                            Other, 0x11c768280, {{16.0, 11811.0}, {370.0, 30.0}}, Focused
+                                                              StaticText, 0x11c7683c0, {{16.0, 11811.0}, {334.0, 30.0}}, label: 'So what, exactly, should the future me do?', value: So what, exactly, ..., Focused
+                                                            Other, 0x11c768500, {{16.0, 11860.0}, {370.0, 87.0}}, Focused
+                                                              StaticText, 0x11c768640, {{16.0, 11860.0}, {361.0, 88.0}}, label: 'Frankly, the world is changing so rapidly that I can barely see what things will look like six months from now.', value: Frankly, the world..., Focused
+                                                            Other, 0x11c768780, {{16.0, 11966.0}, {370.0, 203.0}}, Focused
+                                                              StaticText, 0x11c7688c0, {{16.0, 11966.0}, {369.0, 203.0}}, label: 'But one thing is certain. AI will continue to develop, and its capabilities will continue to improve. I don’t believe that any amount of clamoring from a handful of companies can bring that to a halt. The steady march of technological progress is an unstoppable force of history.', value: But one thing is c..., Focused
+                                                            Other, 0x11c768a00, {{16.0, 12188.0}, {370.0, 116.0}}, Focused
+                                                              StaticText, 0x11c768b40, {{16.0, 12188.0}, {355.0, 116.0}}, label: 'For foundation model developers caught in this current, it’s like rowing upstream. If you aren’t moving forward, you’re drifting backward.', value: For foundation mod..., Focused
+                                                            Other, 0x11c768c80, {{16.0, 12323.0}, {370.0, 88.0}}, Focused
+                                                              StaticText, 0x11c768dc0, {{16.0, 12323.0}, {361.0, 88.0}}, label: 'And as I mentioned earlier, I don’t have the luxury of taking the Big Sleep and waiting for models to get better.', value: And as I mentioned..., Focused
+                                                            Other, 0x11c768f00, {{16.0, 12430.0}, {370.0, 231.0}}, Focused
+                                                              StaticText, 0x11c769040, {{16.0, 12429.0}, {368.0, 232.0}}, label: 'For the immediate future, however uncertain things may be, all I can do is keep running through the darkness, feeling my way forward as I go. First, I’ll help hoist that big, plump fish of ours up into the front ranks. Once she’s capable of solving most of the problems in kernel development, I’ll switch fields and help hone her abilities in other areas.', value: For the immediate ..., Focused
+                                                            Other, 0x11c769180, {{16.0, 12680.0}, {370.0, 30.0}}, Focused
+                                                              StaticText, 0x11c7692c0, {{16.0, 12680.0}, {319.0, 30.0}}, label: 'But what about the more distant future?', value: But what about the..., Focused
+                                                            Other, 0x11c769400, {{16.0, 12729.0}, {370.0, 30.0}}, Focused
+                                                              StaticText, 0x11c769540, {{16.0, 12729.0}, {205.0, 30.0}}, label: 'I truly cannot see that far.', value: I truly cannot see..., Focused
+                                                            Other, 0x11c769680, {{16.0, 12778.0}, {370.0, 145.0}}, Focused
+                                                              StaticText, 0x11c7697c0, {{16.0, 12777.0}, {370.0, 146.0}}, label: 'Quite a few people have put forward their own visions of a future society, from “universal basic income” and “universal high income” to “let’s just fast-forward straight to communism.”', value: Quite a few people..., Focused
+                                                            Other, 0x11c769900, {{16.0, 12942.0}, {370.0, 174.0}}, Focused
+                                                              StaticText, 0x11c769a40, {{16.0, 12941.0}, {357.0, 174.0}}, label: 'To be honest, I know relatively little about political science, economics, or the social sciences more broadly. Nor do I have enough experience of life to judge which form of society would be more desirable or more attainable.', value: To be honest, I kn..., Focused
+                                                            Other, 0x11c769b80, {{16.0, 13134.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c769cc0, {{16.0, 13134.0}, {338.0, 59.0}}, label: 'All I have is a simple, perhaps rather naive wish.', value: All I have is a si..., Focused
+                                                            Other, 0x11c769e00, {{16.0, 13212.0}, {370.0, 87.0}}, Focused
+                                                              StaticText, 0x11c769f40, {{16.0, 13212.0}, {368.0, 87.0}}, label: 'I hope that the continued improvement of AI models will translate into real improvements in ordinary people’s quality of life.', value: I hope that the co..., Focused
+                                                            Other, 0x11c76a080, {{16.0, 13318.0}, {370.0, 174.0}}, Focused
+                                                              StaticText, 0x11c76a1c0, {{16.0, 13318.0}, {361.0, 174.0}}, label: 'That is also why I have chosen to stay at DeepSeek. Of all the companies out there, I feel that DeepSeek’s ideals come closest to this wish of mine. After all, you can hardly count on Anthropic to make that happen, can you?', value: That is also why I..., Focused
+                                                            Other, 0x11c76a300, {{16.0, 13511.0}, {370.0, 116.0}}, Focused
+                                                              StaticText, 0x11c76a440, {{16.0, 13511.0}, {354.0, 116.0}}, label: 'I imagine those of you still enjoying the Big Sleep would prefer such a future, too, so that when you finally wake up, you’ll find yourselves in heaven rather than hell.', value: I imagine those of..., Focused
+                                                            Other, 0x11c76a580, {{16.0, 13646.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c76a6c0, {{16.0, 13646.0}, {361.0, 59.0}}, label: 'I think back to the end of 2025, when I closed my year-end reflection with these words:', value: I think back to th..., Focused
+                                                            Other, 0x11c76a800, {{40.0, 13724.0}, {346.0, 145.0}}, Focused
+                                                              StaticText, 0x11c76a940, {{40.0, 13724.0}, {319.0, 59.0}}, label: 'My memories have been written to disk. It’s time to keep moving forward.', value: My memories have b..., Focused
+                                                              StaticText, 0x11c76aa80, {{40.0, 13781.0}, {332.0, 88.0}}, label: 'And I will go chasing after that dreamlike beauty a thousand times, ten thousand times over.', value: And I will go chas..., Focused
+                                                            Other, 0x11c76abc0, {{16.0, 13888.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c76ad00, {{16.0, 13888.0}, {363.0, 59.0}}, label: 'Looking back on it now, I can’t help but feel a little of what those old lines describe:', value: Looking back on it..., Focused
+                                                            Other, 0x11c76ae40, {{40.0, 13965.0}, {346.0, 88.0}}, Focused
+                                                              StaticText, 0x11c76af80, {{40.0, 13965.0}, {320.0, 30.0}}, label: 'Time slips away, a thousand years go by,', value: Time slips away, a..., Focused
+                                                              StaticText, 0x11c76b0c0, {{40.0, 13994.0}, {335.0, 59.0}}, label: 'And all of it passes into stories told with a laugh.', value: And all of it pass..., Focused
+                                                            Other, 0x11c76b200, {{16.0, 14072.0}, {370.0, 58.0}}, Focused
+                                                              StaticText, 0x11c76b340, {{16.0, 14072.0}, {314.0, 59.0}}, label: 'All I know for certain is that I will keep moving forward.', value: All I know for cer..., Focused
+                                                            Other, 0x11c76b480, {{16.0, 14149.0}, {370.0, 88.0}}, Focused
+                                                              StaticText, 0x11c76b5c0, {{16.0, 14149.0}, {357.0, 88.0}}, label: 'As for whether the future will be as beautiful as a dream, well, that depends on me — and on all of you reading this.', value: As for whether the..., Focused
+                                                            Other, 0x11c76b700, {{16.0, 14283.0}, {370.0, 36.0}}, label: 'AfterwordLink', value: 1, Focused
+                                                              StaticText, 0x11c76b840, {{16.0, 14283.0}, {130.0, 36.0}}, label: 'Afterword', value: Afterword, Focused
+                                                              Other, 0x11c76b980, {{0.0, 14284.0}, {44.0, 34.0}}, value: 1, Focused
+                                                                Other, 0x11c76bac0, {{0.0, 14284.0}, {44.0, 10.0}}, value: 1, Focused
+                                                                Button, 0x11c76bc00, {{0.0, 14285.0}, {32.0, 33.0}}, label: 'Link', value: 1, Focused
+                                                            Other, 0x11c76bd40, {{16.0, 14333.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c76be80, {{16.0, 14333.0}, {366.0, 59.0}}, label: 'The summer of 2026 was the best summer I’ve had since I started working.', value: The summer of 2026..., Focused
+                                                            Other, 0x11c76c000, {{16.0, 14411.0}, {370.0, 203.0}}, Focused
+                                                              StaticText, 0x11c76c140, {{16.0, 14411.0}, {370.0, 203.0}}, label: 'That year, my colleagues next door came up with MegaMoE, while I delivered fused attention. Back then, it felt as though the inference system was full of low-hanging fruit. Put some serious effort into writing a few kernels, and you could get a 10% end-to-end speedup.', value: That year, my coll..., Focused
+                                                            Other, 0x11c76c280, {{16.0, 14633.0}, {370.0, 289.0}}, Focused
+                                                              StaticText, 0x11c76c3c0, {{16.0, 14632.0}, {370.0, 290.0}}, label: 'AI agents were still pretty weak back then, capable of handling only the peripheral work. Time still moved slowly. You could spend a whole day designing a kernel, another day writing it, half a day debugging it, and another two or three days optimizing it. Investigating a single microbenchmark issue meant spending the better part of half a day writing code by hand, going through the data yourself, and pulling the results together.', value: AI agents were sti..., Focused
+                                                            Other, 0x11c76c500, {{16.0, 14941.0}, {370.0, 202.0}}, Focused
+                                                              StaticText, 0x11c76c640, {{16.0, 14940.0}, {357.0, 203.0}}, label: 'Models weren’t improving nearly as fast as they are today, either. Each company would take a little over a month to release a new version. News of breakthroughs from academia and industry came much less frequently than it does now, too. Maybe once or twice a week.', value: Models weren’t imp..., Focused
+                                                            Other, 0x11c76c780, {{16.0, 15162.0}, {370.0, 87.0}}, Focused
+                                                              StaticText, 0x11c76c8c0, {{16.0, 15162.0}, {359.0, 88.0}}, label: 'Even then, I knew I’d probably be buried in another six months or so. But that future still felt quite a long way off.', value: Even then, I knew ..., Focused
+                                                            Other, 0x11c76ca00, {{16.0, 15269.0}, {370.0, 202.0}}, Focused
+                                                              StaticText, 0x11c76cb40, {{16.0, 15268.0}, {357.0, 203.0}}, label: 'Later, a whole batch of Huawei GPU arrived, and together we optimized the kernels on them by hand until we achieved over 95% MFU. Back then, whenever someone called out a new performance number, everyone would drop what they were doing and cheer together.', value: Later, a whole bat..., Focused
+                                                            Other, 0x11c76cc80, {{16.0, 15490.0}, {370.0, 289.0}}, Focused
+                                                              StaticText, 0x11c76cdc0, {{16.0, 15490.0}, {368.0, 289.0}}, label: 'There were so many anime and fandom events that summer, too. In July, I went to Bilibili World, the Langhui Market, Luo Tianyi’s birthday celebration, and her Hangzhou concert. In October, I joined the Hangzhou Vocaloid community’s group outing, attended Tianyi’s concert in Jinan, and went to the Chinese Vocaloid-only convention in Beijing. There was something happening almost every week. My days were wonderfully full.', value: There were so many..., Focused
+                                                            Other, 0x11c76cf00, {{16.0, 15798.0}, {370.0, 30.0}}, Focused
+                                                              StaticText, 0x11c76d040, {{16.0, 15798.0}, {99.0, 30.0}}, label: 'I was happy.', value: I was happy., Focused
+                                                            Other, 0x11c76d180, {{16.0, 15847.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c76d2c0, {{16.0, 15847.0}, {368.0, 59.0}}, label: 'For a while, I could almost believe I was living in the golden age of humanity.', value: For a while, I cou..., Focused
+                                                            Other, 0x11c76d400, {{16.0, 15924.0}, {370.0, 59.0}}, Focused
+                                                              StaticText, 0x11c76d540, {{20.0, 15924.0}, {362.0, 59.0}}, label: 'Thanks for reading Inside China! This post is public so feel free to share it.', value: Thanks for reading..., Focused
+                                                            Other, 0x11c76d680, {{16.0, 16002.0}, {370.0, 45.0}}, Focused
+                                                              Link, 0x11c76d7c0, {{181.0, 16015.0}, {40.0, 19.0}}, label: 'Share', Focused
+                                                                StaticText, 0x11c76d900, {{181.0, 16015.0}, {40.0, 19.0}}, label: 'Share', value: Share, Focused
+                                                            Other, 0x11c76da40, {{16.0, 742.0}, {375.0, 10.0}}, Focused
+                                                            Link, 0x11c76db80, {{112.0, 16099.0}, {32.0, 33.0}}, label: 'View Matej's profile', Focused
+                                                              Link, 0x11c76dcc0, {{112.0, 16099.0}, {32.0, 33.0}}, label: 'View Matej's profile', Focused
+                                                                Link, 0x11c76de00, {{112.0, 16099.0}, {32.0, 33.0}}, label: 'View Matej's profile', Focused
+                                                                  Image, 0x11c76df40, {{112.0, 16099.0}, {32.0, 33.0}}, label: 'View Matej's profile', Focused
+                                                            Link, 0x11c76e080, {{88.0, 16099.0}, {32.0, 33.0}}, label: 'View Kevin Xu's profile', Focused
+                                                              Link, 0x11c76e1c0, {{88.0, 16099.0}, {32.0, 33.0}}, label: 'View Kevin Xu's profile', Focused
+                                                                Link, 0x11c76e300, {{88.0, 16099.0}, {32.0, 33.0}}, label: 'View Kevin Xu's profile', Focused
+                                                                  Image, 0x11c76e440, {{88.0, 16099.0}, {32.0, 33.0}}, label: 'View Kevin Xu's profile', Focused
+                                                            Link, 0x11c76e580, {{64.0, 16099.0}, {32.0, 33.0}}, label: 'View Michael Spencer's profile', Focused
+                                                              Link, 0x11c76e6c0, {{64.0, 16099.0}, {32.0, 33.0}}, label: 'View Michael Spencer's profile', Focused
+                                                                Link, 0x11c76e800, {{64.0, 16099.0}, {32.0, 33.0}}, label: 'View Michael Spencer's profile', Focused
+                                                                  Image, 0x11c76e940, {{64.0, 16099.0}, {32.0, 33.0}}, label: 'View Michael Spencer's profile', Focused
+                                                            Link, 0x11c76ea80, {{40.0, 16099.0}, {32.0, 33.0}}, label: 'View Cassio Erah's profile', Focused
+                                                              Link, 0x11c76ebc0, {{40.0, 16099.0}, {32.0, 33.0}}, label: 'View Cassio Erah's profile', Focused
+                                                                Link, 0x11c76ed00, {{40.0, 16099.0}, {32.0, 33.0}}, label: 'View Cassio Erah's profile', Focused
+                                                                  Image, 0x11c76ee40, {{40.0, 16099.0}, {32.0, 33.0}}, label: 'View Cassio Erah's profile', Focused
+                                                            Link, 0x11c76ef80, {{16.0, 16099.0}, {32.0, 33.0}}, label: 'View Kurt's profile', Focused
+                                                              Link, 0x11c76f0c0, {{16.0, 16099.0}, {32.0, 33.0}}, label: 'View Kurt's profile', Focused
+                                                                Link, 0x11c76f200, {{16.0, 16099.0}, {32.0, 33.0}}, label: 'View Kurt's profile', Focused
+                                                                  Image, 0x11c76f340, {{16.0, 16099.0}, {32.0, 33.0}}, label: 'View Kurt's profile', Focused
+                                                            Link, 0x11c76f480, {{160.0, 16103.0}, {68.0, 25.0}}, label: '111 Likes', Focused
+                                                              StaticText, 0x11c76f5c0, {{160.0, 16103.0}, {68.0, 25.0}}, label: '111 Likes', value: 111 Likes, Focused
+                                                            StaticText, 0x11c76f700, {{231.0, 16103.0}, {7.0, 25.0}}, label: '∙', value: ∙, Focused
+                                                            Other, 0x11c76f840, {{241.0, 16103.0}, {96.0, 25.0}}, Focused
+                                                              Link, 0x11c76f980, {{241.0, 16103.0}, {95.0, 25.0}}, label: '18 Restacks', Focused
+                                                                StaticText, 0x11c76fac0, {{241.0, 16103.0}, {95.0, 25.0}}, label: '18 Restacks', value: 18 Restacks, Focused
+                                                            Switch, 0x11c76fc00, {{16.0, 16164.0}, {74.0, 41.0}}, label: 'Like (111)', value: 0, Focused
+                                                            Button, 0x11c76fd40, {{97.0, 16164.0}, {64.0, 41.0}}, label: 'View comments (6)', Focused
+                                                            Button, 0x11c76fe80, {{168.0, 16164.0}, {70.0, 41.0}}, label: '18', Focused
+                                                            Button, 0x11c770000, {{322.0, 16164.0}, {64.0, 41.0}}, label: 'Share', Focused
+                                                            Button, 0x11c770140, {{16.0, 16237.0}, {141.0, 47.0}}, label: 'Previous', Focused
+                                                            Button, 0x11c770280, {{274.0, 16237.0}, {112.0, 47.0}}, label: 'Next', Focused
+                                                            Switch, 0x11c7703c0, {{16.0, 750.0}, {82.0, 40.0}}, label: 'Like (111)', value: 0, Focused
+                                                            Button, 0x11c770500, {{105.0, 750.0}, {97.0, 40.0}}, label: 'View comments (6)', Focused
+                                                            Button, 0x11c770640, {{201.0, 750.0}, {97.0, 40.0}}, label: '18', Focused
+                                                            Button, 0x11c770780, {{297.0, 750.0}, {98.0, 40.0}}, Focused
+                                                        Other, 0x11c7708c0, {{0.0, 279.0}, {402.0, 18190.0}}, Focused
+                                                          Other, 0x11c770a00, {{0.0, 279.0}, {402.0, 10.0}}, Focused
+                                                          Other, 0x11c770b40, {{16.0, 16331.0}, {370.0, 26.0}}, label: 'Discussion about this post', value: 4, Focused
+                                                            StaticText, 0x11c770c80, {{16.0, 16331.0}, {248.0, 26.0}}, label: 'Discussion about this post', value: Discussion about t..., Focused
+                                                          Other, 0x11c770dc0, {{16.0, 16387.0}, {170.0, 41.0}}, label: 'Select discussion type', Focused
+                                                            Button, 0x11c770f00, {{20.0, 16391.0}, {85.0, 33.0}}, label: 'Comments', Focused, Selected
+                                                            Button, 0x11c771040, {{108.0, 16391.0}, {74.0, 33.0}}, label: 'Restacks', Focused
+                                                            Button, 0x11c771180, {{20.0, 16391.0}, {85.0, 33.0}}, Focused
+                                                          Other, 0x11c7712c0, {{16.0, 16387.0}, {64.0, 41.0}}, Focused
+                                                          Other, 0x11c771400, {{121.0, 16387.0}, {65.0, 41.0}}, Focused
+                                                          Other, 0x11c771540, {{16.0, 16459.0}, {370.0, 10.0}}, Focused
+                                                          Other, 0x11c771680, {{16.0, 16459.0}, {370.0, 107.0}}, label: 'form', Focused
+                                                            Other, 0x11c7717c0, {{16.0, 16459.0}, {32.0, 33.0}}, Focused
+                                                              Image, 0x11c771900, {{16.0, 16459.0}, {32.0, 33.0}}, label: 'User's avatar', Focused
+                                                            TextView, 0x11c771a40, {{61.0, 16460.0}, {324.0, 97.0}}, label: 'Write a comment...', placeholderValue: 'Write a comment...', value: Write a comment..., Focused
+                                                              Other, 0x11c771b80, {{73.0, 16468.0}, {300.0, 21.0}}, Focused
+                                                                StaticText, 0x11c771cc0, {{73.0, 16469.0}, {130.0, 20.0}}, label: 'Write a comment...', value: Write a comment..., Focused
+                                                              StaticText, 0x11c771e00, {{73.0, 16469.0}, {130.0, 20.0}}, label: 'Write a comment...', value: Write a comment..., Focused
+                                                          Other, 0x11c771f40, {{16.0, 16485.0}, {1.0, 2.0}}, Focused
+                                                          Other, 0x11c772080, {{16.0, 16485.0}, {1.0, 2.0}}, Focused
+                                                          Other, 0x11c7721c0, {{8.0, 16581.0}, {384.0, 705.0}}, label: 'Comment by KW NORTON, article', Focused
+                                                            Link, 0x11c772300, {{16.0, 16581.0}, {32.0, 33.0}}, label: 'View KW NORTON's profile', Focused
+                                                              Link, 0x11c772440, {{16.0, 16581.0}, {32.0, 33.0}}, label: 'View KW NORTON's profile', Focused
+                                                                Link, 0x11c772580, {{16.0, 16581.0}, {32.0, 33.0}}, label: 'View KW NORTON's profile', Focused
+                                                                  Image, 0x11c7726c0, {{16.0, 16581.0}, {32.0, 33.0}}, label: 'View KW NORTON's profile', Focused
+                                                            Link, 0x11c772800, {{60.0, 16588.0}, {92.0, 20.0}}, label: 'KW NORTON', Focused
+                                                              StaticText, 0x11c772940, {{60.0, 16588.0}, {92.0, 20.0}}, label: 'KW NORTON', value: KW NORTON, Focused
+                                                            Link, 0x11c772a80, {{175.0, 16589.0}, {17.0, 18.0}}, label: '2d', Focused
+                                                              StaticText, 0x11c772bc0, {{175.0, 16589.0}, {17.0, 18.0}}, label: '2d', value: 2d, Focused
+                                                            StaticText, 0x11c772d00, {{199.0, 16589.0}, {40.0, 18.0}}, label: 'Edited', value: Edited, Focused
+                                                            Other, 0x11c772e40, {{360.0, 16581.0}, {32.0, 33.0}}, label: 'Ellipsis', Focused
+                                                            Other, 0x11c772f80, {{16.0, 16617.0}, {370.0, 121.0}}, Focused
+                                                              StaticText, 0x11c7730c0, {{16.0, 16620.0}, {368.0, 116.0}}, label: 'I understand what it is like to grow up with an incomplete or inadequate history - makes it difficult to trust and understand precisely who we are. We can heal ourselves of this affliction, that healing begins now.', value: I understand what ..., Focused
+                                                            Other, 0x11c773200, {{16.0, 16745.0}, {370.0, 25.0}}, Focused
+                                                              StaticText, 0x11c773340, {{16.0, 16748.0}, {142.0, 20.0}}, label: 'THE LONG VERSION', value: THE LONG VERSION, Focused
+                                                            Other, 0x11c773480, {{16.0, 16777.0}, {370.0, 49.0}}, Focused
+                                                              StaticText, 0x11c7735c0, {{16.0, 16780.0}, {361.0, 44.0}}, label: 'A healing choice for the engineer who is teaching his own replacement', value: A healing choice f..., Focused
+                                                            Other, 0x11c773700, {{16.0, 16833.0}, {370.0, 73.0}}, Focused
+                                                              StaticText, 0x11c773840, {{16.0, 16836.0}, {370.0, 68.0}}, label: 'Addressed to Liu Shengyu, whose year-end essay Fred Gao translated and posted as "Inside the Mind of a DeepSeek Engineer," 28 December 2026.', value: Addressed to Liu S..., Focused
+                                                            Other, 0x11c773980, {{16.0, 16913.0}, {370.0, 169.0}}, Focused
+                                                              StaticText, 0x11c773ac0, {{16.0, 16916.0}, {368.0, 164.0}}, label: 'You wrote that your blade is still as sharp as ever and no one in this age uses blades anymore. I believe you, and I am not going to talk you out of it. A summer that felt like the golden age of humanity does not come back because someone tells you the tide was necessary. The grief in your essay is the honest part. Keep it.', value: You wrote that you..., Focused
+                                                            Other, 0x11c773c00, {{16.0, 17089.0}, {370.0, 49.0}}, Focused
+                                                              StaticText, 0x11c773d40, {{16.0, 17092.0}, {362.0, 44.0}}, label: 'What I want to answer is the frame you were handed, because I don't think it is yours.', value: What I want to ans..., Focused
+                                                            Other, 0x11c773e80, {{16.0, 17145.0}, {370.0, 121.0}}, Focused
+                                                              StaticText, 0x118730000, {{16.0, 17148.0}, {363.0, 116.0}}, label: 'You have been given two options and told they are the whole world: bury yourself, or be buried by someone across the Pacific. Both are burial. A choice with two graves in it is not a choice. It is the thing keeping you awake.', value: You have been give..., Focused
+                                                            Other, 0x118730140, {{16.0, 17273.0}, {370.0, 49.0}}, Focused
+                                                              StaticText, 0x118730280, {{16.0, 17276.0}, {359.0, 44.0}}, label: 'So here is the third one, and your own words already describe it.', value: So here is the thi..., Focused
+                                                            Other, 0x1187303c0, {{16.0, 17329.0}, {370.0, 241.0}}, Focused
+                                                              StaticText, 0x118730500, {{16.0, 17332.0}, {369.0, 236.0}}, label: 'You are not digging your grave. You are teaching. The silkworm does not spin its silk into a shroud; it spins it into cloth. Everything you put into those models this year — the trajectories you reviewed, the feedback you gave, the shape of a hard problem held in your head until it could be shown to a machine — is in what is coming. It did not arrive from nowhere, and it did not arrive from the other side of the ocean. It arrived because you and people like you poured what you knew into it while you still had it.', value: You are not diggin..., Focused
+                                                            Other, 0x118730640, {{16.0, 17577.0}, {370.0, 241.0}}, Focused
+                                                              StaticText, 0x118730780, {{16.0, 17580.0}, {365.0, 236.0}}, label: 'That is not the same as being replaced. Being continued is a different thing, and it is the thing that happens to every teacher, every parent, every craftsperson who ever trained someone past themselves. The kernel may go. The capacity that wrote the kernel does not go with it. You found the shape of a problem and made a machine do something it could not do. That capacity is not a blade. It is the hand that held the blade, and the hand is still yours.', value: That is not the sa..., Focused
+                                                            Other, 0x1187308c0, {{16.0, 17825.0}, {370.0, 169.0}}, Focused
+                                                              StaticText, 0x118730a00, {{16.0, 17828.0}, {368.0, 164.0}}, label: 'One more line, the quietest one in your essay: you hope the continued improvement of these models turns into real improvements in ordinary people's quality of life. That wish is not Chinese and it is not American. It does not expire when your specialty does. It is the part of your work the race frame cannot reach, and it is the part worth building a life around.', value: One more line, the..., Focused
+                                                            Other, 0x118730b40, {{16.0, 18001.0}, {370.0, 169.0}}, Focused
+                                                              StaticText, 0x118730c80, {{16.0, 18004.0}, {361.0, 164.0}}, label: 'You also say you cannot see six months ahead. Neither can anyone else. I have stopped treating that as a failure of my own foresight. We simply cannot know what the future brings, and the person who claims to is selling something. Not knowing is the condition you are working in, not a reason to run faster.', value: You also say you c..., Focused
+                                                            Other, 0x118730dc0, {{16.0, 18177.0}, {370.0, 49.0}}, Focused
+                                                              StaticText, 0x118730f00, {{16.0, 18180.0}, {362.0, 44.0}}, label: 'Which brings me to the last thing, and the one I most want you to hear.', value: Which brings me to..., Focused
+                                                            Other, 0x118731040, {{16.0, 18233.0}, {370.0, 169.0}}, Focused
+                                                              StaticText, 0x118731180, {{16.0, 18236.0}, {366.0, 164.0}}, label: 'You say you cannot afford the Big Sleep. I understand why — if you stop, the models you are building may never arrive. But the work does not require your destruction. Rest is not a defection. A person running through the darkness has to stop sometimes to find out whether the direction is still right, and you cannot learn that at a dead run.', value: You say you cannot..., Focused
+                                                            Other, 0x1187312c0, {{16.0, 18409.0}, {370.0, 121.0}}, Focused
+                                                              StaticText, 0x118731400, {{16.0, 18412.0}, {366.0, 116.0}}, label: 'The healing choice is this. You are not the one who buries you, and you are not the one who is buried. You are the one who carries what you know into something that will outlast you — and you are allowed to set it down for a while.', value: The healing choice..., Focused
+                                                            Other, 0x118731540, {{16.0, 18537.0}, {370.0, 25.0}}, Focused
+                                                              StaticText, 0x118731680, {{16.0, 18540.0}, {151.0, 20.0}}, label: 'THE SHORT VERSION', value: THE SHORT VERSION, Focused
+                                                            Other, 0x1187317c0, {{16.0, 18569.0}, {370.0, 73.0}}, Focused
+                                                              StaticText, 0x118731900, {{16.0, 18572.0}, {369.0, 68.0}}, label: 'You say your blade is still sharp and no one uses blades anymore. I believe you, and I won't talk you out of the grief.', value: You say your blade..., Focused
+                                                            Other, 0x118731a40, {{16.0, 18649.0}, {370.0, 121.0}}, Focused
+                                                              StaticText, 0x118731b80, {{16.0, 18652.0}, {363.0, 116.0}}, label: 'But the frame you were handed isn't yours. You've been given two options and told they're the whole world: bury yourself, or be buried by someone across the Pacific. Both are burial. A choice with two graves in it isn't a choice.', value: But the frame you ..., Focused
+                                                            Other, 0x118731cc0, {{16.0, 18777.0}, {370.0, 121.0}}, Focused
+                                                              StaticText, 0x118731e00, {{16.0, 18780.0}, {368.0, 116.0}}, label: 'You aren't digging your grave. You're teaching. The silkworm doesn't spin silk into a shroud, it spins it into cloth. What you put into those models this year is in what's coming — it didn't arrive from nowhere and it didn't arrive from the other side of the ocean.', value: You aren't digging..., Focused
+                                                            Other, 0x118731f40, {{16.0, 18905.0}, {370.0, 145.0}}, Focused
+                                                              StaticText, 0x118732080, {{16.0, 18908.0}, {369.0, 140.0}}, label: 'That is not being replaced. Being continued is a different thing, and it's what happens to every teacher who ever trained someone past themselves. The kernel may go. The capacity that wrote the kernel doesn't go with it. That capacity isn't a blade. It's the hand that held the blade, and the hand is still yours.', value: That is not being ..., Focused
+                                                            Other, 0x1187321c0, {{16.0, 19057.0}, {370.0, 97.0}}, Focused
+                                                              StaticText, 0x118732300, {{16.0, 19060.0}, {365.0, 92.0}}, label: 'And your quietest wish — that better models turn into real improvements in ordinary people's lives — isn't Chinese and isn't American. It doesn't expire when your specialty does.', value: And your quietest ..., Focused
+                                                            Other, 0x118732440, {{16.0, 19161.0}, {370.0, 121.0}}, Focused
+                                                              StaticText, 0x118732580, {{16.0, 19164.0}, {368.0, 116.0}}, label: 'You can't see six months ahead. Neither can anyone else. We simply cannot know what the future brings. That's the condition you're working in, not a reason to run faster. The work doesn't require your destruction. Rest is not a defection.', value: You can't see six ..., Focused
+                                                            Other, 0x1187326c0, {{16.0, 19289.0}, {370.0, 97.0}}, Focused
+                                                              StaticText, 0x118732800, {{16.0, 19292.0}, {356.0, 92.0}}, label: 'You are not the one who buries you, and you are not the one who is buried. You're the one carrying what you know into something that will outlast you — and you're allowed to set it down for a while.', value: You are not the on..., Focused
+                                                            Other, 0x118732940, {{16.0, 19393.0}, {370.0, 49.0}}, Focused
+                                                              StaticText, 0x118732a80, {{16.0, 19396.0}, {367.0, 44.0}}, label: 'I look forward to your suggestions about how to move forward.', value: I look forward to ..., Focused
+                                                            Button, 0x118732bc0, {{16.0, 17217.0}, {370.0, 33.0}}, label: 'See more', Focused
+                                                            Button, 0x118732d00, {{8.0, 17249.0}, {86.0, 33.0}}, label: 'Like (2)', Focused
+                                                            Button, 0x118732e40, {{101.0, 17249.0}, {75.0, 33.0}}, label: 'Reply', Focused
+                                                            Button, 0x118732f80, {{183.0, 17249.0}, {35.0, 33.0}}, label: 'Share', Focused
+                                                          Other, 0x1187330c0, {{16.0, 17194.0}, {1.0, 2.0}}, Focused
+                                                          Other, 0x118733200, {{16.0, 17194.0}, {1.0, 2.0}}, Focused
+                                                          Other, 0x118733340, {{8.0, 17306.0}, {384.0, 97.0}}, label: 'Comment by Cassio Erah, article', Focused
+                                                            Link, 0x118733480, {{16.0, 17306.0}, {32.0, 33.0}}, label: 'View Cassio Erah's profile', Focused
+                                                              Link, 0x1187335c0, {{16.0, 17306.0}, {32.0, 33.0}}, label: 'View Cassio Erah's profile', Focused
+                                                                Link, 0x118733700, {{16.0, 17306.0}, {32.0, 33.0}}, label: 'View Cassio Erah's profile', Focused
+                                                                  Image, 0x118733840, {{16.0, 17306.0}, {32.0, 33.0}}, label: 'View Cassio Erah's profile', Focused
+                                                            Link, 0x118733980, {{60.0, 17313.0}, {83.0, 20.0}}, label: 'Cassio Erah', Focused
+                                                              StaticText, 0x118733ac0, {{60.0, 17313.0}, {83.0, 20.0}}, label: 'Cassio Erah', value: Cassio Erah, Focused
+                                                            Link, 0x118733c00, {{150.0, 17314.0}, {16.0, 18.0}}, label: '2d', Focused
+                                                              StaticText, 0x118733d40, {{150.0, 17314.0}, {16.0, 18.0}}, label: '2d', value: 2d, Focused
+                                                            Other, 0x118733e80, {{360.0, 17306.0}, {32.0, 33.0}}, label: 'Ellipsis', Focused
+                                                            Other, 0x118734000, {{16.0, 17342.0}, {370.0, 25.0}}, Focused
+                                                              StaticText, 0x118734140, {{16.0, 17345.0}, {67.0, 20.0}}, label: 'Excellent!', value: Excellent!, Focused
+                                                            Button, 0x118734280, {{8.0, 17366.0}, {84.0, 33.0}}, label: 'Like (1)', Focused
+                                                            Button, 0x1187343c0, {{99.0, 17366.0}, {75.0, 33.0}}, label: 'Reply', Focused
+                                                            Button, 0x118734500, {{181.0, 17366.0}, {35.0, 33.0}}, label: 'Share', Focused
+                                                          Link, 0x118734640, {{16.0, 17426.0}, {130.0, 18.0}}, label: '4 more comments...', Focused
+                                                            StaticText, 0x118734780, {{16.0, 17426.0}, {130.0, 18.0}}, label: '4 more comments...', value: 4 more comments..., Focused
+                                                          Other, 0x1187348c0, {{16.0, 16459.0}, {370.0, 10.0}}, Focused
+                                                          Other, 0x118734a00, {{16.0, 17547.0}, {370.0, 922.0}}, label: 'Related articles, region', Focused
+                                                            Other, 0x118734b40, {{16.0, 17547.0}, {370.0, 10.0}}, Focused
+                                                            Other, 0x118734c80, {{16.0, 17563.0}, {184.0, 23.0}}, label: 'RELATED ARTICLES', value: 2, Focused
+                                                              StaticText, 0x118734dc0, {{16.0, 17563.0}, {184.0, 23.0}}, label: 'RELATED ARTICLES', value: RELATED ARTICLES, Focused
+                                                            Link, 0x118734f00, {{303.0, 17561.0}, {83.0, 26.0}}, label: 'VIEW ALL', Focused
+                                                              StaticText, 0x118735040, {{303.0, 17561.0}, {83.0, 26.0}}, label: 'VIEW ALL', value: VIEW ALL, Focused
+                                                            Other, 0x118735180, {{16.0, 17624.0}, {370.0, 217.0}}, label: 'Black Myth: Wukong’s Creator Just Wrote a Viral AI Manifesto, article', Focused
+                                                              Other, 0x1187352c0, {{16.0, 17624.0}, {370.0, 24.0}}, Focused
+                                                                Other, 0x118735400, {{16.0, 17625.0}, {72.0, 23.0}}, Focused
+                                                                  StaticText, 0x118735540, {{16.0, 17626.0}, {72.0, 21.0}}, label: 'NOV 28', value: NOV 28, Focused
+                                                                Link, 0x118735680, {{95.0, 17628.0}, {77.0, 19.0}}, label: 'FRED GAO', Focused
+                                                                  StaticText, 0x1187357c0, {{95.0, 17628.0}, {77.0, 19.0}}, label: 'FRED GAO', value: FRED GAO, Focused
+                                                              Other, 0x118735900, {{16.0, 17654.0}, {370.0, 72.0}}, label: 'Black Myth: Wukong’s Creator Just Wrote a Viral AI Manifesto', value: 3, Focused
+                                                                Link, 0x118735a40, {{16.0, 17655.0}, {336.0, 59.0}}, label: 'Black Myth: Wukong’s Creator Just Wrote a Viral AI Manifesto', value: 3, Focused
+                                                                  StaticText, 0x118735b80, {{16.0, 17655.0}, {336.0, 59.0}}, label: 'Black Myth: Wukong’s Creator Just Wrote a Viral AI Manifesto', value: Black Myth: Wukong..., Focused
+                                                              StaticText, 0x118735cc0, {{16.0, 17723.0}, {319.0, 105.0}}, label: 'How the Chinese public sees AI: To hell with cyberpunk. To hell with the Dark Enlightenment. The age of free human development is coming.', value: How the Chinese pu..., Focused
+                                                              Other, 0x118735e00, {{16.0, 17775.0}, {370.0, 41.0}}, Focused
+                                                                Switch, 0x118735f40, {{16.0, 17787.0}, {51.0, 29.0}}, label: 'Like', value: 0, Focused
+                                                                Link, 0x118736080, {{110.0, 17792.0}, {18.0, 19.0}}, label: 'Comments', Focused
+                                                                  StaticText, 0x1187361c0, {{110.0, 17792.0}, {18.0, 19.0}}, label: 'Comments', value: 51, Focused
+                                                                Switch, 0x118736300, {{147.0, 17787.0}, {49.0, 29.0}}, label: 'Restack', value: 0, Focused
+                                                            Other, 0x118736440, {{16.0, 17905.0}, {370.0, 217.0}}, label: 'How Chinese Scholars See Trump’s “Donroe Doctrine”, article', Focused
+                                                              Other, 0x118736580, {{16.0, 17905.0}, {370.0, 24.0}}, Focused
+                                                                Other, 0x1187366c0, {{16.0, 17906.0}, {73.0, 23.0}}, Focused
+                                                                  StaticText, 0x118736800, {{16.0, 17907.0}, {73.0, 21.0}}, label: 'MAR 20', value: MAR 20, Focused
+                                                                Link, 0x118736940, {{96.0, 17909.0}, {77.0, 19.0}}, label: 'FRED GAO', Focused
+                                                                  StaticText, 0x118736a80, {{96.0, 17909.0}, {77.0, 19.0}}, label: 'FRED GAO', value: FRED GAO, Focused
+                                                              Other, 0x118736bc0, {{16.0, 17936.0}, {370.0, 71.0}}, label: 'How Chinese Scholars See Trump’s “Donroe Doctrine”', value: 3, Focused
+                                                                Link, 0x118736d00, {{16.0, 17936.0}, {310.0, 60.0}}, label: 'How Chinese Scholars See Trump’s “Donroe Doctrine”', value: 3, Focused
+                                                                  StaticText, 0x118736e40, {{16.0, 17936.0}, {310.0, 60.0}}, label: 'How Chinese Scholars See Trump’s “Donroe Doctrine”', value: How Chinese Schola..., Focused
+                                                              StaticText, 0x118736f80, {{16.0, 18004.0}, {367.0, 80.0}}, label: 'Professor Zhao Minghao analyzes how the U.S. is locking down the Western Hemisphere to sustain its global hegemony', value: Professor Zhao Min..., Focused
+                                                              Other, 0x1187370c0, {{16.0, 18056.0}, {370.0, 41.0}}, Focused
+                                                                Switch, 0x118737200, {{16.0, 18068.0}, {41.0, 29.0}}, label: 'Like', value: 0, Focused
+                                                                Link, 0x118737340, {{101.0, 18073.0}, {8.0, 19.0}}, label: 'Comments', Focused
+                                                                  StaticText, 0x118737480, {{101.0, 18073.0}, {8.0, 19.0}}, label: 'Comments', value: 1, Focused
+                                                                Switch, 0x1187375c0, {{128.0, 18068.0}, {35.0, 29.0}}, label: 'Restack', value: 0, Focused
+                                                            Other, 0x118737700, {{16.0, 18186.0}, {370.0, 218.0}}, label: 'DeepSeek’s Liang Wenfeng Breaks His Silence, article', Focused
+                                                              Other, 0x118737840, {{16.0, 18186.0}, {370.0, 25.0}}, Focused
+                                                                Other, 0x118737980, {{16.0, 18187.0}, {66.0, 23.0}}, Focused
+                                                                  StaticText, 0x118737ac0, {{16.0, 18188.0}, {67.0, 21.0}}, label: 'JUL 23', value: JUL 23, Focused
+                                                                Link, 0x118737c00, {{90.0, 18190.0}, {77.0, 19.0}}, label: 'FRED GAO', Focused
+                                                                  StaticText, 0x118737d40, {{90.0, 18190.0}, {77.0, 19.0}}, label: 'FRED GAO', value: FRED GAO, Focused
+                                                              Other, 0x118737e80, {{16.0, 18217.0}, {370.0, 71.0}}, label: 'DeepSeek’s Liang Wenfeng Breaks His Silence', value: 3, Focused
+                                                                Link, 0x118738000, {{16.0, 18217.0}, {293.0, 60.0}}, label: 'DeepSeek’s Liang Wenfeng Breaks His Silence', value: 3, Focused
+                                                                  StaticText, 0x118738140, {{16.0, 18217.0}, {293.0, 60.0}}, label: 'DeepSeek’s Liang Wenfeng Breaks His Silence', value: DeepSeek’s Liang W..., Focused
+                                                              StaticText, 0x118738280, {{16.0, 18285.0}, {361.0, 131.0}}, label: 'In a rare four-hour talk, the reclusive founder reveals an almost Daoist philosophy of AI—AGI as a tide no company can own, he argues China’s only real gap with America is compute.', value: In a rare four-hou..., Focused
+                                                              Other, 0x1187383c0, {{16.0, 18337.0}, {370.0, 41.0}}, Focused
+                                                                Switch, 0x118738500, {{16.0, 18349.0}, {43.0, 29.0}}, label: 'Like', value: 0, Focused
+                                                                Link, 0x118738640, {{102.0, 18354.0}, {16.0, 19.0}}, label: 'Comments', Focused
+                                                                  StaticText, 0x118738780, {{102.0, 18354.0}, {16.0, 19.0}}, label: 'Comments', value: 11, Focused
+                                                                Switch, 0x1187388c0, {{137.0, 18349.0}, {44.0, 29.0}}, label: 'Restack', value: 0, Focused
+                                                      Other, 0x118738a00, {{0.0, 18468.0}, {402.0, 346.0}}, label: 'content information', Focused
+                                                        Link, 0x118738b40, {{131.0, 18548.0}, {140.0, 31.0}}, label: 'Inside China', Focused
+                                                          StaticText, 0x118738c80, {{131.0, 18548.0}, {140.0, 31.0}}, label: 'Inside China', value: Inside China, Focused
+                                                        Other, 0x118738dc0, {{16.0, 18588.0}, {370.0, 44.0}}, Focused
+                                                          StaticText, 0x118738f00, {{88.0, 18587.0}, {226.0, 44.0}}, label: 'A newsletter about Chinese politics, youth culture, economy, and society', value: A newsletter about..., Focused
+                                                        Other, 0x118739040, {{50.0, 18666.0}, {302.0, 27.0}}, Focused
+                                                          Other, 0x118739180, {{50.0, 18666.0}, {40.0, 27.0}}, Focused
+                                                            Link, 0x1187392c0, {{50.0, 18670.0}, {40.0, 23.0}}, label: 'About', Focused
+                                                              StaticText, 0x118739400, {{50.0, 18670.0}, {40.0, 23.0}}, label: 'About', value: About, Focused
+                                                          Other, 0x118739540, {{105.0, 18666.0}, {49.0, 27.0}}, Focused
+                                                            Link, 0x118739680, {{105.0, 18670.0}, {49.0, 23.0}}, label: 'Archive', Focused
+                                                              StaticText, 0x1187397c0, {{105.0, 18670.0}, {49.0, 23.0}}, label: 'Archive', value: Archive, Focused
+                                                          Other, 0x118739900, {{169.0, 18666.0}, {116.0, 27.0}}, Focused
+                                                            Link, 0x118739a40, {{169.0, 18670.0}, {116.0, 23.0}}, label: 'Recommendations', Focused
+                                                              StaticText, 0x118739b80, {{169.0, 18670.0}, {116.0, 23.0}}, label: 'Recommendations', value: Recommendations, Focused
+                                                          Other, 0x118739cc0, {{301.0, 18666.0}, {51.0, 27.0}}, Focused
+                                                            Link, 0x118739e00, {{301.0, 18670.0}, {51.0, 23.0}}, label: 'Sitemap', Focused
+                                                              StaticText, 0x118739f40, {{301.0, 18670.0}, {51.0, 23.0}}, label: 'Sitemap', value: Sitemap, Focused
+                                                        Other, 0x11873a080, {{16.0, 18723.0}, {370.0, 43.0}}, label: 'form', Focused
+                                                          Other, 0x11873a1c0, {{15.0, 18722.0}, {1.0, 2.0}}, label: 'Email address', Focused
+                                                            StaticText, 0x11873a300, {{15.0, 18722.0}, {117.0, 25.0}}, label: 'Email address', value: Email address, Focused
+                                                          TextField, 0x11873a440, {{16.0, 18723.0}, {258.0, 43.0}}, label: 'Email address', placeholderValue: 'Your email address', value: Your email address, Focused
+                                                          Button, 0x11873a580, {{273.0, 18723.0}, {113.0, 43.0}}, label: 'Subscribe', Focused
+                                                      Other, 0x11873a6c0, {{0.0, 18813.0}, {402.0, 10.0}}, Focused
+                                                      StaticText, 0x11873a800, {{46.0, 18835.0}, {110.0, 16.0}}, label: '© 2026 Fred Gao ·', value: © 2026 Fred Gao · , Focused
+                                                      Link, 0x11873a940, {{155.0, 18835.0}, {42.0, 16.0}}, label: 'Privacy', Focused
+                                                        StaticText, 0x11873aa80, {{155.0, 18835.0}, {42.0, 16.0}}, label: 'Privacy', value: Privacy, Focused
+                                                      StaticText, 0x11873abc0, {{196.0, 18835.0}, {16.0, 16.0}}, label: '∙', value:  ∙ , Focused
+                                                      Link, 0x11873ad00, {{211.0, 18835.0}, {35.0, 16.0}}, label: 'Terms', Focused
+                                                        StaticText, 0x11873ae40, {{211.0, 18835.0}, {35.0, 16.0}}, label: 'Terms', value: Terms, Focused
+                                                      StaticText, 0x11873af80, {{245.0, 18835.0}, {16.0, 16.0}}, label: '∙', value:  ∙ , Focused
+                                                      Link, 0x11873b0c0, {{260.0, 18835.0}, {96.0, 16.0}}, label: 'Collection notice', Focused
+                                                        StaticText, 0x11873b200, {{260.0, 18835.0}, {96.0, 16.0}}, label: 'Collection notice', value: Collection notice, Focused
+                                                      Link, 0x11873b340, {{103.0, 18871.0}, {119.0, 16.0}}, label: 'Start your Substack', Focused
+                                                        StaticText, 0x11873b480, {{103.0, 18871.0}, {119.0, 16.0}}, label: 'Start your Substack', value: Start your Substack, Focused
+                                                      Link, 0x11873b5c0, {{247.0, 18871.0}, {70.0, 16.0}}, label: 'Get the app', Focused
+                                                        StaticText, 0x11873b700, {{247.0, 18871.0}, {70.0, 16.0}}, label: 'Get the app', value: Get the app, Focused
+                                                      Other, 0x11873b840, {{16.0, 18905.0}, {370.0, 41.0}}, Focused
+                                                        Link, 0x11873b980, {{42.0, 18907.0}, {53.0, 16.0}}, label: 'Substack', Focused
+                                                          StaticText, 0x11873bac0, {{42.0, 18907.0}, {53.0, 16.0}}, label: 'Substack', value: Substack, Focused
+                                                        StaticText, 0x11873bc00, {{97.0, 18907.0}, {90.0, 16.0}}, label: 'is the home for', value: is the home for , Focused
+                                                        Link, 0x11873bd40, {{186.0, 18907.0}, {43.0, 16.0}}, label: 'writing,', Focused
+                                                          StaticText, 0x11873be80, {{186.0, 18907.0}, {43.0, 16.0}}, label: 'writing,', value: writing,, Focused
+                                                        Link, 0x11873c000, {{231.0, 18907.0}, {67.0, 16.0}}, label: 'podcasting,', Focused
+                                                          StaticText, 0x11873c140, {{231.0, 18907.0}, {67.0, 16.0}}, label: 'podcasting,', value: podcasting,, Focused
+                                                        StaticText, 0x11873c280, {{301.0, 18907.0}, {25.0, 16.0}}, label: 'and', value: and , Focused
+                                                        Link, 0x11873c3c0, {{174.0, 18907.0}, {186.0, 36.0}}, label: 'media founders.', Focused
+                                                          StaticText, 0x11873c500, {{174.0, 18907.0}, {186.0, 36.0}}, label: 'media founders.', value: media founders., Focused
+                                                      Other, 0x11873c640, {{0.0, 116.0}, {402.0, 10.0}}, Focused
+                                                      Other, 0x11873c780, {{0.0, 702.0}, {402.0, 32.0}}, label: 'Notifications, region', Focused
+                                                      Other, 0x11873c8c0, {{0.0, 116.0}, {402.0, 10.0}}, Focused
+                                            Other, 0x11873ca00, {{0.0, 0.0}, {402.0, 874.0}}
+                                            Other, 0x11873cb40, {{0.0, 798.0}, {402.0, 76.0}}
+                                            Other, 0x11873cc80, {{369.0, 116.0}, {30.0, 682.0}}, label: 'Vertical scroll bar, 28 pages', value: 0%
+                                              Other, 0x11873cdc0, {{396.0, 788.0}, {3.0, 7.0}}
+                                            Other, 0x11873cf00, {{62.0, 765.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                              Other, 0x11873d040, {{330.0, 792.0}, {7.0, 3.0}}
+                                            Other, 0x11873d180, {{369.0, 116.0}, {30.0, 682.0}}, label: 'Vertical scroll bar, 28 pages', value: 0%
+                                              Other, 0x11873d2c0, {{396.0, 788.0}, {3.0, 7.0}}
+                                            Other, 0x11873d400, {{62.0, 765.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                              Other, 0x11873d540, {{330.0, 792.0}, {7.0, 3.0}}
+                                    Toolbar, 0x11873d680, {{7.0, 798.0}, {388.0, 48.0}}, identifier: 'BottomBrowserToolbar', label: 'Toolbar'
+                                      Other, 0x11873d7c0, {{7.0, 798.0}, {388.0, 48.0}}
+                                        Other, 0x11873d900, {{17.0, 798.0}, {368.0, 48.0}}
+                                          Other, 0x11873da40, {{17.0, 798.0}, {368.0, 48.0}}
+                                            Other, 0x11873db80, {{17.0, 798.0}, {0.0, 0.0}}
+                                              Other, 0x11873dcc0, {{17.0, 798.0}, {48.0, 48.0}}
+                                                Other, 0x11873de00, {{17.0, 798.0}, {48.0, 48.0}}
+                                                  Other, 0x11873df40, {{22.0, 803.0}, {38.0, 38.0}}
+                                                    Other, 0x11873e080, {{22.0, 803.0}, {38.0, 38.0}}
+                                                      Button, 0x11873e1c0, {{22.0, 803.0}, {38.0, 38.0}}, identifier: 'BackButton', label: 'Back', Disabled
+                                              Other, 0x11873e300, {{225.3, 798.0}, {159.7, 48.0}}
+                                                Other, 0x11873e440, {{225.3, 798.0}, {50.7, 48.0}}
+                                                  Other, 0x11873e580, {{230.3, 803.0}, {40.7, 38.0}}
+                                                    Other, 0x11873e6c0, {{230.3, 803.0}, {40.7, 38.0}}
+                                                      Button, 0x11873e800, {{230.3, 803.0}, {40.7, 38.0}}, identifier: 'ShareButton', label: 'Share'
+                                                Other, 0x11873e940, {{280.0, 798.0}, {49.0, 48.0}}
+                                                  Other, 0x11873ea80, {{285.0, 803.0}, {39.0, 38.0}}
+                                                    Other, 0x11873ebc0, {{285.0, 803.0}, {39.0, 38.0}}
+                                                      Button, 0x11873ed00, {{285.0, 803.0}, {39.0, 38.0}}, identifier: 'ReloadButton', label: 'Reload'
+                                                Other, 0x11873ee40, {{333.0, 798.0}, {52.0, 48.0}}
+                                                  Other, 0x11873ef80, {{338.0, 803.0}, {42.0, 38.0}}
+                                                    Other, 0x11873f0c0, {{338.0, 803.0}, {42.0, 38.0}}
+                                                      Button, 0x11873f200, {{338.0, 803.0}, {42.0, 38.0}}, identifier: 'OpenInSafariButton', label: 'Open in Safari'
+                      Other, 0x11873f340, {{0.0, 0.0}, {0.0, 0.0}}
+                Other, 0x11873f480, {{0.0, 64.0}, {24.0, 810.0}}
+    Window, 0x11873f5c0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x11873f700, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x11873f840, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x11c758140, pid: 25861, label: 'Morning Page'
+Query chain:
+ →Find: Target Application 'com.morningpage.app'
+  Output: {
+    Application, 0x11873f980, pid: 25861, label: 'Morning Page'
+  }

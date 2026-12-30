@@ -1,0 +1,1131 @@
+Attributes: Application, 0x1187a0f00, pid: 18640, label: 'Morning Page'
+Element subtree:
+ →Application, 0x1187a0f00, pid: 18640, label: 'Morning Page'
+    Window (Main), 0x1187a0a00, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x1187a0b40, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1187a0c80, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x1187a0dc0, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x1187a0500, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x1187a0640, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x1187a0780, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x1187a08c0, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x1187a03c0, {{0.0, 0.0}, {804.0, 1748.0}}
+                      Other, 0x1187a1180, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x1187a1040, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x1187a1540, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x1187a1680, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x1187a3480, {{0.0, 0.0}, {402.0, 874.0}}
+                                Other, 0x1187a17c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x1187a1900, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'BrowserView?IsPageLoaded=true&WebViewProcessID=18777'
+                                    Other, 0x1187a1a40, {{0.0, 62.0}, {402.0, 54.0}}, identifier: 'TopBrowserBar'
+                                      Button, 0x1187a3340, {{16.0, 65.0}, {44.0, 44.0}}, identifier: 'Close', label: 'Close'
+                                      Button, 0x1187a1b80, {{26.0, 65.0}, {350.0, 44.0}}, identifier: 'URL', label: 'Address', value: ‎economictimes.com
+                                        Other, 0x1187a3200, {{120.3, 70.7}, {161.0, 20.3}}, identifier: 'URL', label: 'Address', value: 27%, ‎economictime...
+                                        Button, 0x1187a30c0, {{342.0, 65.0}, {44.0, 44.0}}, identifier: 'MoreMenuButton', label: 'Page Menu'
+                                    Other, 0x1187a2bc0, {{0.0, 0.0}, {402.0, 20.0}}
+                                    Other, 0x1187a2f80, {{0.0, 0.0}, {402.0, 874.0}}
+                                      Other, 0x1187a2e40, {{0.0, 0.0}, {402.0, 874.0}}
+                                        WebView, 0x1187a2d00, {{0.0, 0.0}, {402.0, 874.0}}
+                                          WebView, 0x1187a26c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                            Other, 0x1187a2a80, {{0.0, 0.0}, {402.0, 874.0}}
+                                              Other, 0x1187a2940, {{0.0, 0.0}, {402.0, 156.0}}
+                                              Other, 0x1187a2800, {{0.0, 758.0}, {402.0, 116.0}}
+                                            WebView, 0x1187a21c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                              Other, 0x1187a2580, {{0.0, 0.0}, {402.0, 874.0}}
+                                                Other, 0x1187a2440, {{0.0, 0.0}, {402.0, 874.0}}
+                                                  Other, 0x1187a2300, {{0.0, 115.0}, {402.0, 874.0}}
+                                                    Other, 0x1187a2080, {{0.0, 115.0}, {402.0, 7808.0}}, label: 'India's 10-year bond posts best day in a week as oil retreats - The Economic Times', Focused
+                                                      Other, 0x1187a1e00, {{47.0, 130.0}, {308.0, 31.0}}, Focused
+                                                        Link, 0x1187a1f40, {{77.0, 130.0}, {248.0, 27.0}}, label: 'The Economic Times', Focused
+                                                          Image, 0x1187a1cc0, {{77.0, 130.0}, {248.0, 27.0}}, label: 'The Economic Times', Focused
+                                                      Other, 0x118795680, {{0.0, 134.0}, {80.0, 21.0}}, Focused
+                                                        StaticText, 0x118795e00, {{0.0, 133.0}, {80.0, 22.0}}, label: 'Welcome', value: Welcome, Focused
+                                                      Other, 0x118795b80, {{0.0, 154.0}, {80.0, 22.0}}, Focused
+                                                        StaticText, 0x118795cc0, {{0.0, 154.0}, {39.0, 22.0}}, label: 'User', value: User, Focused
+                                                      Other, 0x118797ac0, {{0.0, 132.0}, {44.0, 27.0}}, Focused
+                                                      Other, 0x118794dc0, {{0.0, 158.0}, {46.0, 17.0}}, Focused
+                                                        StaticText, 0x118794f00, {{0.0, 158.0}, {46.0, 17.0}}, label: 'Sign in', value: Sign in, Focused
+                                                      Link, 0x118794c80, {{0.0, 213.0}, {127.0, 19.0}}, label: 'Download ET App', Focused
+                                                        StaticText, 0x118797c00, {{0.0, 213.0}, {127.0, 19.0}}, label: 'Download ET App', value: Download ET App, Focused
+                                                      Link, 0x118797980, {{0.0, 258.0}, {183.0, 19.0}}, label: 'Download ETMarkets App', Focused
+                                                        StaticText, 0x118795040, {{0.0, 258.0}, {183.0, 19.0}}, label: 'Download ETMarkets App', value: Download ETMarkets..., Focused
+                                                      Other, 0x118796080, {{0.0, 296.0}, {282.0, 1202.0}}, Focused
+                                                        Other, 0x118795f40, {{0.0, 296.0}, {282.0, 41.0}}, Focused
+                                                          Link, 0x118796a80, {{0.0, 303.0}, {63.0, 27.0}}, label: 'Home', Focused
+                                                            StaticText, 0x118795400, {{0.0, 303.0}, {63.0, 27.0}}, label: 'Home', value: Home, Focused
+                                                        Other, 0x118795540, {{0.0, 337.0}, {282.0, 1161.0}}, Focused
+                                                          Other, 0x1187952c0, {{0.0, 337.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187957c0, {{0.0, 344.0}, {89.0, 27.0}}, label: 'ETPrime', Focused
+                                                              StaticText, 0x118794b40, {{0.0, 344.0}, {89.0, 27.0}}, label: 'ETPrime', value: ETPrime, Focused
+                                                          Other, 0x118795180, {{0.0, 377.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x118794a00, {{0.0, 384.0}, {85.0, 27.0}}, label: 'Markets', Focused
+                                                              StaticText, 0x118796bc0, {{0.0, 384.0}, {85.0, 27.0}}, label: 'Markets', value: Markets, Focused
+                                                          Other, 0x118794500, {{0.0, 417.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187943c0, {{0.0, 424.0}, {22.0, 27.0}}, label: 'AI', Focused
+                                                              StaticText, 0x11879b700, {{0.0, 424.0}, {22.0, 27.0}}, label: 'AI', value: AI, Focused
+                                                          Other, 0x11879bac0, {{0.0, 457.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x11879b980, {{0.0, 464.0}, {59.0, 27.0}}, label: 'ET TV', Focused
+                                                              StaticText, 0x11879b840, {{0.0, 464.0}, {59.0, 27.0}}, label: 'ET TV', value: ET TV, Focused
+                                                          Other, 0x11879b200, {{0.0, 497.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x11879b5c0, {{0.0, 504.0}, {97.0, 27.0}}, label: 'Spotlight', Focused
+                                                              StaticText, 0x11879b480, {{0.0, 504.0}, {97.0, 27.0}}, label: 'Spotlight', value: Spotlight, Focused
+                                                          Other, 0x11879b340, {{0.0, 537.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x11879b0c0, {{0.0, 544.0}, {75.0, 27.0}}, label: 'ePaper', Focused
+                                                              StaticText, 0x11879ae40, {{0.0, 544.0}, {75.0, 27.0}}, label: 'ePaper', value: ePaper, Focused
+                                                          Other, 0x11879bd40, {{0.0, 577.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x11879a300, {{0.0, 584.0}, {131.0, 27.0}}, label: 'ET AI@Work', Focused
+                                                              StaticText, 0x118798b40, {{0.0, 584.0}, {131.0, 27.0}}, label: 'ET AI@Work', value: ET AI@Work, Focused
+                                                          Other, 0x118798a00, {{0.0, 617.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x118798780, {{0.0, 624.0}, {130.0, 27.0}}, label: 'Market Data', Focused
+                                                              StaticText, 0x11879af80, {{0.0, 624.0}, {130.0, 27.0}}, label: 'Market Data', value: Market Data, Focused
+                                                          Other, 0x1187997c0, {{0.0, 657.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x118798c80, {{0.0, 664.0}, {58.0, 27.0}}, label: 'News', Focused
+                                                              StaticText, 0x11879a440, {{0.0, 664.0}, {58.0, 27.0}}, label: 'News', value: News, Focused
+                                                          Other, 0x118799040, {{0.0, 697.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187992c0, {{0.0, 704.0}, {89.0, 27.0}}, label: 'Industry', Focused
+                                                              StaticText, 0x118798140, {{0.0, 704.0}, {89.0, 27.0}}, label: 'Industry', value: Industry, Focused
+                                                          Other, 0x118798000, {{0.0, 737.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x118799180, {{0.0, 744.0}, {159.0, 27.0}}, label: 'Future of Work', Focused
+                                                              StaticText, 0x118799680, {{0.0, 744.0}, {159.0, 27.0}}, label: 'Future of Work', value: Future of Work, Focused
+                                                          Other, 0x118799400, {{0.0, 777.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x118798f00, {{0.0, 784.0}, {46.0, 27.0}}, label: 'SME', Focused
+                                                              StaticText, 0x118798640, {{0.0, 784.0}, {46.0, 27.0}}, label: 'SME', value: SME, Focused
+                                                          Other, 0x118799540, {{0.0, 817.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187983c0, {{0.0, 824.0}, {77.0, 27.0}}, label: 'Politics', Focused
+                                                              StaticText, 0x118798500, {{0.0, 824.0}, {77.0, 27.0}}, label: 'Politics', value: Politics, Focused
+                                                          Other, 0x118793340, {{0.0, 857.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x118793200, {{0.0, 864.0}, {77.0, 27.0}}, label: 'Wealth', Focused
+                                                              StaticText, 0x118790f00, {{0.0, 864.0}, {77.0, 27.0}}, label: 'Wealth', value: Wealth, Focused
+                                                          Other, 0x118793480, {{0.0, 897.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187935c0, {{0.0, 904.0}, {32.0, 27.0}}, label: 'MF', Focused
+                                                              StaticText, 0x118793700, {{0.0, 904.0}, {32.0, 27.0}}, label: 'MF', value: MF, Focused
+                                                          Other, 0x118793840, {{0.0, 937.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x118793980, {{0.0, 944.0}, {50.0, 27.0}}, label: 'Tech', Focused
+                                                              StaticText, 0x118793ac0, {{0.0, 944.0}, {50.0, 27.0}}, label: 'Tech', value: Tech, Focused
+                                                          Other, 0x118793c00, {{0.0, 977.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x118793d40, {{0.0, 984.0}, {64.0, 27.0}}, label: 'World', Focused
+                                                              StaticText, 0x118793e80, {{0.0, 984.0}, {64.0, 27.0}}, label: 'World', value: World, Focused
+                                                          Other, 0x1187a8000, {{0.0, 1017.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187a8140, {{0.0, 1024.0}, {84.0, 27.0}}, label: 'Opinion', Focused
+                                                              StaticText, 0x1187a8280, {{0.0, 1024.0}, {84.0, 27.0}}, label: 'Opinion', value: Opinion, Focused
+                                                          Other, 0x1187a83c0, {{0.0, 1057.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187a8500, {{0.0, 1064.0}, {38.0, 27.0}}, label: 'NRI', Focused
+                                                              StaticText, 0x1187a8640, {{0.0, 1064.0}, {38.0, 27.0}}, label: 'NRI', value: NRI, Focused
+                                                          Other, 0x1187a8780, {{0.0, 1097.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187a88c0, {{0.0, 1104.0}, {92.0, 27.0}}, label: 'Panache', Focused
+                                                              StaticText, 0x1187a8a00, {{0.0, 1104.0}, {92.0, 27.0}}, label: 'Panache', value: Panache, Focused
+                                                          Other, 0x1187a8b40, {{0.0, 1137.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187a8c80, {{0.0, 1144.0}, {102.0, 27.0}}, label: 'Astrology', Focused
+                                                              StaticText, 0x1187a8dc0, {{0.0, 1144.0}, {102.0, 27.0}}, label: 'Astrology', value: Astrology, Focused
+                                                          Other, 0x1187a8f00, {{0.0, 1177.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187a9040, {{0.0, 1184.0}, {73.0, 27.0}}, label: 'Luxury', Focused
+                                                              StaticText, 0x1187a9180, {{0.0, 1184.0}, {73.0, 27.0}}, label: 'Luxury', value: Luxury, Focused
+                                                          Other, 0x1187a92c0, {{0.0, 1217.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187a9400, {{0.0, 1224.0}, {157.0, 27.0}}, label: 'Wealth Edition', Focused
+                                                              StaticText, 0x1187a9540, {{0.0, 1224.0}, {157.0, 27.0}}, label: 'Wealth Edition', value: Wealth Edition, Focused
+                                                          Other, 0x1187a9680, {{0.0, 1257.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187a97c0, {{0.0, 1264.0}, {165.0, 27.0}}, label: 'Advertise on ET', Focused
+                                                              StaticText, 0x1187a9900, {{0.0, 1264.0}, {165.0, 27.0}}, label: 'Advertise on ET', value: Advertise on ET, Focused
+                                                          Other, 0x1187a9a40, {{0.0, 1297.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187a9b80, {{0.0, 1304.0}, {116.0, 27.0}}, label: 'Contact Us', Focused
+                                                              StaticText, 0x1187a9cc0, {{0.0, 1304.0}, {116.0, 27.0}}, label: 'Contact Us', value: Contact Us, Focused
+                                                          Other, 0x1187a9e00, {{0.0, 1337.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187a9f40, {{0.0, 1344.0}, {141.0, 27.0}}, label: 'Saved Stories', Focused
+                                                              StaticText, 0x1187aa080, {{0.0, 1344.0}, {141.0, 27.0}}, label: 'Saved Stories', value: Saved Stories, Focused
+                                                          Other, 0x1187aa1c0, {{0.0, 1377.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187aa300, {{0.0, 1384.0}, {170.0, 27.0}}, label: 'My Subscription', Focused
+                                                              StaticText, 0x1187aa440, {{0.0, 1384.0}, {170.0, 27.0}}, label: 'My Subscription', value: My Subscription, Focused
+                                                          Other, 0x1187aa580, {{0.0, 1417.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187aa6c0, {{0.0, 1424.0}, {131.0, 27.0}}, label: 'Refer & Earn', Focused
+                                                              StaticText, 0x1187aa800, {{0.0, 1424.0}, {131.0, 27.0}}, label: 'Refer & Earn', value: Refer & Earn, Focused
+                                                          Other, 0x1187aa940, {{0.0, 1457.0}, {282.0, 41.0}}, Focused
+                                                            Link, 0x1187aaa80, {{0.0, 1464.0}, {126.0, 27.0}}, label: 'Newsletters', Focused
+                                                              StaticText, 0x1187aabc0, {{0.0, 1464.0}, {126.0, 27.0}}, label: 'Newsletters', value: Newsletters, Focused
+                                                      StaticText, 0x1187aad00, {{159.0, 197.0}, {84.0, 14.0}}, label: 'Advertisement', Focused
+                                                      Other, 0x1187aae40, {{0.0, 487.0}, {402.0, 5691.0}}, label: 'India's 10-year bond posts best day in a week as oil retreats, article', Focused
+                                                        Link, 0x1187aaf80, {{20.0, 507.0}, {55.0, 18.0}}, label: 'BONDS', Focused
+                                                          StaticText, 0x1187ab0c0, {{20.0, 507.0}, {55.0, 18.0}}, label: 'BONDS', value: BONDS, Focused
+                                                        Link, 0x1187ab200, {{268.0, 508.0}, {54.0, 16.0}}, label: 'Powered By', Focused
+                                                          StaticText, 0x1187ab340, {{268.0, 508.0}, {54.0, 16.0}}, label: 'Powered By', value: Powered By, Focused
+                                                        Other, 0x1187ab480, {{0.0, 551.0}, {402.0, 112.0}}, label: 'India's 10-year bond posts best day in a week as oil retreats', value: 1, Focused
+                                                          StaticText, 0x1187ab5c0, {{20.0, 551.0}, {343.0, 112.0}}, label: 'India's 10-year bond posts best day in a week as oil retreats', value: India's 10-year bo..., Focused
+                                                        Other, 0x1187ab700, {{0.0, 674.0}, {402.0, 302.0}}, Focused
+                                                          Image, 0x1187ab840, {{0.0, 674.0}, {402.0, 302.0}}, label: 'Article Image', Focused
+                                                          StaticText, 0x1187ab980, {{320.0, 675.0}, {78.0, 16.0}}, label: 'ETMarkets.com', value: ETMarkets.com, Focused
+                                                        Other, 0x1187abac0, {{25.0, 996.0}, {357.0, 17.0}}, Focused
+                                                          StaticText, 0x1187abc00, {{25.0, 996.0}, {61.0, 17.0}}, label: 'Synopsis', value: Synopsis, Focused
+                                                        Other, 0x1187abd40, {{25.0, 1013.0}, {357.0, 201.0}}, Focused
+                                                          StaticText, 0x1187abe80, {{25.0, 1018.0}, {356.0, 196.0}}, label: 'Indian government bonds advanced on Wednesday as softer oil prices and lower US Treasury yields lifted sentiment. The benchmark 2036 bond yield dropped three basis points to 7.2707%, its lowest in a week. Despite severe liquidity tightness and expectations of partial acceptance, the central bank accepted the full sale amounts. Treasury bill yields were 6.09%, 6.62% and 6.71%, while traders watched RBI liquidity moves and heavy upcoming issuance.', value: Indian government ..., Focused
+                                                        Link, 0x1187ac000, {{199.0, 1250.0}, {92.0, 27.0}}, label: 'Google preferences in ET', Focused
+                                                          Image, 0x1187ac140, {{199.0, 1250.0}, {92.0, 27.0}}, label: 'Google preferences in ET', Focused
+                                                        Link, 0x1187ac280, {{290.0, 1251.0}, {93.0, 26.0}}, label: 'Follow us whatsapp icon', Focused
+                                                          StaticText, 0x1187ac3c0, {{299.0, 1256.0}, {55.0, 15.0}}, label: 'Follow us', value: Follow us, Focused
+                                                          Image, 0x1187ac500, {{359.0, 1256.0}, {14.0, 16.0}}, label: 'whatsapp icon', Focused
+                                                        StaticText, 0x1187ac640, {{20.0, 1286.0}, {47.0, 17.0}}, label: 'Reuters', value: Reuters, Focused
+                                                        Other, 0x1187ac780, {{20.0, 1310.0}, {181.0, 21.0}}, Focused
+                                                          StaticText, 0x1187ac8c0, {{20.0, 1312.0}, {173.0, 17.0}}, label: 'Dec 30, 2026, 05:58:01 PM IST', value: Dec 30, 2026, 05:5..., Focused
+                                                        Other, 0x1187aca00, {{235.0, 1307.0}, {20.0, 26.0}}, Focused
+                                                        Other, 0x1187acb40, {{35.0, 1126.0}, {332.0, 17.0}}, Focused
+                                                          StaticText, 0x1187acc80, {{138.0, 1126.0}, {126.0, 17.0}}, label: 'SHARE THIS NEWS', value: SHARE THIS NEWS, Focused
+                                                        Other, 0x1187acdc0, {{20.0, 1243.0}, {362.0, 55.0}}, Focused
+                                                          StaticText, 0x1187acf00, {{173.0, 1259.0}, {56.0, 26.0}}, label: 'Close', value: Close, Focused
+                                                        Other, 0x1187ad040, {{20.0, 1031.0}, {362.0, 38.0}}, Focused
+                                                          StaticText, 0x1187ad180, {{171.0, 1041.0}, {60.0, 17.0}}, label: 'Font Size', value: Font Size, Focused
+                                                        Other, 0x1187ad2c0, {{20.0, 1069.0}, {362.0, 164.0}}, Focused
+                                                          Other, 0x1187ad400, {{20.0, 1069.0}, {362.0, 55.0}}, label: 'Abc Small', Focused
+                                                            StaticText, 0x1187ad540, {{67.0, 1084.0}, {29.0, 18.0}}, label: 'Abc', value: Abc, Focused
+                                                            StaticText, 0x1187ad680, {{172.0, 1083.0}, {58.0, 26.0}}, label: 'Small', value: Small, Focused
+                                                          Other, 0x1187ad7c0, {{20.0, 1124.0}, {362.0, 55.0}}, label: 'Abc Normal', Focused
+                                                            StaticText, 0x1187ad900, {{69.0, 1137.0}, {34.0, 22.0}}, label: 'Abc', value: Abc, Focused
+                                                            StaticText, 0x1187ada40, {{163.0, 1138.0}, {76.0, 26.0}}, label: 'Normal', value: Normal, Focused
+                                                          Other, 0x1187adb80, {{20.0, 1179.0}, {362.0, 54.0}}, label: 'Abc Large', Focused
+                                                            StaticText, 0x1187adcc0, {{68.0, 1190.0}, {40.0, 26.0}}, label: 'Abc', value: Abc, Focused
+                                                            StaticText, 0x1187ade00, {{172.0, 1193.0}, {58.0, 26.0}}, label: 'Large', value: Large, Focused
+                                                        Other, 0x1187adf40, {{20.0, 1243.0}, {362.0, 55.0}}, Focused
+                                                          StaticText, 0x1187ae080, {{173.0, 1259.0}, {56.0, 26.0}}, label: 'Close', value: Close, Focused
+                                                        Link, 0x1187ae1c0, {{342.0, 1307.0}, {40.0, 26.0}}, label: 'comment icon', Focused
+                                                        Image, 0x1187ae300, {{70.0, 1376.0}, {121.0, 21.0}}, label: 'AI Briefing', Focused
+                                                        Other, 0x1187ae440, {{70.0, 1403.0}, {189.0, 33.0}}, Focused
+                                                          StaticText, 0x1187ae580, {{70.0, 1403.0}, {132.0, 33.0}}, label: 'Listen to this article in summarized format', value: Listen to this art..., Focused
+                                                        Button, 0x1187ae6c0, {{278.0, 1389.0}, {90.0, 33.0}}, label: 'Listen to AI Briefing', Focused
+                                                        Other, 0x1187ae800, {{69.0, 1405.0}, {1.0, 2.0}}, label: 'application status', Focused
+                                                        Link, 0x1187ae940, {{20.0, 1468.0}, {228.0, 27.0}}, label: 'Indian government bonds', Focused
+                                                          StaticText, 0x1187aea80, {{20.0, 1468.0}, {228.0, 27.0}}, label: 'Indian government bonds', value: Indian government ..., Focused
+                                                        StaticText, 0x1187aebc0, {{20.0, 1468.0}, {350.0, 139.0}}, label: 'rose on Wednesday, with the benchmark 10-year yield posting its biggest single-day decline in a week as oil prices and US Treasury yields fell.', value:  rose on Wednesday..., Focused
+                                                        StaticText, 0x1187aed00, {{152.0, 1647.0}, {98.0, 15.0}}, label: 'ADVERTISEMENT', Focused
+                                                        StaticText, 0x1187aee40, {{20.0, 2001.0}, {356.0, 111.0}}, label: 'Crude slid 2.4% to a near two-week low of $87.20 a barrel in Asian trade, while the 10-year US Treasury yield eased to 5.08% from the previous session's high of 5.10%.', value: Crude slid 2.4% to..., Focused
+                                                        StaticText, 0x1187aef80, {{20.0, 2141.0}, {343.0, 111.0}}, label: 'India's benchmark 6.94% 2036 bond yield fell 3 basis points to a one-week low of 7.2707%. Bond yields move inversely to prices.', value: India's benchmark ..., Focused
+                                                        StaticText, 0x1187af0c0, {{20.0, 2281.0}, {344.0, 167.0}}, label: 'A successful Treasury bill auction also lifted sentiment, with the central bank accepting the full sale amount despite traders anticipating partial acceptance in at least one maturity amid an acute liquidity shortage.', value: A successful Treas..., Focused
+                                                        StaticText, 0x1187af200, {{20.0, 2794.0}, {343.0, 111.0}}, label: 'The central bank sold 91-day, 182-day and 364-day bills at yields of 6.09%, 6.62% and 6.71%, respectively, 1-3 basis points lower than last week.', value: The central bank s..., Focused
+                                                        StaticText, 0x1187af340, {{152.0, 2946.0}, {98.0, 15.0}}, label: 'ADVERTISEMENT', Focused
+                                                        StaticText, 0x1187af480, {{20.0, 3299.0}, {360.0, 139.0}}, label: 'Focus is now the Reserve Bank of India's liquidity moves as system liquidity has remained in an acute deficit this fortnight due to tax outflows, forcing banks to rely on central bank cash infusion.', value: Focus is now the R..., Focused
+                                                        Other, 0x1187af5c0, {{20.0, 3453.0}, {362.0, 98.0}}, Focused
+                                                          Link, 0x1187af700, {{20.0, 3453.0}, {362.0, 92.0}}, label: 'masterclass banner', Focused
+                                                            Image, 0x1187af840, {{20.0, 3453.0}, {362.0, 92.0}}, label: 'masterclass banner', Focused
+                                                        Other, 0x1187af980, {{14.0, 3585.0}, {374.0, 26.0}}, Focused
+                                                          StaticText, 0x1187afac0, {{14.0, 3586.0}, {247.0, 24.0}}, label: 'Stocks Recommendations', value: Stocks Recommendat..., Focused
+                                                        Other, 0x1187afc00, {{14.0, 3610.0}, {374.0, 208.0}}, Focused
+                                                          Other, 0x1187afd40, {{31.0, 3637.0}, {272.0, 20.0}}, Focused
+                                                            StaticText, 0x1187afe80, {{31.0, 3643.0}, {142.0, 14.0}}, label: 'Buy | Call Date: Dec 28, 2026', value: Buy | Call Date: D..., Focused
+                                                          Other, 0x1187b0000, {{31.0, 3656.0}, {272.0, 34.0}}, Focused
+                                                            StaticText, 0x1187b0140, {{31.0, 3664.0}, {91.0, 17.0}}, label: 'Suzlon Energy', value: Suzlon Energy, Focused
+                                                          Other, 0x1187b0280, {{31.0, 3689.0}, {272.0, 82.0}}, Focused
+                                                            Other, 0x1187b03c0, {{39.0, 3697.0}, {52.0, 25.0}}, Focused
+                                                              StaticText, 0x1187b0500, {{44.0, 3697.0}, {42.0, 25.0}}, label: 'Potential Upside*', value: Potential Upside*, Focused
+                                                            Other, 0x1187b0640, {{58.0, 3726.0}, {14.0, 19.0}}, Focused
+                                                            Other, 0x1187b0780, {{112.0, 3689.0}, {93.0, 15.0}}, Focused
+                                                              StaticText, 0x1187b08c0, {{112.0, 3689.0}, {33.0, 14.0}}, label: 'Target', value: Target, Focused
+                                                            Other, 0x1187b0a00, {{112.0, 3703.0}, {93.0, 18.0}}, Focused
+                                                              StaticText, 0x1187b0b40, {{112.0, 3703.0}, {16.0, 17.0}}, label: '60', value: 60, Focused
+                                                            Other, 0x1187b0c80, {{205.0, 3689.0}, {93.0, 15.0}}, Focused
+                                                              StaticText, 0x1187b0dc0, {{205.0, 3689.0}, {67.0, 14.0}}, label: 'Current Price', value: Current Price, Focused
+                                                            Other, 0x1187b0f00, {{205.0, 3703.0}, {93.0, 18.0}}, Focused
+                                                              StaticText, 0x1187b1040, {{205.0, 3703.0}, {35.0, 17.0}}, label: '30.48', value: 30.48, Focused
+                                                            Other, 0x1187b1180, {{112.0, 3726.0}, {93.0, 15.0}}, Focused
+                                                              StaticText, 0x1187b12c0, {{112.0, 3726.0}, {71.0, 14.0}}, label: 'Price @ Recos', value: Price @ Recos, Focused
+                                                            Other, 0x1187b1400, {{112.0, 3740.0}, {93.0, 17.0}}, Focused
+                                                              StaticText, 0x1187b1540, {{112.0, 3740.0}, {12.0, 17.0}}, label: '31', value: 31, Focused
+                                                            Other, 0x1187b1680, {{205.0, 3726.0}, {93.0, 39.0}}, Focused
+                                                              Image, 0x1187b17c0, {{205.0, 3736.0}, {90.0, 22.0}}, label: 'ET Lazy Load Image', Focused
+                                                          Other, 0x1187b1900, {{18.0, 3771.0}, {293.0, 29.0}}, Focused
+                                                            StaticText, 0x1187b1a40, {{30.0, 3779.0}, {218.0, 14.0}}, label: 'Brokerage : Motilal Oswal Financial Services', value: Brokerage : Motila..., Focused
+                                                          Other, 0x1187b1b80, {{342.0, 3637.0}, {145.0, 60.0}}, Focused
+                                                            StaticText, 0x1187b1cc0, {{347.0, 3664.0}, {140.0, 32.0}}, label: 'Explore 500+ Stock Recommendations on', value: Explore 500+ Stock..., Focused
+                                                        Other, 0x1187b1e00, {{73.0, 3817.0}, {256.0, 32.0}}, Focused
+                                                          StaticText, 0x1187b1f40, {{80.0, 3824.0}, {242.0, 19.0}}, label: 'Unlock 500+ Stock Recos on App', value: Unlock 500+ Stock ..., Focused
+                                                        Other, 0x1187b2080, {{14.0, 3860.0}, {374.0, 40.0}}, Focused
+                                                          StaticText, 0x1187b21c0, {{14.0, 3860.0}, {370.0, 40.0}}, label: '* Investments in securities are subject to market risks. These are indicative and should not be interpreted as investment advice or guaranteed returns.', value: * Investments in s..., Focused
+                                                        StaticText, 0x1187b2300, {{20.0, 3967.0}, {362.0, 195.0}}, label: '"We have previously highlighted that the RBI could consider cancelling Treasury bill auctions as an effective way to ease the prevailing frictional liquidity deficit arising from higher government cash balances," said Puneet Pal, fixed income head at PGIM India Mutual Fund.', value: "We have previousl..., Focused
+                                                        StaticText, 0x1187b2440, {{20.0, 4191.0}, {348.0, 111.0}}, label: 'Attention is also on the the debt auction calendar for states as well as treasury bills for January-March due at the end of the week.', value: Attention is also ..., Focused
+                                                        StaticText, 0x1187b2580, {{20.0, 4331.0}, {352.0, 167.0}}, label: 'Traders expect heavy issuance of treasury bills, estimating a supply of 320 billion rupees every week, and states are likely to gross borrow around 5.5 trillion rupees ($58.8 billion), a record borrowing calendar for the last quarter of this financial year.', value: Traders expect hea..., Focused
+                                                        StaticText, 0x1187b26c0, {{20.0, 4527.0}, {59.0, 27.0}}, label: 'RATES', value: RATES, Focused
+                                                        StaticText, 0x1187b2800, {{20.0, 4583.0}, {341.0, 55.0}}, label: 'Overnight index swap rates eased in thin trade.', value: Overnight index sw..., Focused
+                                                        StaticText, 0x1187b2940, {{20.0, 4667.0}, {336.0, 111.0}}, label: 'The 1-year swap rate was down 4.5 bps at 6.5825%, while the 2-year swap rate fell 4 bps 6.49%. The liquid 5-year rate gave up 3.75 bps to 6.4775%.', value: The 1-year swap ra..., Focused
+                                                        Other, 0x1187b2a80, {{0.0, 4811.0}, {402.0, 53.0}}, Focused
+                                                          Link, 0x1187b2bc0, {{26.0, 4811.0}, {350.0, 49.0}}, label: 'Google preferences in ET', Focused
+                                                            Image, 0x1187b2d00, {{26.0, 4811.0}, {350.0, 49.0}}, label: 'Google preferences in ET', Focused
+                                                        Image, 0x1187b2e40, {{0.0, 4871.0}, {322.0, 241.0}}, label: 'image0', Focused
+                                                        Image, 0x1187b2f80, {{337.0, 4871.0}, {323.0, 241.0}}, label: 'image1', Focused
+                                                        Image, 0x1187b30c0, {{0.0, 4871.0}, {402.0, 10.0}}, label: 'image2', Focused
+                                                        Image, 0x1187b3200, {{0.0, 4871.0}, {402.0, 10.0}}, label: 'image3', Focused
+                                                        Image, 0x1187b3340, {{0.0, 4871.0}, {402.0, 10.0}}, label: 'image4', Focused
+                                                        Other, 0x1187b3480, {{0.0, 5112.0}, {402.0, 22.0}}, Focused
+                                                          StaticText, 0x1187b35c0, {{0.0, 5112.0}, {121.0, 22.0}}, label: 'Continue Reading', value: Continue Reading, Focused
+                                                        Other, 0x1187b3700, {{20.0, 5753.0}, {362.0, 18.0}}, label: 'READ MORE NEWS ON', value: 3, Focused
+                                                          StaticText, 0x1187b3840, {{20.0, 5753.0}, {187.0, 18.0}}, label: 'READ MORE NEWS ON', value: READ MORE NEWS ON, Focused
+                                                        Other, 0x1187b3980, {{20.0, 5782.0}, {362.0, 27.0}}, Focused
+                                                          Other, 0x1187b3ac0, {{20.0, 5782.0}, {210.0, 27.0}}, Focused
+                                                            Link, 0x1187b3c00, {{31.0, 5787.0}, {188.0, 17.0}}, label: 'INDIAN GOVERNMENT BONDS', Focused
+                                                              StaticText, 0x1187b3d40, {{31.0, 5787.0}, {188.0, 17.0}}, label: 'INDIAN GOVERNMENT BONDS', value: INDIAN GOVERNMENT ..., Focused
+                                                          Other, 0x1187b3e80, {{237.0, 5782.0}, {193.0, 27.0}}, Focused
+                                                            Link, 0x1187b4000, {{248.0, 5787.0}, {171.0, 17.0}}, label: 'INDIA 10-YEAR BOND YIELD', Focused
+                                                              StaticText, 0x1187b4140, {{248.0, 5787.0}, {171.0, 17.0}}, label: 'INDIA 10-YEAR BOND YIELD', value: INDIA 10-YEAR BOND..., Focused
+                                                          Other, 0x1187b4280, {{437.0, 5782.0}, {243.0, 27.0}}, Focused
+                                                            Link, 0x1187b43c0, {{448.0, 5787.0}, {221.0, 17.0}}, label: 'RESERVE BANK OF INDIA LIQUIDITY', Focused
+                                                              StaticText, 0x1187b4500, {{448.0, 5787.0}, {221.0, 17.0}}, label: 'RESERVE BANK OF INDIA LIQUIDITY', value: RESERVE BANK OF IN..., Focused
+                                                          Other, 0x1187b4640, {{687.0, 5782.0}, {166.0, 27.0}}, Focused
+                                                            Link, 0x1187b4780, {{698.0, 5787.0}, {144.0, 17.0}}, label: 'INDIAN BOND MARKET', Focused
+                                                              StaticText, 0x1187b48c0, {{698.0, 5787.0}, {144.0, 17.0}}, label: 'INDIAN BOND MARKET', value: INDIAN BOND MARKET, Focused
+                                                          Other, 0x1187b4a00, {{860.0, 5782.0}, {268.0, 27.0}}, Focused
+                                                            Link, 0x1187b4b40, {{871.0, 5787.0}, {247.0, 17.0}}, label: 'CRUDE OIL PRICES AND INDIAN BONDS', Focused
+                                                              StaticText, 0x1187b4c80, {{871.0, 5787.0}, {247.0, 17.0}}, label: 'CRUDE OIL PRICES AND INDIAN BONDS', value: CRUDE OIL PRICES A..., Focused
+                                                          Other, 0x1187b4dc0, {{1136.0, 5782.0}, {216.0, 27.0}}, Focused
+                                                            Link, 0x1187b4f00, {{1147.0, 5787.0}, {194.0, 17.0}}, label: 'INDIA TREASURY BILL AUCTION', Focused
+                                                              StaticText, 0x1187b5040, {{1147.0, 5787.0}, {194.0, 17.0}}, label: 'INDIA TREASURY BILL AUCTION', value: INDIA TREASURY BIL..., Focused
+                                                        Other, 0x1187b5180, {{31.0, 5829.0}, {304.0, 177.0}}, Focused
+                                                          StaticText, 0x1187b52c0, {{31.0, 5829.0}, {115.0, 23.0}}, label: '(What's moving', value: (What's moving , Focused
+                                                          Link, 0x1187b5400, {{145.0, 5829.0}, {53.0, 23.0}}, label: 'Sensex', Focused
+                                                            StaticText, 0x1187b5540, {{145.0, 5829.0}, {53.0, 23.0}}, label: 'Sensex', value: Sensex, Focused
+                                                          StaticText, 0x1187b5680, {{197.0, 5829.0}, {35.0, 23.0}}, label: 'and', value:  and , Focused
+                                                          Link, 0x1187b57c0, {{231.0, 5829.0}, {39.0, 23.0}}, label: 'Nifty', Focused
+                                                            StaticText, 0x1187b5900, {{231.0, 5829.0}, {39.0, 23.0}}, label: 'Nifty', value: Nifty, Focused
+                                                          StaticText, 0x1187b5a40, {{269.0, 5829.0}, {43.0, 23.0}}, label: 'Track', value:  Track, Focused
+                                                          Link, 0x1187b5b80, {{31.0, 5851.0}, {144.0, 23.0}}, label: 'latest market news', Focused
+                                                            StaticText, 0x1187b5cc0, {{31.0, 5851.0}, {144.0, 23.0}}, label: 'latest market news', value: latest market news, Focused
+                                                          StaticText, 0x1187b5e00, {{174.0, 5851.0}, {8.0, 23.0}}, label: ',', value: , , Focused
+                                                          Link, 0x1187b5f40, {{181.0, 5851.0}, {73.0, 23.0}}, label: 'stock tips', Focused
+                                                            StaticText, 0x1187b6080, {{181.0, 5851.0}, {73.0, 23.0}}, label: 'stock tips', value: stock tips, Focused
+                                                          StaticText, 0x1187b61c0, {{253.0, 5851.0}, {7.0, 23.0}}, label: ',', value: , , Focused
+                                                          Link, 0x1187b6300, {{31.0, 5851.0}, {283.0, 45.0}}, label: 'Budget 2025', Focused
+                                                            StaticText, 0x1187b6440, {{31.0, 5851.0}, {283.0, 45.0}}, label: 'Budget 2025', value: Budget 2025, Focused
+                                                          StaticText, 0x1187b6580, {{67.0, 5873.0}, {7.0, 23.0}}, label: ',', value: , , Focused
+                                                          Link, 0x1187b66c0, {{73.0, 5873.0}, {220.0, 23.0}}, label: 'Share Market on Budget 2025', Focused
+                                                            StaticText, 0x1187b6800, {{73.0, 5873.0}, {220.0, 23.0}}, label: 'Share Market on Budget 2025', value: Share Market on Bu..., Focused
+                                                          StaticText, 0x1187b6940, {{292.0, 5873.0}, {32.0, 23.0}}, label: 'and', value:  and, Focused
+                                                          Link, 0x1187b6a80, {{31.0, 5895.0}, {100.0, 23.0}}, label: 'expert advice', Focused
+                                                            StaticText, 0x1187b6bc0, {{31.0, 5895.0}, {100.0, 23.0}}, label: 'expert advice', value: expert advice, Focused
+                                                          StaticText, 0x1187b6d00, {{130.0, 5895.0}, {29.0, 23.0}}, label: ', on', value: , on , Focused
+                                                          Link, 0x1187b6e40, {{158.0, 5895.0}, {83.0, 23.0}}, label: 'ETMarkets', Focused
+                                                            StaticText, 0x1187b6f80, {{158.0, 5895.0}, {83.0, 23.0}}, label: 'ETMarkets', value: ETMarkets, Focused
+                                                          StaticText, 0x1187b70c0, {{31.0, 5895.0}, {283.0, 89.0}}, label: '. Also, ETMarkets.com is now on Telegram. For fastest news alerts on financial markets, investment strategies and stocks alerts,', value: . Also, ETMarkets...., Focused
+                                                          Link, 0x1187b7200, {{31.0, 5983.0}, {236.0, 23.0}}, label: 'subscribe to our Telegram feeds', Focused
+                                                            StaticText, 0x1187b7340, {{31.0, 5983.0}, {236.0, 23.0}}, label: 'subscribe to our Telegram feeds', value: subscribe to our T..., Focused
+                                                          StaticText, 0x1187b7480, {{266.0, 5983.0}, {12.0, 23.0}}, label: '.)', value:  .), Focused
+                                                        Other, 0x1187b75c0, {{31.0, 5895.0}, {304.0, 67.0}}, Focused
+                                                          StaticText, 0x1187b7700, {{31.0, 5895.0}, {91.0, 23.0}}, label: 'Subscribe to', value: Subscribe to , Focused
+                                                          Link, 0x1187b7840, {{121.0, 5895.0}, {69.0, 23.0}}, label: 'ET Prime', Focused
+                                                            StaticText, 0x1187b7980, {{121.0, 5895.0}, {69.0, 23.0}}, label: 'ET Prime', value: ET Prime, Focused
+                                                          StaticText, 0x1187b7ac0, {{189.0, 5895.0}, {93.0, 23.0}}, label: 'and read the', value:  and read the, Focused
+                                                          Link, 0x1187b7c00, {{31.0, 5917.0}, {178.0, 23.0}}, label: 'Economic Times ePaper', Focused
+                                                            StaticText, 0x1187b7d40, {{31.0, 5917.0}, {178.0, 23.0}}, label: 'Economic Times ePaper', value: Economic Times ePa..., Focused
+                                                          StaticText, 0x1187b7e80, {{208.0, 5917.0}, {83.0, 23.0}}, label: 'Online.and', value:  Online.and, Focused
+                                                          Link, 0x1187b8000, {{31.0, 5939.0}, {101.0, 23.0}}, label: 'Sensex Today', Focused
+                                                            StaticText, 0x1187b8140, {{31.0, 5939.0}, {101.0, 23.0}}, label: 'Sensex Today', value: Sensex Today, Focused
+                                                          StaticText, 0x1187b8280, {{131.0, 5939.0}, {4.0, 23.0}}, label: '.', value: ., Focused
+                                                        Other, 0x1187b83c0, {{31.0, 5961.0}, {304.0, 89.0}}, Focused
+                                                          StaticText, 0x1187b8500, {{31.0, 5961.0}, {151.0, 23.0}}, label: 'Top Trending Stocks:', value: Top Trending Stock..., Focused
+                                                          Link, 0x1187b8640, {{181.0, 5961.0}, {115.0, 23.0}}, label: 'SBI Share Price', Focused
+                                                            StaticText, 0x1187b8780, {{181.0, 5961.0}, {115.0, 23.0}}, label: 'SBI Share Price', value: SBI Share Price, Focused
+                                                          StaticText, 0x1187b88c0, {{295.0, 5961.0}, {7.0, 23.0}}, label: ',', value: , , Focused
+                                                          Link, 0x1187b8a00, {{31.0, 5961.0}, {304.0, 45.0}}, label: 'Axis Bank Share Price', Focused
+                                                            StaticText, 0x1187b8b40, {{31.0, 5961.0}, {304.0, 45.0}}, label: 'Axis Bank Share Price', value: Axis Bank Share Pr..., Focused
+                                                          StaticText, 0x1187b8c80, {{157.0, 5983.0}, {8.0, 23.0}}, label: ',', value: , , Focused
+                                                          Link, 0x1187b8dc0, {{31.0, 5983.0}, {267.0, 45.0}}, label: 'HDFC Bank Share Price', Focused
+                                                            StaticText, 0x1187b8f00, {{31.0, 5983.0}, {267.0, 45.0}}, label: 'HDFC Bank Share Price', value: HDFC Bank Share Pr..., Focused
+                                                          StaticText, 0x1187b9040, {{69.0, 6005.0}, {7.0, 23.0}}, label: ',', value: , , Focused
+                                                          Link, 0x1187b9180, {{75.0, 6005.0}, {144.0, 23.0}}, label: 'Infosys Share Price', Focused
+                                                            StaticText, 0x1187b92c0, {{75.0, 6005.0}, {144.0, 23.0}}, label: 'Infosys Share Price', value: Infosys Share Price, Focused
+                                                          StaticText, 0x1187b9400, {{218.0, 6005.0}, {8.0, 23.0}}, label: ',', value: , , Focused
+                                                          Link, 0x1187b9540, {{31.0, 6005.0}, {289.0, 45.0}}, label: 'Wipro Share Price', Focused
+                                                            StaticText, 0x1187b9680, {{31.0, 6005.0}, {289.0, 45.0}}, label: 'Wipro Share Price', value: Wipro Share Price, Focused
+                                                          StaticText, 0x1187b97c0, {{69.0, 6027.0}, {7.0, 23.0}}, label: ',', value: , , Focused
+                                                          Link, 0x1187b9900, {{75.0, 6027.0}, {131.0, 23.0}}, label: 'NTPC Share Price', Focused
+                                                            StaticText, 0x1187b9a40, {{75.0, 6027.0}, {131.0, 23.0}}, label: 'NTPC Share Price', value: NTPC Share Price, Focused
+                                                        Button, 0x1187b9b80, {{313.0, 5874.0}, {48.0, 23.0}}, label: 'More', Focused
+                                                        Other, 0x1187b9cc0, {{20.0, 5938.0}, {362.0, 24.0}}, label: 'NEXT READ', value: 3, Focused
+                                                          StaticText, 0x1187b9e00, {{30.0, 5938.0}, {95.0, 24.0}}, label: 'NEXT READ', value: NEXT READ, Focused
+                                                        Other, 0x1187b9f40, {{20.0, 5961.0}, {2801.0, 117.0}}, Focused
+                                                          Link, 0x1187ba080, {{41.0, 5992.0}, {279.0, 75.0}}, label: 'Image for Want to Rely Less on Want to Rely Less on Your Monthly Salary? Take the 20% Expense Challenge in 2027', Focused
+                                                            Link, 0x1187ba1c0, {{41.0, 5992.0}, {91.0, 71.0}}, label: 'Image for Want to Rely Less on', Focused
+                                                              Image, 0x1187ba300, {{41.0, 5992.0}, {91.0, 71.0}}, label: 'Image for Want to Rely Less on', Focused
+                                                            Link, 0x1187ba440, {{141.0, 6005.0}, {161.0, 48.0}}, Focused
+                                                              StaticText, 0x1187ba580, {{141.0, 6005.0}, {161.0, 48.0}}, label: 'Want to Rely Less on Your Monthly Salary? Take the 20% Expense Challenge in 2027', value: Want to Rely Less ..., Focused
+                                                          Link, 0x1187ba6c0, {{351.0, 5992.0}, {279.0, 75.0}}, label: 'Image for Softer oil, US yields buoy Softer oil, US yields buoy India bonds ahead of New Year', Focused
+                                                            Link, 0x1187ba800, {{351.0, 5992.0}, {91.0, 71.0}}, label: 'Image for Softer oil, US yields buoy', Focused
+                                                              Image, 0x1187ba940, {{351.0, 5992.0}, {91.0, 71.0}}, label: 'Image for Softer oil, US yields buoy', Focused
+                                                            Link, 0x1187baa80, {{451.0, 6013.0}, {166.0, 33.0}}, Focused
+                                                              StaticText, 0x1187babc0, {{451.0, 6013.0}, {166.0, 33.0}}, label: 'Softer oil, US yields buoy India bonds ahead of New Year', value: Softer oil, US yie..., Focused
+                                                          Link, 0x1187bad00, {{661.0, 5992.0}, {279.0, 75.0}}, label: 'Image for China issues $6 billion in China issues $6 billion in special bonds for goods trade-in funds', Focused
+                                                            Link, 0x1187bae40, {{661.0, 5992.0}, {91.0, 71.0}}, label: 'Image for China issues $6 billion in', Focused
+                                                              Image, 0x1187baf80, {{661.0, 5992.0}, {91.0, 71.0}}, label: 'Image for China issues $6 billion in', Focused
+                                                            Link, 0x1187bb0c0, {{761.0, 6005.0}, {161.0, 48.0}}, Focused
+                                                              StaticText, 0x1187bb200, {{761.0, 6005.0}, {161.0, 48.0}}, label: 'China issues $6 billion in special bonds for goods trade-in funds', value: China issues $6 bi..., Focused
+                                                          Link, 0x1187bb340, {{971.0, 5992.0}, {279.0, 75.0}}, label: 'Image for Primary dealers’ net profits fall Primary dealers’ net profits fall 26% in FY26 as bond yields rise', Focused
+                                                            Link, 0x1187bb480, {{971.0, 5992.0}, {91.0, 71.0}}, label: 'Image for Primary dealers’ net profits fall', Focused
+                                                              Image, 0x1187bb5c0, {{971.0, 5992.0}, {91.0, 71.0}}, label: 'Image for Primary dealers’ net profits fall', Focused
+                                                            Link, 0x1187bb700, {{1071.0, 6005.0}, {166.0, 48.0}}, Focused
+                                                              StaticText, 0x1187bb840, {{1071.0, 6005.0}, {166.0, 48.0}}, label: 'Primary dealers’ net profits fall 26% in FY26 as bond yields rise', value: Primary dealers’ n..., Focused
+                                                          Link, 0x1187bb980, {{1281.0, 5992.0}, {279.0, 75.0}}, label: 'Image for Sebi tightens advertising rules for Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed', Focused
+                                                            Link, 0x1187bbac0, {{1281.0, 5992.0}, {91.0, 71.0}}, label: 'Image for Sebi tightens advertising rules for', Focused
+                                                              Image, 0x1187bbc00, {{1281.0, 5992.0}, {91.0, 71.0}}, label: 'Image for Sebi tightens advertising rules for', Focused
+                                                            Link, 0x1187bbd40, {{1381.0, 5998.0}, {164.0, 63.0}}, Focused
+                                                              StaticText, 0x1187bbe80, {{1381.0, 5998.0}, {164.0, 63.0}}, label: 'Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed', value: Sebi tightens adve..., Focused
+                                                          Link, 0x1187bc000, {{1591.0, 5992.0}, {279.0, 75.0}}, label: 'Image for India bonds slide as US India bonds slide as US debt selloff compounds supply pain', Focused
+                                                            Link, 0x1187bc140, {{1591.0, 5992.0}, {91.0, 71.0}}, label: 'Image for India bonds slide as US', Focused
+                                                              Image, 0x1187bc280, {{1591.0, 5992.0}, {91.0, 71.0}}, label: 'Image for India bonds slide as US', Focused
+                                                            Link, 0x1187bc3c0, {{1691.0, 6013.0}, {166.0, 33.0}}, Focused
+                                                              StaticText, 0x1187bc500, {{1691.0, 6013.0}, {166.0, 33.0}}, label: 'India bonds slide as US debt selloff compounds supply pain', value: India bonds slide ..., Focused
+                                                          Link, 0x1187bc640, {{1901.0, 5992.0}, {279.0, 75.0}}, label: 'Image for Higher US yields, oil drag Higher US yields, oil drag India bonds in muted trade', Focused
+                                                            Link, 0x1187bc780, {{1901.0, 5992.0}, {91.0, 71.0}}, label: 'Image for Higher US yields, oil drag', Focused
+                                                              Image, 0x1187bc8c0, {{1901.0, 5992.0}, {91.0, 71.0}}, label: 'Image for Higher US yields, oil drag', Focused
+                                                            Link, 0x1187bca00, {{2001.0, 6013.0}, {149.0, 33.0}}, Focused
+                                                              StaticText, 0x1187bcb40, {{2001.0, 6013.0}, {149.0, 33.0}}, label: 'Higher US yields, oil drag India bonds in muted trade', value: Higher US yields, ..., Focused
+                                                          Link, 0x1187bcc80, {{2211.0, 5992.0}, {279.0, 75.0}}, label: 'Image for Union Bank of India eyes Union Bank of India eyes $1 billion infrastructure bond sale, bankers say', Focused
+                                                            Link, 0x1187bcdc0, {{2211.0, 5992.0}, {91.0, 71.0}}, label: 'Image for Union Bank of India eyes', Focused
+                                                              Image, 0x1187bcf00, {{2211.0, 5992.0}, {91.0, 71.0}}, label: 'Image for Union Bank of India eyes', Focused
+                                                            Link, 0x1187bd040, {{2311.0, 6005.0}, {151.0, 48.0}}, Focused
+                                                              StaticText, 0x1187bd180, {{2311.0, 6005.0}, {151.0, 48.0}}, label: 'Union Bank of India eyes $1 billion infrastructure bond sale, bankers say', value: Union Bank of Indi..., Focused
+                                                          Link, 0x1187bd2c0, {{2521.0, 5992.0}, {279.0, 75.0}}, label: 'Image for India bonds hemmed in by India bonds hemmed in by oil risks, cash crunch', Focused
+                                                            Link, 0x1187bd400, {{2521.0, 5992.0}, {91.0, 71.0}}, label: 'Image for India bonds hemmed in by', Focused
+                                                              Image, 0x1187bd540, {{2521.0, 5992.0}, {91.0, 71.0}}, label: 'Image for India bonds hemmed in by', Focused
+                                                            Link, 0x1187bd680, {{2621.0, 6013.0}, {162.0, 33.0}}, Focused
+                                                              StaticText, 0x1187bd7c0, {{2621.0, 6013.0}, {162.0, 33.0}}, label: 'India bonds hemmed in by oil risks, cash crunch', value: India bonds hemmed..., Focused
+                                                      Other, 0x1187bd900, {{1.0, 6203.0}, {1395.0, 26.0}}, Focused
+                                                        Other, 0x1187bda40, {{19.0, 6203.0}, {147.0, 26.0}}, label: 'TRENDING IN MARKETS', Focused
+                                                          StaticText, 0x1187bdb80, {{24.0, 6208.0}, {137.0, 15.0}}, label: 'TRENDING IN MARKETS', value: TRENDING IN MARKETS, Focused
+                                                        Other, 0x1187bdcc0, {{173.0, 6203.0}, {202.0, 26.0}}, Focused
+                                                          Link, 0x1187bde00, {{184.0, 6209.0}, {180.0, 14.0}}, label: 'GOLD SILVER RATES LIVE UPDATES', Focused
+                                                            StaticText, 0x1187bdf40, {{184.0, 6209.0}, {180.0, 14.0}}, label: 'GOLD SILVER RATES LIVE UPDATES', value: GOLD SILVER RATES ..., Focused
+                                                        Other, 0x1187be080, {{384.0, 6203.0}, {137.0, 26.0}}, Focused
+                                                          Link, 0x1187be1c0, {{395.0, 6209.0}, {115.0, 14.0}}, label: 'JIO IPO LIVE UPDATES', Focused
+                                                            StaticText, 0x1187be300, {{395.0, 6209.0}, {115.0, 14.0}}, label: 'JIO IPO LIVE UPDATES', value: JIO IPO LIVE UPDATES, Focused
+                                                        Other, 0x1187be440, {{530.0, 6203.0}, {192.0, 26.0}}, Focused
+                                                          Link, 0x1187be580, {{541.0, 6209.0}, {170.0, 14.0}}, label: 'TCS Q2 EARNINGS LIVE UPDATES', Focused
+                                                            StaticText, 0x1187be6c0, {{541.0, 6209.0}, {170.0, 14.0}}, label: 'TCS Q2 EARNINGS LIVE UPDATES', value: TCS Q2 EARNINGS LI..., Focused
+                                                        Other, 0x1187be800, {{731.0, 6203.0}, {218.0, 26.0}}, Focused
+                                                          Link, 0x1187be940, {{742.0, 6209.0}, {196.0, 14.0}}, label: 'GLASS WALL SYSTEMS IPO DAY 3 GMP', Focused
+                                                            StaticText, 0x1187bea80, {{742.0, 6209.0}, {196.0, 14.0}}, label: 'GLASS WALL SYSTEMS IPO DAY 3 GMP', value: GLASS WALL SYSTEMS..., Focused
+                                                        Other, 0x1187bebc0, {{958.0, 6203.0}, {204.0, 26.0}}, Focused
+                                                          Link, 0x1187bed00, {{969.0, 6209.0}, {182.0, 14.0}}, label: 'TEMPSENS INSTRUMENTS IPO GMP', Focused
+                                                            StaticText, 0x1187bee40, {{969.0, 6209.0}, {182.0, 14.0}}, label: 'TEMPSENS INSTRUMENTS IPO GMP', value: TEMPSENS INSTRUMEN..., Focused
+                                                        Other, 0x1187bef80, {{1171.0, 6203.0}, {215.0, 26.0}}, Focused
+                                                          Link, 0x1187bf0c0, {{1182.0, 6209.0}, {193.0, 14.0}}, label: 'DHOOT TRANSMISSION SHARE PRICE', Focused
+                                                            StaticText, 0x1187bf200, {{1182.0, 6209.0}, {193.0, 14.0}}, label: 'DHOOT TRANSMISSION SHARE PRICE', value: DHOOT TRANSMISSION..., Focused
+                                                      Other, 0x1187bf340, {{0.0, 6245.0}, {402.0, 73.0}}, Focused
+                                                        Link, 0x1187bf480, {{20.0, 6256.0}, {104.0, 21.0}}, label: 'Business News //', Focused
+                                                          StaticText, 0x1187bf5c0, {{20.0, 6257.0}, {88.0, 20.0}}, label: 'Business News', value: Business News, Focused
+                                                          StaticText, 0x1187bf700, {{110.0, 6257.0}, {11.0, 20.0}}, label: '//', Focused
+                                                        Link, 0x1187bf840, {{123.0, 6256.0}, {64.0, 21.0}}, label: 'Markets //', Focused
+                                                          StaticText, 0x1187bf980, {{123.0, 6257.0}, {48.0, 20.0}}, label: 'Markets', value: Markets, Focused
+                                                          StaticText, 0x1187bfac0, {{173.0, 6257.0}, {11.0, 20.0}}, label: '//', Focused
+                                                        Link, 0x1187bfc00, {{186.0, 6256.0}, {54.0, 21.0}}, label: 'Bonds //', Focused
+                                                          StaticText, 0x1187bfd40, {{186.0, 6257.0}, {38.0, 20.0}}, label: 'Bonds', value: Bonds, Focused
+                                                          StaticText, 0x1187bfe80, {{226.0, 6257.0}, {11.0, 20.0}}, label: '//', Focused
+                                                        StaticText, 0x1187c0000, {{20.0, 6257.0}, {344.0, 41.0}}, label: 'India's 10-year bond posts best day in a week as oil retreats', value: India's 10-year bo..., Focused
+                                                      Other, 0x1187c0140, {{20.0, 6348.0}, {362.0, 32.0}}, label: 'Browse Company', value: 2, Focused
+                                                        StaticText, 0x1187c0280, {{20.0, 6348.0}, {221.0, 32.0}}, label: 'Browse Company', value: Browse Company, Focused
+                                                      Other, 0x1187c03c0, {{20.0, 6389.0}, {362.0, 151.0}}, Focused
+                                                        Other, 0x1187c0500, {{20.0, 6389.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c0640, {{30.0, 6394.0}, {10.0, 20.0}}, label: 'A', Focused
+                                                            StaticText, 0x1187c0780, {{30.0, 6394.0}, {10.0, 20.0}}, label: 'A', value: A, Focused
+                                                        Other, 0x1187c08c0, {{57.0, 6389.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c0a00, {{67.0, 6394.0}, {10.0, 20.0}}, label: 'B', Focused
+                                                            StaticText, 0x1187c0b40, {{67.0, 6394.0}, {10.0, 20.0}}, label: 'B', value: B, Focused
+                                                        Other, 0x1187c0c80, {{94.0, 6389.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c0dc0, {{104.0, 6394.0}, {10.0, 20.0}}, label: 'C', Focused
+                                                            StaticText, 0x1187c0f00, {{104.0, 6394.0}, {10.0, 20.0}}, label: 'C', value: C, Focused
+                                                        Other, 0x1187c1040, {{131.0, 6389.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c1180, {{141.0, 6394.0}, {10.0, 20.0}}, label: 'D', Focused
+                                                            StaticText, 0x1187c12c0, {{141.0, 6394.0}, {10.0, 20.0}}, label: 'D', value: D, Focused
+                                                        Other, 0x1187c1400, {{168.0, 6389.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c1540, {{178.0, 6394.0}, {9.0, 20.0}}, label: 'E', Focused
+                                                            StaticText, 0x1187c1680, {{178.0, 6394.0}, {9.0, 20.0}}, label: 'E', value: E, Focused
+                                                        Other, 0x1187c17c0, {{205.0, 6389.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c1900, {{216.0, 6394.0}, {8.0, 20.0}}, label: 'F', Focused
+                                                            StaticText, 0x1187c1a40, {{216.0, 6394.0}, {8.0, 20.0}}, label: 'F', value: F, Focused
+                                                        Other, 0x1187c1b80, {{242.0, 6389.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c1cc0, {{252.0, 6394.0}, {10.0, 20.0}}, label: 'G', Focused
+                                                            StaticText, 0x1187c1e00, {{252.0, 6394.0}, {10.0, 20.0}}, label: 'G', value: G, Focused
+                                                        Other, 0x1187c1f40, {{279.0, 6389.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c2080, {{288.0, 6394.0}, {12.0, 20.0}}, label: 'H', Focused
+                                                            StaticText, 0x1187c21c0, {{288.0, 6394.0}, {12.0, 20.0}}, label: 'H', value: H, Focused
+                                                        Other, 0x1187c2300, {{316.0, 6389.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c2440, {{328.0, 6394.0}, {6.0, 20.0}}, label: 'I', Focused
+                                                            StaticText, 0x1187c2580, {{328.0, 6394.0}, {6.0, 20.0}}, label: 'I', value: I, Focused
+                                                        Other, 0x1187c26c0, {{20.0, 6429.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c2800, {{32.0, 6434.0}, {6.0, 20.0}}, label: 'J', Focused
+                                                            StaticText, 0x1187c2940, {{32.0, 6434.0}, {6.0, 20.0}}, label: 'J', value: J, Focused
+                                                        Other, 0x1187c2a80, {{57.0, 6429.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c2bc0, {{67.0, 6434.0}, {10.0, 20.0}}, label: 'K', Focused
+                                                            StaticText, 0x1187c2d00, {{67.0, 6434.0}, {10.0, 20.0}}, label: 'K', value: K, Focused
+                                                        Other, 0x1187c2e40, {{94.0, 6429.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c2f80, {{105.0, 6434.0}, {8.0, 20.0}}, label: 'L', Focused
+                                                            StaticText, 0x1187c30c0, {{105.0, 6434.0}, {8.0, 20.0}}, label: 'L', value: L, Focused
+                                                        Other, 0x1187c3200, {{131.0, 6429.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c3340, {{139.0, 6434.0}, {14.0, 20.0}}, label: 'M', Focused
+                                                            StaticText, 0x1187c3480, {{139.0, 6434.0}, {14.0, 20.0}}, label: 'M', value: M, Focused
+                                                        Other, 0x1187c35c0, {{168.0, 6429.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c3700, {{177.0, 6434.0}, {12.0, 20.0}}, label: 'N', Focused
+                                                            StaticText, 0x1187c3840, {{177.0, 6434.0}, {12.0, 20.0}}, label: 'N', value: N, Focused
+                                                        Other, 0x1187c3980, {{205.0, 6429.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c3ac0, {{215.0, 6434.0}, {10.0, 20.0}}, label: 'O', Focused
+                                                            StaticText, 0x1187c3c00, {{215.0, 6434.0}, {10.0, 20.0}}, label: 'O', value: O, Focused
+                                                        Other, 0x1187c3d40, {{242.0, 6429.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c3e80, {{253.0, 6434.0}, {8.0, 20.0}}, label: 'P', Focused
+                                                            StaticText, 0x1187c4000, {{253.0, 6434.0}, {8.0, 20.0}}, label: 'P', value: P, Focused
+                                                        Other, 0x1187c4140, {{279.0, 6429.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c4280, {{289.0, 6434.0}, {10.0, 20.0}}, label: 'Q', Focused
+                                                            StaticText, 0x1187c43c0, {{289.0, 6434.0}, {10.0, 20.0}}, label: 'Q', value: Q, Focused
+                                                        Other, 0x1187c4500, {{316.0, 6429.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c4640, {{326.0, 6434.0}, {10.0, 20.0}}, label: 'R', Focused
+                                                            StaticText, 0x1187c4780, {{326.0, 6434.0}, {10.0, 20.0}}, label: 'R', value: R, Focused
+                                                        Other, 0x1187c48c0, {{20.0, 6469.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c4a00, {{31.0, 6474.0}, {8.0, 20.0}}, label: 'S', Focused
+                                                            StaticText, 0x1187c4b40, {{31.0, 6474.0}, {8.0, 20.0}}, label: 'S', value: S, Focused
+                                                        Other, 0x1187c4c80, {{57.0, 6469.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c4dc0, {{68.0, 6474.0}, {8.0, 20.0}}, label: 'T', Focused
+                                                            StaticText, 0x1187c4f00, {{68.0, 6474.0}, {8.0, 20.0}}, label: 'T', value: T, Focused
+                                                        Other, 0x1187c5040, {{94.0, 6469.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c5180, {{103.0, 6474.0}, {12.0, 20.0}}, label: 'U', Focused
+                                                            StaticText, 0x1187c52c0, {{103.0, 6474.0}, {12.0, 20.0}}, label: 'U', value: U, Focused
+                                                        Other, 0x1187c5400, {{131.0, 6469.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c5540, {{141.0, 6474.0}, {10.0, 20.0}}, label: 'V', Focused
+                                                            StaticText, 0x1187c5680, {{141.0, 6474.0}, {10.0, 20.0}}, label: 'V', value: V, Focused
+                                                        Other, 0x1187c57c0, {{168.0, 6469.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c5900, {{176.0, 6474.0}, {14.0, 20.0}}, label: 'W', Focused
+                                                            StaticText, 0x1187c5a40, {{176.0, 6474.0}, {14.0, 20.0}}, label: 'W', value: W, Focused
+                                                        Other, 0x1187c5b80, {{205.0, 6469.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c5cc0, {{215.0, 6474.0}, {10.0, 20.0}}, label: 'X', Focused
+                                                            StaticText, 0x1187c5e00, {{215.0, 6474.0}, {10.0, 20.0}}, label: 'X', value: X, Focused
+                                                        Other, 0x1187c5f40, {{242.0, 6469.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c6080, {{252.0, 6474.0}, {10.0, 20.0}}, label: 'Y', Focused
+                                                            StaticText, 0x1187c61c0, {{252.0, 6474.0}, {10.0, 20.0}}, label: 'Y', value: Y, Focused
+                                                        Other, 0x1187c6300, {{279.0, 6469.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c6440, {{290.0, 6474.0}, {8.0, 20.0}}, label: 'Z', Focused
+                                                            StaticText, 0x1187c6580, {{290.0, 6474.0}, {8.0, 20.0}}, label: 'Z', value: Z, Focused
+                                                        Other, 0x1187c66c0, {{316.0, 6469.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c6800, {{328.0, 6474.0}, {6.0, 20.0}}, label: '1', Focused
+                                                            StaticText, 0x1187c6940, {{328.0, 6474.0}, {6.0, 20.0}}, label: '1', value: 1, Focused
+                                                        Other, 0x1187c6a80, {{20.0, 6509.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c6bc0, {{31.0, 6514.0}, {8.0, 20.0}}, label: '2', Focused
+                                                            StaticText, 0x1187c6d00, {{31.0, 6514.0}, {8.0, 20.0}}, label: '2', value: 2, Focused
+                                                        Other, 0x1187c6e40, {{57.0, 6509.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c6f80, {{68.0, 6514.0}, {8.0, 20.0}}, label: '3', Focused
+                                                            StaticText, 0x1187c70c0, {{68.0, 6514.0}, {8.0, 20.0}}, label: '3', value: 3, Focused
+                                                        Other, 0x1187c7200, {{94.0, 6509.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c7340, {{105.0, 6514.0}, {8.0, 20.0}}, label: '4', Focused
+                                                            StaticText, 0x1187c7480, {{105.0, 6514.0}, {8.0, 20.0}}, label: '4', value: 4, Focused
+                                                        Other, 0x1187c75c0, {{131.0, 6509.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c7700, {{142.0, 6514.0}, {8.0, 20.0}}, label: '5', Focused
+                                                            StaticText, 0x1187c7840, {{142.0, 6514.0}, {8.0, 20.0}}, label: '5', value: 5, Focused
+                                                        Other, 0x1187c7980, {{168.0, 6509.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c7ac0, {{179.0, 6514.0}, {8.0, 20.0}}, label: '6', Focused
+                                                            StaticText, 0x1187c7c00, {{179.0, 6514.0}, {8.0, 20.0}}, label: '6', value: 6, Focused
+                                                        Other, 0x1187c7d40, {{205.0, 6509.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187c7e80, {{216.0, 6514.0}, {8.0, 20.0}}, label: '7', Focused
+                                                            StaticText, 0x1187d8000, {{216.0, 6514.0}, {8.0, 20.0}}, label: '7', value: 7, Focused
+                                                        Other, 0x1187d8140, {{242.0, 6509.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187d8280, {{253.0, 6514.0}, {8.0, 20.0}}, label: '8', Focused
+                                                            StaticText, 0x1187d83c0, {{253.0, 6514.0}, {8.0, 20.0}}, label: '8', value: 8, Focused
+                                                        Other, 0x1187d8500, {{279.0, 6509.0}, {30.0, 31.0}}, Focused
+                                                          Link, 0x1187d8640, {{290.0, 6514.0}, {8.0, 20.0}}, label: '9', Focused
+                                                            StaticText, 0x1187d8780, {{290.0, 6514.0}, {8.0, 20.0}}, label: '9', value: 9, Focused
+                                                      Other, 0x1187d88c0, {{20.0, 6554.0}, {362.0, 32.0}}, label: 'Hot on Web', value: 2, Focused
+                                                        StaticText, 0x1187d8a00, {{20.0, 6554.0}, {150.0, 32.0}}, label: 'Hot on Web', value: Hot on Web, Focused
+                                                      Other, 0x1187d8b40, {{20.0, 6590.0}, {362.0, 17.0}}, Focused
+                                                        StaticText, 0x1187d8c80, {{319.0, 6587.0}, {42.0, 18.0}}, label: 'MORE', value: MORE, Focused
+                                                        Other, 0x1187d8dc0, {{20.0, 6590.0}, {272.0, 35.0}}, Focused
+                                                          Link, 0x1187d8f00, {{20.0, 6590.0}, {232.0, 35.0}}, label: 'Horoscope Tomorrow, November 28, 2026', Focused
+                                                            StaticText, 0x1187d9040, {{20.0, 6590.0}, {232.0, 35.0}}, label: 'Horoscope Tomorrow, November 28, 2026', value: Horoscope Tomorrow..., Focused
+                                                        Other, 0x1187d9180, {{20.0, 6630.0}, {281.0, 19.0}}, Focused
+                                                          Link, 0x1187d92c0, {{20.0, 6630.0}, {261.0, 19.0}}, label: 'Horoscope Today, November 27, 2026', Focused
+                                                            StaticText, 0x1187d9400, {{20.0, 6630.0}, {261.0, 19.0}}, label: 'Horoscope Today, November 27, 2026', value: Horoscope Today, N..., Focused
+                                                        Other, 0x1187d9540, {{20.0, 6654.0}, {178.0, 19.0}}, Focused
+                                                          Link, 0x1187d9680, {{20.0, 6654.0}, {159.0, 19.0}}, label: 'Is Apple Down Today ?', Focused
+                                                            StaticText, 0x1187d97c0, {{20.0, 6654.0}, {159.0, 19.0}}, label: 'Is Apple Down Today ?', value: Is Apple Down Toda..., Focused
+                                                        Other, 0x1187d9900, {{198.0, 6654.0}, {145.0, 19.0}}, Focused
+                                                          Link, 0x1187d9a40, {{198.0, 6654.0}, {125.0, 19.0}}, label: 'is microsoft down', Focused
+                                                            StaticText, 0x1187d9b80, {{198.0, 6654.0}, {125.0, 19.0}}, label: 'is microsoft down', value: is microsoft down, Focused
+                                                        Other, 0x1187d9cc0, {{20.0, 6678.0}, {249.0, 19.0}}, Focused
+                                                          Link, 0x1187d9e00, {{20.0, 6677.0}, {229.0, 19.0}}, label: 'free veterans day meals near me', Focused
+                                                            StaticText, 0x1187d9f40, {{20.0, 6677.0}, {229.0, 19.0}}, label: 'free veterans day meals near me', value: free veterans day ..., Focused
+                                                        Other, 0x1187da080, {{20.0, 6701.0}, {170.0, 19.0}}, Focused
+                                                          Link, 0x1187da1c0, {{20.0, 6701.0}, {150.0, 19.0}}, label: 'GTA 6 Launch Timing', Focused
+                                                            StaticText, 0x1187da300, {{20.0, 6701.0}, {150.0, 19.0}}, label: 'GTA 6 Launch Timing', value: GTA 6 Launch Timing, Focused
+                                                        Other, 0x1187da440, {{189.0, 6701.0}, {158.0, 19.0}}, Focused
+                                                          Link, 0x1187da580, {{189.0, 6701.0}, {138.0, 19.0}}, label: 'Anthropic IPO 2026', Focused
+                                                            StaticText, 0x1187da6c0, {{189.0, 6701.0}, {138.0, 19.0}}, label: 'Anthropic IPO 2026', value: Anthropic IPO 2026, Focused
+                                                        Other, 0x1187da800, {{20.0, 6725.0}, {208.0, 19.0}}, Focused
+                                                          Link, 0x1187da940, {{20.0, 6725.0}, {188.0, 19.0}}, label: 'Muhurat Trading 2026 Live', Focused
+                                                            StaticText, 0x1187daa80, {{20.0, 6725.0}, {188.0, 19.0}}, label: 'Muhurat Trading 2026 Live', value: Muhurat Trading 20..., Focused
+                                                        Other, 0x1187dabc0, {{20.0, 6749.0}, {155.0, 19.0}}, Focused
+                                                          Link, 0x1187dad00, {{20.0, 6749.0}, {136.0, 19.0}}, label: 'Stock Market today', Focused
+                                                            StaticText, 0x1187dae40, {{20.0, 6749.0}, {136.0, 19.0}}, label: 'Stock Market today', value: Stock Market today, Focused
+                                                        Other, 0x1187daf80, {{175.0, 6749.0}, {166.0, 19.0}}, Focused
+                                                          Link, 0x1187db0c0, {{175.0, 6749.0}, {146.0, 19.0}}, label: 'Gold Rate Today Live', Focused
+                                                            StaticText, 0x1187db200, {{175.0, 6749.0}, {146.0, 19.0}}, label: 'Gold Rate Today Live', value: Gold Rate Today Live, Focused
+                                                        Other, 0x1187db340, {{20.0, 6773.0}, {178.0, 19.0}}, Focused
+                                                          Link, 0x1187db480, {{20.0, 6773.0}, {158.0, 19.0}}, label: 'Tesla stock price today', Focused
+                                                            StaticText, 0x1187db5c0, {{20.0, 6773.0}, {158.0, 19.0}}, label: 'Tesla stock price today', value: Tesla stock price ..., Focused
+                                                        Other, 0x1187db700, {{20.0, 6797.0}, {198.0, 19.0}}, Focused
+                                                          Link, 0x1187db840, {{20.0, 6796.0}, {178.0, 19.0}}, label: 'Did Ted Cruz lose his seat', Focused
+                                                            StaticText, 0x1187db980, {{20.0, 6796.0}, {178.0, 19.0}}, label: 'Did Ted Cruz lose his seat', value: Did Ted Cruz lose ..., Focused
+                                                        Other, 0x1187dbac0, {{20.0, 6820.0}, {239.0, 19.0}}, Focused
+                                                          Link, 0x1187dbc00, {{20.0, 6820.0}, {219.0, 19.0}}, label: 'Michigan Election Results 2026', Focused
+                                                            StaticText, 0x1187dbd40, {{20.0, 6820.0}, {219.0, 19.0}}, label: 'Michigan Election Results 2026', value: Michigan Election ..., Focused
+                                                        Other, 0x1187dbe80, {{20.0, 6844.0}, {214.0, 19.0}}, Focused
+                                                          Link, 0x1187dc000, {{20.0, 6844.0}, {194.0, 19.0}}, label: 'How to check early Election', Focused
+                                                            StaticText, 0x1187dc140, {{20.0, 6844.0}, {194.0, 19.0}}, label: 'How to check early Election', value: How to check early..., Focused
+                                                        Other, 0x1187dc280, {{20.0, 6868.0}, {259.0, 19.0}}, Focused
+                                                          Link, 0x1187dc3c0, {{20.0, 6868.0}, {239.0, 19.0}}, label: '$20,000 auction house renovation', Focused
+                                                            StaticText, 0x1187dc500, {{20.0, 6868.0}, {239.0, 19.0}}, label: '$20,000 auction house renovation', value: $20,000 auction ho..., Focused
+                                                        Other, 0x1187dc640, {{20.0, 6892.0}, {128.0, 19.0}}, Focused
+                                                          Link, 0x1187dc780, {{20.0, 6892.0}, {108.0, 19.0}}, label: 'Gold rate today', Focused
+                                                            StaticText, 0x1187dc8c0, {{20.0, 6892.0}, {108.0, 19.0}}, label: 'Gold rate today', value: Gold rate today, Focused
+                                                        Other, 0x1187dca00, {{20.0, 6916.0}, {304.0, 19.0}}, Focused
+                                                          Link, 0x1187dcb40, {{20.0, 6915.0}, {285.0, 19.0}}, label: 'Are banks open on US Election Day 2026', Focused
+                                                            StaticText, 0x1187dcc80, {{20.0, 6915.0}, {285.0, 19.0}}, label: 'Are banks open on US Election Day 2026', value: Are banks open on ..., Focused
+                                                        Other, 0x1187dcdc0, {{20.0, 6939.0}, {206.0, 19.0}}, Focused
+                                                          Link, 0x1187dcf00, {{20.0, 6939.0}, {186.0, 19.0}}, label: 'Rachel Apa cause of death', Focused
+                                                            StaticText, 0x1187dd040, {{20.0, 6939.0}, {186.0, 19.0}}, label: 'Rachel Apa cause of death', value: Rachel Apa cause o..., Focused
+                                                      Other, 0x1187dd180, {{20.0, 6621.0}, {362.0, 32.0}}, label: 'In Case you missed it', value: 2, Focused
+                                                        StaticText, 0x1187dd2c0, {{20.0, 6621.0}, {266.0, 32.0}}, label: 'In Case you missed it', value: In Case you missed..., Focused
+                                                      Other, 0x1187dd400, {{20.0, 6657.0}, {362.0, 17.0}}, Focused
+                                                        StaticText, 0x1187dd540, {{319.0, 6654.0}, {42.0, 18.0}}, label: 'MORE', value: MORE, Focused
+                                                        Other, 0x1187dd680, {{20.0, 6659.0}, {272.0, 19.0}}, Focused
+                                                          Link, 0x1187dd7c0, {{20.0, 6659.0}, {146.0, 19.0}}, label: 'Gold Rate Today Live', Focused
+                                                            StaticText, 0x1187dd900, {{20.0, 6659.0}, {146.0, 19.0}}, label: 'Gold Rate Today Live', value: Gold Rate Today Live, Focused
+                                                        Other, 0x1187dda40, {{20.0, 6681.0}, {362.0, 35.0}}, Focused
+                                                          Link, 0x1187ddb80, {{20.0, 6681.0}, {342.0, 35.0}}, label: 'Weekly Horoscope, November 23 - November 29, 2026', Focused
+                                                            StaticText, 0x1187ddcc0, {{20.0, 6681.0}, {342.0, 35.0}}, label: 'Weekly Horoscope, November 23 - November 29, 2026', value: Weekly Horoscope, ..., Focused
+                                                        Other, 0x1187dde00, {{20.0, 6719.0}, {362.0, 35.0}}, Focused
+                                                          Link, 0x1187ddf40, {{20.0, 6718.0}, {332.0, 36.0}}, label: 'Weekly Numerology Horoscope, November 23 - November 29, 2026', Focused
+                                                            StaticText, 0x1187de080, {{20.0, 6718.0}, {332.0, 36.0}}, label: 'Weekly Numerology Horoscope, November 23 - November 29, 2026', value: Weekly Numerology ..., Focused
+                                                        Other, 0x1187de1c0, {{20.0, 6759.0}, {128.0, 19.0}}, Focused
+                                                          Link, 0x1187de300, {{20.0, 6759.0}, {108.0, 19.0}}, label: 'JPL Share Price', Focused
+                                                            StaticText, 0x1187de440, {{20.0, 6759.0}, {108.0, 19.0}}, label: 'JPL Share Price', value: JPL Share Price, Focused
+                                                        Other, 0x1187de580, {{147.0, 6759.0}, {204.0, 19.0}}, Focused
+                                                          Link, 0x1187de6c0, {{147.0, 6759.0}, {184.0, 19.0}}, label: 'Shamonda virus in France', Focused
+                                                            StaticText, 0x1187de800, {{147.0, 6759.0}, {184.0, 19.0}}, label: 'Shamonda virus in France', value: Shamonda virus in ..., Focused
+                                                        Other, 0x1187de940, {{20.0, 6783.0}, {203.0, 19.0}}, Focused
+                                                          Link, 0x1187dea80, {{20.0, 6782.0}, {183.0, 19.0}}, label: 'US midterm election 2026', Focused
+                                                            StaticText, 0x1187debc0, {{20.0, 6782.0}, {183.0, 19.0}}, label: 'US midterm election 2026', value: US midterm electio..., Focused
+                                                        Other, 0x1187ded00, {{20.0, 6806.0}, {178.0, 19.0}}, Focused
+                                                          Link, 0x1187dee40, {{20.0, 6806.0}, {158.0, 19.0}}, label: 'CBSE Date Sheet 2027', Focused
+                                                            StaticText, 0x1187def80, {{20.0, 6806.0}, {158.0, 19.0}}, label: 'CBSE Date Sheet 2027', value: CBSE Date Sheet 2027, Focused
+                                                        Other, 0x1187df0c0, {{20.0, 6830.0}, {232.0, 19.0}}, Focused
+                                                          Link, 0x1187df200, {{20.0, 6830.0}, {212.0, 19.0}}, label: 'The Vvaan OTT release update', Focused
+                                                            StaticText, 0x1187df340, {{20.0, 6830.0}, {212.0, 19.0}}, label: 'The Vvaan OTT release update', value: The Vvaan OTT rele..., Focused
+                                                      Other, 0x1187df480, {{20.0, 6688.0}, {362.0, 33.0}}, label: 'Top Searched Companies', value: 2, Focused
+                                                        StaticText, 0x1187df5c0, {{20.0, 6688.0}, {318.0, 32.0}}, label: 'Top Searched Companies', value: Top Searched Compa..., Focused
+                                                      Other, 0x1187df700, {{20.0, 6724.0}, {362.0, 17.0}}, Focused
+                                                        StaticText, 0x1187df840, {{319.0, 6721.0}, {42.0, 18.0}}, label: 'MORE', value: MORE, Focused
+                                                        Other, 0x1187df980, {{20.0, 6727.0}, {272.0, 19.0}}, Focused
+                                                          Link, 0x1187dfac0, {{20.0, 6726.0}, {114.0, 19.0}}, label: 'IRFC share price', Focused
+                                                            StaticText, 0x1187dfc00, {{20.0, 6726.0}, {114.0, 19.0}}, label: 'IRFC share price', value: IRFC share price, Focused
+                                                        Other, 0x1187dfd40, {{20.0, 6750.0}, {148.0, 19.0}}, Focused
+                                                          Link, 0x1187dfe80, {{20.0, 6750.0}, {128.0, 19.0}}, label: 'Suzlon share price', Focused
+                                                            StaticText, 0x1187e0000, {{20.0, 6750.0}, {128.0, 19.0}}, label: 'Suzlon share price', value: Suzlon share price, Focused
+                                                        Other, 0x1187e0140, {{168.0, 6750.0}, {146.0, 19.0}}, Focused
+                                                          Link, 0x1187e0280, {{168.0, 6750.0}, {126.0, 19.0}}, label: 'IREDA share price', Focused
+                                                            StaticText, 0x1187e03c0, {{168.0, 6750.0}, {126.0, 19.0}}, label: 'IREDA share price', value: IREDA share price, Focused
+                                                        Other, 0x1187e0500, {{20.0, 6774.0}, {188.0, 19.0}}, Focused
+                                                          Link, 0x1187e0640, {{20.0, 6774.0}, {168.0, 19.0}}, label: 'TATA Motors share price', Focused
+                                                            StaticText, 0x1187e0780, {{20.0, 6774.0}, {168.0, 19.0}}, label: 'TATA Motors share price', value: TATA Motors share ..., Focused
+                                                        Other, 0x1187e08c0, {{207.0, 6774.0}, {165.0, 19.0}}, Focused
+                                                          Link, 0x1187e0a00, {{207.0, 6774.0}, {145.0, 19.0}}, label: 'Yes bank share price', Focused
+                                                            StaticText, 0x1187e0b40, {{207.0, 6774.0}, {145.0, 19.0}}, label: 'Yes bank share price', value: Yes bank share price, Focused
+                                                        Other, 0x1187e0c80, {{20.0, 6798.0}, {183.0, 19.0}}, Focused
+                                                          Link, 0x1187e0dc0, {{20.0, 6798.0}, {163.0, 19.0}}, label: 'HDFC Bank share price', Focused
+                                                            StaticText, 0x1187e0f00, {{20.0, 6798.0}, {163.0, 19.0}}, label: 'HDFC Bank share price', value: HDFC Bank share pr..., Focused
+                                                        Other, 0x1187e1040, {{202.0, 6798.0}, {145.0, 19.0}}, Focused
+                                                          Link, 0x1187e1180, {{202.0, 6798.0}, {125.0, 19.0}}, label: 'NHPC share price', Focused
+                                                            StaticText, 0x1187e12c0, {{202.0, 6798.0}, {125.0, 19.0}}, label: 'NHPC share price', value: NHPC share price, Focused
+                                                        Other, 0x1187e1400, {{20.0, 6822.0}, {140.0, 19.0}}, Focused
+                                                          Link, 0x1187e1540, {{20.0, 6822.0}, {121.0, 19.0}}, label: 'RVNL share price', Focused
+                                                            StaticText, 0x1187e1680, {{20.0, 6822.0}, {121.0, 19.0}}, label: 'RVNL share price', value: RVNL share price, Focused
+                                                        Other, 0x1187e17c0, {{160.0, 6822.0}, {125.0, 19.0}}, Focused
+                                                          Link, 0x1187e1900, {{160.0, 6822.0}, {105.0, 19.0}}, label: 'SBI share price', Focused
+                                                            StaticText, 0x1187e1a40, {{160.0, 6822.0}, {105.0, 19.0}}, label: 'SBI share price', value: SBI share price, Focused
+                                                        Other, 0x1187e1b80, {{20.0, 6846.0}, {179.0, 19.0}}, Focused
+                                                          Link, 0x1187e1cc0, {{20.0, 6845.0}, {159.0, 19.0}}, label: 'Tata power share price', Focused
+                                                            StaticText, 0x1187e1e00, {{20.0, 6845.0}, {159.0, 19.0}}, label: 'Tata power share price', value: Tata power share p..., Focused
+                                                        Other, 0x1187e1f40, {{198.0, 6846.0}, {168.0, 19.0}}, Focused
+                                                          Link, 0x1187e2080, {{198.0, 6845.0}, {148.0, 19.0}}, label: 'Tata steel share price', Focused
+                                                            StaticText, 0x1187e21c0, {{198.0, 6845.0}, {148.0, 19.0}}, label: 'Tata steel share price', value: Tata steel share p..., Focused
+                                                        Other, 0x1187e2300, {{20.0, 6869.0}, {190.0, 19.0}}, Focused
+                                                          Link, 0x1187e2440, {{20.0, 6869.0}, {170.0, 19.0}}, label: 'Adani power share price', Focused
+                                                            StaticText, 0x1187e2580, {{20.0, 6869.0}, {170.0, 19.0}}, label: 'Adani power share price', value: Adani power share ..., Focused
+                                                        Other, 0x1187e26c0, {{209.0, 6869.0}, {148.0, 19.0}}, Focused
+                                                          Link, 0x1187e2800, {{209.0, 6869.0}, {128.0, 19.0}}, label: 'Paytm share price', Focused
+                                                            StaticText, 0x1187e2940, {{209.0, 6869.0}, {128.0, 19.0}}, label: 'Paytm share price', value: Paytm share price, Focused
+                                                        Other, 0x1187e2a80, {{20.0, 6893.0}, {133.0, 19.0}}, Focused
+                                                          Link, 0x1187e2bc0, {{20.0, 6893.0}, {113.0, 19.0}}, label: 'PNB share price', Focused
+                                                            StaticText, 0x1187e2d00, {{20.0, 6893.0}, {113.0, 19.0}}, label: 'PNB share price', value: PNB share price, Focused
+                                                        Other, 0x1187e2e40, {{152.0, 6893.0}, {157.0, 19.0}}, Focused
+                                                          Link, 0x1187e2f80, {{152.0, 6893.0}, {137.0, 19.0}}, label: 'Zomato share price', Focused
+                                                            StaticText, 0x1187e30c0, {{152.0, 6893.0}, {137.0, 19.0}}, label: 'Zomato share price', value: Zomato share price, Focused
+                                                        Other, 0x1187e3200, {{20.0, 6917.0}, {129.0, 19.0}}, Focused
+                                                          Link, 0x1187e3340, {{20.0, 6917.0}, {109.0, 19.0}}, label: 'BEL share price', Focused
+                                                            StaticText, 0x1187e3480, {{20.0, 6917.0}, {109.0, 19.0}}, label: 'BEL share price', value: BEL share price, Focused
+                                                        Other, 0x1187e35c0, {{148.0, 6917.0}, {142.0, 19.0}}, Focused
+                                                          Link, 0x1187e3700, {{148.0, 6917.0}, {122.0, 19.0}}, label: 'BHEL share price', Focused
+                                                            StaticText, 0x1187e3840, {{148.0, 6917.0}, {122.0, 19.0}}, label: 'BHEL share price', value: BHEL share price, Focused
+                                                        Other, 0x1187e3980, {{20.0, 6941.0}, {149.0, 19.0}}, Focused
+                                                          Link, 0x1187e3ac0, {{20.0, 6941.0}, {129.0, 19.0}}, label: 'Infosys share price', Focused
+                                                            StaticText, 0x1187e3c00, {{20.0, 6941.0}, {129.0, 19.0}}, label: 'Infosys share price', value: Infosys share price, Focused
+                                                        Other, 0x1187e3d40, {{168.0, 6941.0}, {144.0, 19.0}}, Focused
+                                                          Link, 0x1187e3e80, {{168.0, 6941.0}, {124.0, 19.0}}, label: 'IRCTC share price', Focused
+                                                            StaticText, 0x1187e4000, {{168.0, 6941.0}, {124.0, 19.0}}, label: 'IRCTC share price', value: IRCTC share price, Focused
+                                                        Other, 0x1187e4140, {{20.0, 6965.0}, {123.0, 19.0}}, Focused
+                                                          Link, 0x1187e4280, {{20.0, 6964.0}, {103.0, 19.0}}, label: 'ITC share price', Focused
+                                                            StaticText, 0x1187e43c0, {{20.0, 6964.0}, {103.0, 19.0}}, label: 'ITC share price', value: ITC share price, Focused
+                                                        Other, 0x1187e4500, {{142.0, 6965.0}, {182.0, 19.0}}, Focused
+                                                          Link, 0x1187e4640, {{142.0, 6964.0}, {162.0, 19.0}}, label: 'JIO finance share price', Focused
+                                                            StaticText, 0x1187e4780, {{142.0, 6964.0}, {162.0, 19.0}}, label: 'JIO finance share price', value: JIO finance share ..., Focused
+                                                        Other, 0x1187e48c0, {{20.0, 6988.0}, {124.0, 19.0}}, Focused
+                                                          Link, 0x1187e4a00, {{20.0, 6988.0}, {104.0, 19.0}}, label: 'LIC share price', Focused
+                                                            StaticText, 0x1187e4b40, {{20.0, 6988.0}, {104.0, 19.0}}, label: 'LIC share price', value: LIC share price, Focused
+                                                        Other, 0x1187e4c80, {{143.0, 6988.0}, {162.0, 19.0}}, Focused
+                                                          Link, 0x1187e4dc0, {{143.0, 6988.0}, {142.0, 19.0}}, label: 'Reliance share price', Focused
+                                                            StaticText, 0x1187e4f00, {{143.0, 6988.0}, {142.0, 19.0}}, label: 'Reliance share price', value: Reliance share price, Focused
+                                                        Other, 0x1187e5040, {{20.0, 7012.0}, {131.0, 19.0}}, Focused
+                                                          Link, 0x1187e5180, {{20.0, 7012.0}, {111.0, 19.0}}, label: 'HAL share price', Focused
+                                                            StaticText, 0x1187e52c0, {{20.0, 7012.0}, {111.0, 19.0}}, label: 'HAL share price', value: HAL share price, Focused
+                                                        Other, 0x1187e5400, {{150.0, 7012.0}, {167.0, 19.0}}, Focused
+                                                          Link, 0x1187e5540, {{150.0, 7012.0}, {147.0, 19.0}}, label: 'JP Power share price', Focused
+                                                            StaticText, 0x1187e5680, {{150.0, 7012.0}, {147.0, 19.0}}, label: 'JP Power share price', value: JP Power share price, Focused
+                                                        Other, 0x1187e57c0, {{20.0, 7036.0}, {143.0, 19.0}}, Focused
+                                                          Link, 0x1187e5900, {{20.0, 7036.0}, {123.0, 19.0}}, label: 'NBCC share price', Focused
+                                                            StaticText, 0x1187e5a40, {{20.0, 7036.0}, {123.0, 19.0}}, label: 'NBCC share price', value: NBCC share price, Focused
+                                                        Other, 0x1187e5b80, {{162.0, 7036.0}, {128.0, 19.0}}, Focused
+                                                          Link, 0x1187e5cc0, {{162.0, 7036.0}, {108.0, 19.0}}, label: 'TCS share price', Focused
+                                                            StaticText, 0x1187e5e00, {{162.0, 7036.0}, {108.0, 19.0}}, label: 'TCS share price', value: TCS share price, Focused
+                                                        Other, 0x1187e5f40, {{20.0, 7060.0}, {160.0, 19.0}}, Focused
+                                                          Link, 0x1187e6080, {{20.0, 7060.0}, {140.0, 19.0}}, label: 'Vedanta share price', Focused
+                                                            StaticText, 0x1187e61c0, {{20.0, 7060.0}, {140.0, 19.0}}, label: 'Vedanta share price', value: Vedanta share price, Focused
+                                                        Other, 0x1187e6300, {{179.0, 7060.0}, {145.0, 19.0}}, Focused
+                                                          Link, 0x1187e6440, {{179.0, 7060.0}, {124.0, 19.0}}, label: 'Wipro share price', Focused
+                                                            StaticText, 0x1187e6580, {{179.0, 7060.0}, {124.0, 19.0}}, label: 'Wipro share price', value: Wipro share price, Focused
+                                                        Other, 0x1187e66c0, {{20.0, 7084.0}, {127.0, 19.0}}, Focused
+                                                          Link, 0x1187e6800, {{20.0, 7083.0}, {107.0, 19.0}}, label: 'IOC share price', Focused
+                                                            StaticText, 0x1187e6940, {{20.0, 7083.0}, {107.0, 19.0}}, label: 'IOC share price', value: IOC share price, Focused
+                                                        Other, 0x1187e6a80, {{146.0, 7084.0}, {138.0, 19.0}}, Focused
+                                                          Link, 0x1187e6bc0, {{146.0, 7083.0}, {118.0, 19.0}}, label: 'Ircon share price', Focused
+                                                            StaticText, 0x1187e6d00, {{146.0, 7083.0}, {118.0, 19.0}}, label: 'Ircon share price', value: Ircon share price, Focused
+                                                        Other, 0x1187e6e40, {{20.0, 7107.0}, {132.0, 19.0}}, Focused
+                                                          Link, 0x1187e6f80, {{20.0, 7107.0}, {112.0, 19.0}}, label: 'SAIL share price', Focused
+                                                            StaticText, 0x1187e70c0, {{20.0, 7107.0}, {112.0, 19.0}}, label: 'SAIL share price', value: SAIL share price, Focused
+                                                        Other, 0x1187e7200, {{151.0, 7107.0}, {139.0, 19.0}}, Focused
+                                                          Link, 0x1187e7340, {{151.0, 7107.0}, {119.0, 19.0}}, label: 'SJVN share price', Focused
+                                                            StaticText, 0x1187e7480, {{151.0, 7107.0}, {119.0, 19.0}}, label: 'SJVN share price', value: SJVN share price, Focused
+                                                        Other, 0x1187e75c0, {{20.0, 7131.0}, {134.0, 19.0}}, Focused
+                                                          Link, 0x1187e7700, {{20.0, 7131.0}, {115.0, 19.0}}, label: 'GAIL share price', Focused
+                                                            StaticText, 0x1187e7840, {{20.0, 7131.0}, {115.0, 19.0}}, label: 'GAIL share price', value: GAIL share price, Focused
+                                                        Other, 0x1187e7980, {{154.0, 7131.0}, {157.0, 19.0}}, Focused
+                                                          Link, 0x1187e7ac0, {{154.0, 7131.0}, {137.0, 19.0}}, label: 'HUDCO share price', Focused
+                                                            StaticText, 0x1187e7c00, {{154.0, 7131.0}, {137.0, 19.0}}, label: 'HUDCO share price', value: HUDCO share price, Focused
+                                                        Other, 0x1187e7d40, {{20.0, 7155.0}, {131.0, 19.0}}, Focused
+                                                          Link, 0x1187e7e80, {{20.0, 7155.0}, {111.0, 19.0}}, label: 'REC share price', Focused
+                                                            StaticText, 0x1187e8000, {{20.0, 7155.0}, {111.0, 19.0}}, label: 'REC share price', value: REC share price, Focused
+                                                        Other, 0x1187e8140, {{150.0, 7155.0}, {210.0, 19.0}}, Focused
+                                                          Link, 0x1187e8280, {{150.0, 7155.0}, {190.0, 19.0}}, label: 'Reliance Power share price', Focused
+                                                            StaticText, 0x1187e83c0, {{150.0, 7155.0}, {190.0, 19.0}}, label: 'Reliance Power share price', value: Reliance Power sha..., Focused
+                                                        Other, 0x1187e8500, {{20.0, 7179.0}, {227.0, 19.0}}, Focused
+                                                          Link, 0x1187e8640, {{20.0, 7179.0}, {207.0, 19.0}}, label: 'Tata Technologies share price', Focused
+                                                            StaticText, 0x1187e8780, {{20.0, 7179.0}, {207.0, 19.0}}, label: 'Tata Technologies share price', value: Tata Technologies ..., Focused
+                                                        Other, 0x1187e88c0, {{20.0, 7203.0}, {201.0, 19.0}}, Focused
+                                                          Link, 0x1187e8a00, {{20.0, 7202.0}, {182.0, 19.0}}, label: 'Vodafone idea share price', Focused
+                                                            StaticText, 0x1187e8b40, {{20.0, 7202.0}, {182.0, 19.0}}, label: 'Vodafone idea share price', value: Vodafone idea shar..., Focused
+                                                        Other, 0x1187e8c80, {{20.0, 7226.0}, {225.0, 19.0}}, Focused
+                                                          Link, 0x1187e8dc0, {{20.0, 7226.0}, {205.0, 19.0}}, label: 'Adani Enterprises share price', Focused
+                                                            StaticText, 0x1187e8f00, {{20.0, 7226.0}, {205.0, 19.0}}, label: 'Adani Enterprises share price', value: Adani Enterprises ..., Focused
+                                                        Other, 0x1187e9040, {{20.0, 7250.0}, {188.0, 19.0}}, Focused
+                                                          Link, 0x1187e9180, {{20.0, 7250.0}, {169.0, 19.0}}, label: 'Adani Green share price', Focused
+                                                            StaticText, 0x1187e92c0, {{20.0, 7250.0}, {169.0, 19.0}}, label: 'Adani Green share price', value: Adani Green share ..., Focused
+                                                        Other, 0x1187e9400, {{20.0, 7274.0}, {176.0, 19.0}}, Focused
+                                                          Link, 0x1187e9540, {{20.0, 7274.0}, {156.0, 19.0}}, label: 'Adani Port share price', Focused
+                                                            StaticText, 0x1187e9680, {{20.0, 7274.0}, {156.0, 19.0}}, label: 'Adani Port share price', value: Adani Port share p..., Focused
+                                                        Other, 0x1187e97c0, {{20.0, 7298.0}, {203.0, 19.0}}, Focused
+                                                          Link, 0x1187e9900, {{20.0, 7298.0}, {184.0, 19.0}}, label: 'Ashok Leyland share price', Focused
+                                                            StaticText, 0x1187e9a40, {{20.0, 7298.0}, {184.0, 19.0}}, label: 'Ashok Leyland share price', value: Ashok Leyland shar..., Focused
+                                                        Other, 0x1187e9b80, {{20.0, 7322.0}, {209.0, 19.0}}, Focused
+                                                          Link, 0x1187e9cc0, {{20.0, 7321.0}, {190.0, 19.0}}, label: 'Bank of Baroda share price', Focused
+                                                            StaticText, 0x1187e9e00, {{20.0, 7321.0}, {190.0, 19.0}}, label: 'Bank of Baroda share price', value: Bank of Baroda sha..., Focused
+                                                        Other, 0x1187e9f40, {{229.0, 7322.0}, {130.0, 19.0}}, Focused
+                                                          Link, 0x1187ea080, {{229.0, 7321.0}, {110.0, 19.0}}, label: 'BSE share price', Focused
+                                                            StaticText, 0x1187ea1c0, {{229.0, 7321.0}, {110.0, 19.0}}, label: 'BSE share price', value: BSE share price, Focused
+                                                        Other, 0x1187ea300, {{20.0, 7345.0}, {191.0, 19.0}}, Focused
+                                                          Link, 0x1187ea440, {{20.0, 7345.0}, {171.0, 19.0}}, label: 'Canara Bank share price', Focused
+                                                            StaticText, 0x1187ea580, {{20.0, 7345.0}, {171.0, 19.0}}, label: 'Canara Bank share price', value: Canara Bank share ..., Focused
+                                                        Other, 0x1187ea6c0, {{210.0, 7345.0}, {141.0, 19.0}}, Focused
+                                                          Link, 0x1187ea800, {{210.0, 7345.0}, {121.0, 19.0}}, label: 'CDSL share price', Focused
+                                                            StaticText, 0x1187ea940, {{210.0, 7345.0}, {121.0, 19.0}}, label: 'CDSL share price', value: CDSL share price, Focused
+                                                        Other, 0x1187eaa80, {{20.0, 7369.0}, {171.0, 19.0}}, Focused
+                                                          Link, 0x1187eabc0, {{20.0, 7369.0}, {151.0, 19.0}}, label: 'Coal India share price', Focused
+                                                            StaticText, 0x1187ead00, {{20.0, 7369.0}, {151.0, 19.0}}, label: 'Coal India share price', value: Coal India share p..., Focused
+                                                        Other, 0x1187eae40, {{190.0, 7369.0}, {140.0, 19.0}}, Focused
+                                                          Link, 0x1187eaf80, {{190.0, 7369.0}, {120.0, 19.0}}, label: 'HFCL share price', Focused
+                                                            StaticText, 0x1187eb0c0, {{190.0, 7369.0}, {120.0, 19.0}}, label: 'HFCL share price', value: HFCL share price, Focused
+                                                        Other, 0x1187eb200, {{20.0, 7393.0}, {210.0, 19.0}}, Focused
+                                                          Link, 0x1187eb340, {{20.0, 7393.0}, {190.0, 19.0}}, label: 'IDFC First Bank share price', Focused
+                                                            StaticText, 0x1187eb480, {{20.0, 7393.0}, {190.0, 19.0}}, label: 'IDFC First Bank share price', value: IDFC First Bank sh..., Focused
+                                                      Other, 0x1187eb5c0, {{20.0, 6755.0}, {362.0, 33.0}}, label: 'Top Story Listing', value: 2, Focused
+                                                        StaticText, 0x1187eb700, {{20.0, 6756.0}, {212.0, 32.0}}, label: 'Top Story Listing', value: Top Story Listing, Focused
+                                                      Other, 0x1187eb840, {{20.0, 6792.0}, {362.0, 17.0}}, Focused
+                                                        StaticText, 0x1187eb980, {{319.0, 6789.0}, {42.0, 18.0}}, label: 'MORE', value: MORE, Focused
+                                                        Other, 0x1187ebac0, {{20.0, 6794.0}, {272.0, 19.0}}, Focused
+                                                          Link, 0x1187ebc00, {{20.0, 6794.0}, {63.0, 19.0}}, label: 'Sgx Nifty', Focused
+                                                            StaticText, 0x1187ebd40, {{20.0, 6794.0}, {63.0, 19.0}}, label: 'Sgx Nifty', value: Sgx Nifty, Focused
+                                                        Other, 0x1187ebe80, {{20.0, 6818.0}, {53.0, 19.0}}, Focused
+                                                          Link, 0x1187ec000, {{20.0, 6817.0}, {33.0, 19.0}}, label: 'Epfo', Focused
+                                                            StaticText, 0x1187ec140, {{20.0, 6817.0}, {33.0, 19.0}}, label: 'Epfo', value: Epfo, Focused
+                                                        Other, 0x1187ec280, {{72.0, 6818.0}, {125.0, 19.0}}, Focused
+                                                          Link, 0x1187ec3c0, {{72.0, 6817.0}, {105.0, 19.0}}, label: 'Entertainment', Focused
+                                                            StaticText, 0x1187ec500, {{72.0, 6817.0}, {105.0, 19.0}}, label: 'Entertainment', value: Entertainment, Focused
+                                                        Other, 0x1187ec640, {{196.0, 6818.0}, {103.0, 19.0}}, Focused
+                                                          Link, 0x1187ec780, {{196.0, 6817.0}, {83.0, 19.0}}, label: 'Earthquake', Focused
+                                                            StaticText, 0x1187ec8c0, {{196.0, 6817.0}, {83.0, 19.0}}, label: 'Earthquake', value: Earthquake, Focused
+                                                        Other, 0x1187eca00, {{20.0, 6841.0}, {95.0, 19.0}}, Focused
+                                                          Link, 0x1187ecb40, {{20.0, 6841.0}, {75.0, 19.0}}, label: 'Tcs Layoffs', Focused
+                                                            StaticText, 0x1187ecc80, {{20.0, 6841.0}, {75.0, 19.0}}, label: 'Tcs Layoffs', value: Tcs Layoffs, Focused
+                                                        Other, 0x1187ecdc0, {{114.0, 6841.0}, {161.0, 19.0}}, Focused
+                                                          Link, 0x1187ecf00, {{114.0, 6841.0}, {141.0, 19.0}}, label: 'Earthquake In Delhi', Focused
+                                                            StaticText, 0x1187ed040, {{114.0, 6841.0}, {141.0, 19.0}}, label: 'Earthquake In Delhi', value: Earthquake In Delhi, Focused
+                                                        Other, 0x1187ed180, {{274.0, 6841.0}, {97.0, 19.0}}, Focused
+                                                          Link, 0x1187ed2c0, {{274.0, 6841.0}, {77.0, 19.0}}, label: 'Horoscope', Focused
+                                                            StaticText, 0x1187ed400, {{274.0, 6841.0}, {77.0, 19.0}}, label: 'Horoscope', value: Horoscope, Focused
+                                                        Other, 0x1187ed540, {{20.0, 6865.0}, {113.0, 19.0}}, Focused
+                                                          Link, 0x1187ed680, {{20.0, 6865.0}, {93.0, 19.0}}, label: 'Epfo Pension', Focused
+                                                            StaticText, 0x1187ed7c0, {{20.0, 6865.0}, {93.0, 19.0}}, label: 'Epfo Pension', value: Epfo Pension, Focused
+                                                        Other, 0x1187ed900, {{132.0, 6865.0}, {98.0, 19.0}}, Focused
+                                                          Link, 0x1187eda40, {{132.0, 6865.0}, {78.0, 19.0}}, label: 'Nifty Crash', Focused
+                                                            StaticText, 0x1187edb80, {{132.0, 6865.0}, {78.0, 19.0}}, label: 'Nifty Crash', value: Nifty Crash, Focused
+                                                        Other, 0x1187edcc0, {{20.0, 6889.0}, {156.0, 19.0}}, Focused
+                                                          Link, 0x1187ede00, {{20.0, 6889.0}, {136.0, 19.0}}, label: 'Stock Market Crash', Focused
+                                                            StaticText, 0x1187edf40, {{20.0, 6889.0}, {136.0, 19.0}}, label: 'Stock Market Crash', value: Stock Market Crash, Focused
+                                                        Other, 0x1187ee080, {{175.0, 6889.0}, {41.0, 19.0}}, Focused
+                                                          Link, 0x1187ee1c0, {{175.0, 6889.0}, {21.0, 19.0}}, label: 'Lic', Focused
+                                                            StaticText, 0x1187ee300, {{175.0, 6889.0}, {21.0, 19.0}}, label: 'Lic', value: Lic, Focused
+                                                      Other, 0x1187ee440, {{20.0, 6823.0}, {362.0, 32.0}}, label: 'Top Definitions', value: 2, Focused
+                                                        StaticText, 0x1187ee580, {{20.0, 6823.0}, {193.0, 32.0}}, label: 'Top Definitions', value: Top Definitions, Focused
+                                                      Other, 0x1187ee6c0, {{20.0, 6859.0}, {362.0, 17.0}}, Focused
+                                                        StaticText, 0x1187ee800, {{319.0, 6856.0}, {42.0, 18.0}}, label: 'MORE', value: MORE, Focused
+                                                        Other, 0x1187ee940, {{20.0, 6861.0}, {272.0, 19.0}}, Focused
+                                                          Link, 0x1187eea80, {{20.0, 6861.0}, {57.0, 19.0}}, label: 'Product', Focused
+                                                            StaticText, 0x1187eebc0, {{20.0, 6861.0}, {57.0, 19.0}}, label: 'Product', value: Product, Focused
+                                                        Other, 0x1187eed00, {{20.0, 6885.0}, {102.0, 19.0}}, Focused
+                                                          Link, 0x1187eee40, {{20.0, 6885.0}, {82.0, 19.0}}, label: 'Accounting', Focused
+                                                            StaticText, 0x1187eef80, {{20.0, 6885.0}, {82.0, 19.0}}, label: 'Accounting', value: Accounting, Focused
+                                                        Other, 0x1187ef0c0, {{121.0, 6885.0}, {111.0, 19.0}}, Focused
+                                                          Link, 0x1187ef200, {{121.0, 6885.0}, {91.0, 19.0}}, label: 'Fiscal Deficit', Focused
+                                                            StaticText, 0x1187ef340, {{121.0, 6885.0}, {91.0, 19.0}}, label: 'Fiscal Deficit', value: Fiscal Deficit, Focused
+                                                        Other, 0x1187ef480, {{231.0, 6885.0}, {141.0, 19.0}}, Focused
+                                                          Link, 0x1187ef5c0, {{231.0, 6885.0}, {121.0, 19.0}}, label: 'Currency Symbol', Focused
+                                                            StaticText, 0x1187ef700, {{231.0, 6885.0}, {121.0, 19.0}}, label: 'Currency Symbol', value: Currency Symbol, Focused
+                                                        Other, 0x1187ef840, {{20.0, 6909.0}, {83.0, 19.0}}, Focused
+                                                          Link, 0x1187ef980, {{20.0, 6908.0}, {63.0, 19.0}}, label: 'Business', Focused
+                                                            StaticText, 0x1187efac0, {{20.0, 6908.0}, {63.0, 19.0}}, label: 'Business', value: Business, Focused
+                                                        Other, 0x1187efc00, {{102.0, 6909.0}, {48.0, 19.0}}, Focused
+                                                          Link, 0x1187efd40, {{102.0, 6908.0}, {28.0, 19.0}}, label: 'Fpo', Focused
+                                                            StaticText, 0x1187efe80, {{102.0, 6908.0}, {28.0, 19.0}}, label: 'Fpo', value: Fpo, Focused
+                                                        Other, 0x1187f0000, {{149.0, 6909.0}, {121.0, 19.0}}, Focused
+                                                          Link, 0x1187f0140, {{149.0, 6908.0}, {101.0, 19.0}}, label: 'Marketing Mix', Focused
+                                                            StaticText, 0x1187f0280, {{149.0, 6908.0}, {101.0, 19.0}}, label: 'Marketing Mix', value: Marketing Mix, Focused
+                                                        Other, 0x1187f03c0, {{269.0, 6909.0}, {94.0, 19.0}}, Focused
+                                                          Link, 0x1187f0500, {{269.0, 6908.0}, {74.0, 19.0}}, label: 'Repo Rate', Focused
+                                                            StaticText, 0x1187f0640, {{269.0, 6908.0}, {74.0, 19.0}}, label: 'Repo Rate', value: Repo Rate, Focused
+                                                        Other, 0x1187f0780, {{20.0, 6932.0}, {247.0, 19.0}}, Focused
+                                                          Link, 0x1187f08c0, {{20.0, 6932.0}, {227.0, 19.0}}, label: 'Mapsko Builders Private Limited', Focused
+                                                            StaticText, 0x1187f0a00, {{20.0, 6932.0}, {227.0, 19.0}}, label: 'Mapsko Builders Private Limited', value: Mapsko Builders Pr..., Focused
+                                                        Other, 0x1187f0b40, {{266.0, 6932.0}, {77.0, 19.0}}, Focused
+                                                          Link, 0x1187f0c80, {{266.0, 6932.0}, {57.0, 19.0}}, label: 'Markets', Focused
+                                                            StaticText, 0x1187f0dc0, {{266.0, 6932.0}, {57.0, 19.0}}, label: 'Markets', value: Markets, Focused
+                                                      Other, 0x1187f0f00, {{20.0, 6890.0}, {362.0, 32.0}}, label: 'Top Performing MF', value: 2, Focused
+                                                        StaticText, 0x1187f1040, {{20.0, 6890.0}, {242.0, 32.0}}, label: 'Top Performing MF', value: Top Performing MF, Focused
+                                                      Other, 0x1187f1180, {{20.0, 6926.0}, {362.0, 17.0}}, Focused
+                                                        StaticText, 0x1187f12c0, {{319.0, 6923.0}, {42.0, 18.0}}, label: 'MORE', value: MORE, Focused
+                                                        Other, 0x1187f1400, {{20.0, 6926.0}, {272.0, 35.0}}, Focused
+                                                          Link, 0x1187f1540, {{20.0, 6926.0}, {245.0, 35.0}}, label: 'Uti Fixed Term Income Fund Series Xxx Iii 1106 Days Direct Plan', Focused
+                                                            StaticText, 0x1187f1680, {{20.0, 6926.0}, {245.0, 35.0}}, label: 'Uti Fixed Term Income Fund Series Xxx Iii 1106 Days Direct Plan', value: Uti Fixed Term Inc..., Focused
+                                                        Other, 0x1187f17c0, {{20.0, 6963.0}, {362.0, 36.0}}, Focused
+                                                          Link, 0x1187f1900, {{20.0, 6963.0}, {330.0, 36.0}}, label: 'UTI Fixed Term Income Fund Series XXXI I (1209 Days) RegularIDCW', Focused
+                                                            StaticText, 0x1187f1a40, {{20.0, 6963.0}, {330.0, 36.0}}, label: 'UTI Fixed Term Income Fund Series XXXI I (1209 Days) RegularIDCW', value: UTI Fixed Term Inc..., Focused
+                                                        Other, 0x1187f1b80, {{20.0, 7004.0}, {356.0, 19.0}}, Focused
+                                                          Link, 0x1187f1cc0, {{20.0, 7004.0}, {336.0, 19.0}}, label: 'HDFC Balanced Advantage FundIDCW Monthly', Focused
+                                                            StaticText, 0x1187f1e00, {{20.0, 7004.0}, {336.0, 19.0}}, label: 'HDFC Balanced Advantage FundIDCW Monthly', value: HDFC Balanced Adva..., Focused
+                                                        Other, 0x1187f1f40, {{20.0, 7028.0}, {250.0, 19.0}}, Focused
+                                                          Link, 0x1187f2080, {{20.0, 7027.0}, {231.0, 19.0}}, label: 'Tata Multicap Fund Regular Plan', Focused
+                                                            StaticText, 0x1187f21c0, {{20.0, 7027.0}, {231.0, 19.0}}, label: 'Tata Multicap Fund Regular Plan', value: Tata Multicap Fund..., Focused
+                                                        Other, 0x1187f2300, {{20.0, 7049.0}, {362.0, 35.0}}, Focused
+                                                          Link, 0x1187f2440, {{20.0, 7049.0}, {329.0, 35.0}}, label: 'Nippon India Fixed Horizon Fund XXXX Series 6 RegularIDCW', Focused
+                                                            StaticText, 0x1187f2580, {{20.0, 7049.0}, {329.0, 35.0}}, label: 'Nippon India Fixed Horizon Fund XXXX Series 6 RegularIDCW', value: Nippon India Fixed..., Focused
+                                                        Other, 0x1187f26c0, {{20.0, 7087.0}, {362.0, 35.0}}, Focused
+                                                          Link, 0x1187f2800, {{20.0, 7087.0}, {329.0, 35.0}}, label: 'Nippon India Fixed Horizon Fund Xxxv Series 16 Regular Plan', Focused
+                                                            StaticText, 0x1187f2940, {{20.0, 7087.0}, {329.0, 35.0}}, label: 'Nippon India Fixed Horizon Fund Xxxv Series 16 Regular Plan', value: Nippon India Fixed..., Focused
+                                                        Other, 0x1187f2a80, {{20.0, 7124.0}, {362.0, 36.0}}, Focused
+                                                          Link, 0x1187f2bc0, {{20.0, 7124.0}, {329.0, 36.0}}, label: 'Nippon India Fixed Horizon Fund XXXX Series 5 Direct', Focused
+                                                            StaticText, 0x1187f2d00, {{20.0, 7124.0}, {329.0, 36.0}}, label: 'Nippon India Fixed Horizon Fund XXXX Series 5 Direct', value: Nippon India Fixed..., Focused
+                                                        Other, 0x1187f2e40, {{20.0, 7165.0}, {155.0, 19.0}}, Focused
+                                                          Link, 0x1187f2f80, {{20.0, 7165.0}, {135.0, 19.0}}, label: 'Axis Bluechip Fund', Focused
+                                                            StaticText, 0x1187f30c0, {{20.0, 7165.0}, {135.0, 19.0}}, label: 'Axis Bluechip Fund', value: Axis Bluechip Fund, Focused
+                                                        Other, 0x1187f3200, {{20.0, 7186.0}, {362.0, 35.0}}, Focused
+                                                          Link, 0x1187f3340, {{20.0, 7186.0}, {318.0, 35.0}}, label: 'Uti Fixed Term Income Fund Series Xxx Iv 1125 Days Direct Plan', Focused
+                                                            StaticText, 0x1187f3480, {{20.0, 7186.0}, {318.0, 35.0}}, label: 'Uti Fixed Term Income Fund Series Xxx Iv 1125 Days Direct Plan', value: Uti Fixed Term Inc..., Focused
+                                                      Other, 0x1187f35c0, {{20.0, 6957.0}, {362.0, 32.0}}, label: 'Top Commodities', value: 2, Focused
+                                                        StaticText, 0x1187f3700, {{20.0, 6957.0}, {222.0, 32.0}}, label: 'Top Commodities', value: Top Commodities, Focused
+                                                      Other, 0x1187f3840, {{20.0, 6993.0}, {362.0, 17.0}}, Focused
+                                                        StaticText, 0x1187f3980, {{319.0, 6990.0}, {42.0, 18.0}}, label: 'MORE', value: MORE, Focused
+                                                        Other, 0x1187f3ac0, {{20.0, 6995.0}, {272.0, 19.0}}, Focused
+                                                          Link, 0x1187f3c00, {{20.0, 6995.0}, {96.0, 19.0}}, label: 'Crudeoil Rate', Focused
+                                                            StaticText, 0x1187f3d40, {{20.0, 6995.0}, {96.0, 19.0}}, label: 'Crudeoil Rate', value: Crudeoil Rate, Focused
+                                                        Other, 0x1187f3e80, {{20.0, 7019.0}, {89.0, 19.0}}, Focused
+                                                          Link, 0x1187f4000, {{20.0, 7019.0}, {69.0, 19.0}}, label: 'Gold Rate', Focused
+                                                            StaticText, 0x1187f4140, {{20.0, 7019.0}, {69.0, 19.0}}, label: 'Gold Rate', value: Gold Rate, Focused
+                                                        Other, 0x1187f4280, {{108.0, 7019.0}, {105.0, 19.0}}, Focused
+                                                          Link, 0x1187f43c0, {{108.0, 7019.0}, {85.0, 19.0}}, label: 'Cotton Rate', Focused
+                                                            StaticText, 0x1187f4500, {{108.0, 7019.0}, {85.0, 19.0}}, label: 'Cotton Rate', value: Cotton Rate, Focused
+                                                        Other, 0x1187f4640, {{212.0, 7019.0}, {94.0, 19.0}}, Focused
+                                                          Link, 0x1187f4780, {{212.0, 7019.0}, {74.0, 19.0}}, label: 'Silver Rate', Focused
+                                                            StaticText, 0x1187f48c0, {{212.0, 7019.0}, {74.0, 19.0}}, label: 'Silver Rate', value: Silver Rate, Focused
+                                                        Other, 0x1187f4a00, {{20.0, 7043.0}, {99.0, 19.0}}, Focused
+                                                          Link, 0x1187f4b40, {{20.0, 7043.0}, {79.0, 19.0}}, label: 'Kapas Rate', Focused
+                                                            StaticText, 0x1187f4c80, {{20.0, 7043.0}, {79.0, 19.0}}, label: 'Kapas Rate', value: Kapas Rate, Focused
+                                                        Other, 0x1187f4dc0, {{118.0, 7043.0}, {170.0, 19.0}}, Focused
+                                                          Link, 0x1187f4f00, {{118.0, 7043.0}, {150.0, 19.0}}, label: 'Gold Rate In Mumbai', Focused
+                                                            StaticText, 0x1187f5040, {{118.0, 7043.0}, {150.0, 19.0}}, label: 'Gold Rate In Mumbai', value: Gold Rate In Mumbai, Focused
+                                                        Other, 0x1187f5180, {{20.0, 7067.0}, {108.0, 19.0}}, Focused
+                                                          Link, 0x1187f52c0, {{20.0, 7067.0}, {88.0, 19.0}}, label: 'Copper Rate', Focused
+                                                            StaticText, 0x1187f5400, {{20.0, 7067.0}, {88.0, 19.0}}, label: 'Copper Rate', value: Copper Rate, Focused
+                                                        Other, 0x1187f5540, {{127.0, 7067.0}, {163.0, 19.0}}, Focused
+                                                          Link, 0x1187f5680, {{127.0, 7067.0}, {143.0, 19.0}}, label: 'Gold Rate In Kolkata', Focused
+                                                            StaticText, 0x1187f57c0, {{127.0, 7067.0}, {143.0, 19.0}}, label: 'Gold Rate In Kolkata', value: Gold Rate In Kolkata, Focused
+                                                        Other, 0x1187f5900, {{289.0, 7067.0}, {90.0, 19.0}}, Focused
+                                                          Link, 0x1187f5a40, {{289.0, 7067.0}, {70.0, 19.0}}, label: 'Gold Rate', Focused
+                                                            StaticText, 0x1187f5b80, {{289.0, 7067.0}, {70.0, 19.0}}, label: 'Gold Rate', value: Gold Rate, Focused
+                                                        Other, 0x1187f5cc0, {{20.0, 7091.0}, {183.0, 19.0}}, Focused
+                                                          Link, 0x1187f5e00, {{20.0, 7090.0}, {163.0, 19.0}}, label: 'Gold Rate In Bangalore', Focused
+                                                            StaticText, 0x1187f5f40, {{20.0, 7090.0}, {163.0, 19.0}}, label: 'Gold Rate In Bangalore', value: Gold Rate In Banga..., Focused
+                                                        Other, 0x1187f6080, {{202.0, 7091.0}, {170.0, 19.0}}, Focused
+                                                          Link, 0x1187f61c0, {{202.0, 7090.0}, {150.0, 19.0}}, label: 'Gold Rate In Chennai', Focused
+                                                            StaticText, 0x1187f6300, {{202.0, 7090.0}, {150.0, 19.0}}, label: 'Gold Rate In Chennai', value: Gold Rate In Chennai, Focused
+                                                        Other, 0x1187f6440, {{20.0, 7114.0}, {127.0, 19.0}}, Focused
+                                                          Link, 0x1187f6580, {{20.0, 7114.0}, {107.0, 19.0}}, label: 'Menthaoil Rate', Focused
+                                                            StaticText, 0x1187f66c0, {{20.0, 7114.0}, {107.0, 19.0}}, label: 'Menthaoil Rate', value: Menthaoil Rate, Focused
+                                                        Other, 0x1187f6800, {{146.0, 7114.0}, {189.0, 19.0}}, Focused
+                                                          Link, 0x1187f6940, {{146.0, 7114.0}, {169.0, 19.0}}, label: 'Gold Rate In Hyderabad', Focused
+                                                            StaticText, 0x1187f6a80, {{146.0, 7114.0}, {169.0, 19.0}}, label: 'Gold Rate In Hyderabad', value: Gold Rate In Hyder..., Focused
+                                                        Other, 0x1187f6bc0, {{20.0, 7138.0}, {136.0, 19.0}}, Focused
+                                                          Link, 0x1187f6d00, {{20.0, 7138.0}, {116.0, 19.0}}, label: 'Aluminium Rate', Focused
+                                                            StaticText, 0x1187f6e40, {{20.0, 7138.0}, {116.0, 19.0}}, label: 'Aluminium Rate', value: Aluminium Rate, Focused
+                                                        Other, 0x1187f6f80, {{155.0, 7138.0}, {100.0, 19.0}}, Focused
+                                                          Link, 0x1187f70c0, {{155.0, 7138.0}, {80.0, 19.0}}, label: 'Nickel Rate', Focused
+                                                            StaticText, 0x1187f7200, {{155.0, 7138.0}, {80.0, 19.0}}, label: 'Nickel Rate', value: Nickel Rate, Focused
+                                                        Other, 0x1187f7340, {{254.0, 7138.0}, {87.0, 19.0}}, Focused
+                                                          Link, 0x1187f7480, {{254.0, 7138.0}, {67.0, 19.0}}, label: 'Zinc Rate', Focused
+                                                            StaticText, 0x1187f75c0, {{254.0, 7138.0}, {67.0, 19.0}}, label: 'Zinc Rate', value: Zinc Rate, Focused
+                                                      Other, 0x1187f7700, {{20.0, 7024.0}, {362.0, 33.0}}, label: 'Top Prime Articles', value: 2, Focused
+                                                        StaticText, 0x1187f7840, {{20.0, 7024.0}, {231.0, 32.0}}, label: 'Top Prime Articles', value: Top Prime Articles, Focused
+                                                      Other, 0x1187f7980, {{20.0, 7060.0}, {362.0, 17.0}}, Focused
+                                                        StaticText, 0x1187f7ac0, {{319.0, 7057.0}, {42.0, 18.0}}, label: 'MORE', value: MORE, Focused
+                                                        Other, 0x1187f7c00, {{20.0, 7060.0}, {272.0, 52.0}}, Focused
+                                                          Link, 0x1187f7d40, {{20.0, 7060.0}, {250.0, 52.0}}, label: 'Reliance Jiocinema Is Streaming Ipl 2023 For Free Will This Now Disrupt The Ott Business', Focused
+                                                            StaticText, 0x1187f7e80, {{20.0, 7060.0}, {250.0, 52.0}}, label: 'Reliance Jiocinema Is Streaming Ipl 2023 For Free Will This Now Disrupt The Ott Business', value: Reliance Jiocinema..., Focused
+                                                        Other, 0x1187f8000, {{20.0, 7114.0}, {362.0, 36.0}}, Focused
+                                                          Link, 0x1187f8140, {{20.0, 7114.0}, {341.0, 36.0}}, label: 'Mens Underwear Sales Are Falling Should Indian Economy Prepare For A Below The Belt Jolt', Focused
+                                                            StaticText, 0x1187f8280, {{20.0, 7114.0}, {341.0, 36.0}}, label: 'Mens Underwear Sales Are Falling Should Indian Economy Prepare For A Below The Belt Jolt', value: Mens Underwear Sal..., Focused
+                                                        Other, 0x1187f83c0, {{20.0, 7155.0}, {199.0, 19.0}}, Focused
+                                                          Link, 0x1187f8500, {{20.0, 7154.0}, {179.0, 19.0}}, label: 'Nippon India Fund Direct', Focused
+                                                            StaticText, 0x1187f8640, {{20.0, 7154.0}, {179.0, 19.0}}, label: 'Nippon India Fund Direct', value: Nippon India Fund ..., Focused
+                                                        Other, 0x1187f8780, {{20.0, 7176.0}, {362.0, 35.0}}, Focused
+                                                          Link, 0x1187f88c0, {{20.0, 7176.0}, {309.0, 35.0}}, label: 'Is Nifty Next 50 A Good Bet Only If You Are A Super Long Term Investor', Focused
+                                                            StaticText, 0x1187f8a00, {{20.0, 7176.0}, {309.0, 35.0}}, label: 'Is Nifty Next 50 A Good Bet Only If You Are A Super Long Term Investor', value: Is Nifty Next 50 A..., Focused
+                                                        Other, 0x1187f8b40, {{20.0, 7214.0}, {362.0, 35.0}}, Focused
+                                                          Link, 0x1187f8c80, {{20.0, 7214.0}, {342.0, 35.0}}, label: 'Adani Group Stocks Will Averaging Out Work For Retail Investors', Focused
+                                                            StaticText, 0x1187f8dc0, {{20.0, 7214.0}, {342.0, 35.0}}, label: 'Adani Group Stocks Will Averaging Out Work For Retail Investors', value: Adani Group Stocks..., Focused
+                                                        Other, 0x1187f8f00, {{20.0, 7252.0}, {362.0, 52.0}}, Focused
+                                                          Link, 0x1187f9040, {{20.0, 7251.0}, {317.0, 52.0}}, label: 'No 5g Service Lack Of Fresh Funds Could Further Hurt Vodafone Idea Even As Airtel Jio Leap Ahead', Focused
+                                                            StaticText, 0x1187f9180, {{20.0, 7251.0}, {317.0, 52.0}}, label: 'No 5g Service Lack Of Fresh Funds Could Further Hurt Vodafone Idea Even As Airtel Jio Leap Ahead', value: No 5g Service Lack..., Focused
+                                                        Other, 0x1187f92c0, {{20.0, 7306.0}, {362.0, 35.0}}, Focused
+                                                          Link, 0x1187f9400, {{20.0, 7306.0}, {337.0, 35.0}}, label: 'Falling Off The Momentum Why Retail Investors Are Losing Money After Witnessing A Long Rally', Focused
+                                                            StaticText, 0x1187f9540, {{20.0, 7306.0}, {337.0, 35.0}}, label: 'Falling Off The Momentum Why Retail Investors Are Losing Money After Witnessing A Long Rally', value: Falling Off The Mo..., Focused
+                                                        Other, 0x1187f9680, {{20.0, 7344.0}, {362.0, 35.0}}, Focused
+                                                          Link, 0x1187f97c0, {{20.0, 7343.0}, {341.0, 36.0}}, label: 'After Adani Stocks Hindenburg May Have Crashed Into Indias Green Hydrogen Mission Too', Focused
+                                                            StaticText, 0x1187f9900, {{20.0, 7343.0}, {341.0, 36.0}}, label: 'After Adani Stocks Hindenburg May Have Crashed Into Indias Green Hydrogen Mission Too', value: After Adani Stocks..., Focused
+                                                        Other, 0x1187f9a40, {{20.0, 7381.0}, {362.0, 36.0}}, Focused
+                                                          Link, 0x1187f9b80, {{20.0, 7381.0}, {307.0, 36.0}}, label: 'We Want To Solve The Wazirx Binance Issue Once And For All Nischal Shetty', Focused
+                                                            StaticText, 0x1187f9cc0, {{20.0, 7381.0}, {307.0, 36.0}}, label: 'We Want To Solve The Wazirx Binance Issue Once And For All Nischal Shetty', value: We Want To Solve T..., Focused
+                                                        Other, 0x1187f9e00, {{20.0, 7419.0}, {362.0, 52.0}}, Focused
+                                                          Link, 0x1187f9f40, {{20.0, 7419.0}, {331.0, 52.0}}, label: 'Indian It Companies Rode The Cloud Wave As Hyperscalers Growth Tapers How Will It Impact Them', Focused
+                                                            StaticText, 0x1187fa080, {{20.0, 7419.0}, {331.0, 52.0}}, label: 'Indian It Companies Rode The Cloud Wave As Hyperscalers Growth Tapers How Will It Impact Them', value: Indian It Companie..., Focused
+                                                      Other, 0x1187fa1c0, {{20.0, 7091.0}, {362.0, 33.0}}, label: 'Top Slideshow', value: 2, Focused
+                                                        StaticText, 0x1187fa300, {{20.0, 7091.0}, {182.0, 32.0}}, label: 'Top Slideshow', value: Top Slideshow, Focused
+                                                      Other, 0x1187fa440, {{20.0, 7128.0}, {362.0, 17.0}}, Focused
+                                                        StaticText, 0x1187fa580, {{319.0, 7125.0}, {42.0, 18.0}}, label: 'MORE', value: MORE, Focused
+                                                        Other, 0x1187fa6c0, {{20.0, 7130.0}, {272.0, 19.0}}, Focused
+                                                          Link, 0x1187fa800, {{20.0, 7130.0}, {69.0, 19.0}}, label: 'Axis Bank', Focused
+                                                            StaticText, 0x1187fa940, {{20.0, 7130.0}, {69.0, 19.0}}, label: 'Axis Bank', value: Axis Bank, Focused
+                                                        Other, 0x1187faa80, {{20.0, 7154.0}, {133.0, 19.0}}, Focused
+                                                          Link, 0x1187fabc0, {{20.0, 7153.0}, {113.0, 19.0}}, label: 'Raw Vegetables', Focused
+                                                            StaticText, 0x1187fad00, {{20.0, 7153.0}, {113.0, 19.0}}, label: 'Raw Vegetables', value: Raw Vegetables, Focused
+                                                        Other, 0x1187fae40, {{152.0, 7154.0}, {89.0, 19.0}}, Focused
+                                                          Link, 0x1187faf80, {{152.0, 7153.0}, {69.0, 19.0}}, label: 'Icici Bank', Focused
+                                                            StaticText, 0x1187fb0c0, {{152.0, 7153.0}, {69.0, 19.0}}, label: 'Icici Bank', value: Icici Bank, Focused
+                                                        Other, 0x1187fb200, {{20.0, 7175.0}, {362.0, 52.0}}, Focused
+                                                          Link, 0x1187fb340, {{20.0, 7175.0}, {311.0, 52.0}}, label: 'How Rajendra Badwe Is Making Cancer Treatment Affordable By Repurposing Easily Available Drugs', Focused
+                                                            StaticText, 0x1187fb480, {{20.0, 7175.0}, {311.0, 52.0}}, label: 'How Rajendra Badwe Is Making Cancer Treatment Affordable By Repurposing Easily Available Drugs', value: How Rajendra Badwe..., Focused
+                                                        Other, 0x1187fb5c0, {{20.0, 7232.0}, {100.0, 19.0}}, Focused
+                                                          Link, 0x1187fb700, {{20.0, 7231.0}, {80.0, 19.0}}, label: 'Stock Ideas', Focused
+                                                            StaticText, 0x1187fb840, {{20.0, 7231.0}, {80.0, 19.0}}, label: 'Stock Ideas', value: Stock Ideas, Focused
+                                                      Other, 0x1187fb980, {{20.0, 7159.0}, {362.0, 32.0}}, label: 'Other useful Links', value: 2, Focused
+                                                        StaticText, 0x1187fbac0, {{20.0, 7159.0}, {231.0, 32.0}}, label: 'Other useful Links', value: Other useful Links, Focused
+                                                      Other, 0x1187fbc00, {{20.0, 7195.0}, {362.0, 17.0}}, Focused
+                                                        StaticText, 0x1187fbd40, {{319.0, 7192.0}, {42.0, 18.0}}, label: 'MORE', value: MORE, Focused
+                                                        Other, 0x1187fbe80, {{20.0, 7197.0}, {272.0, 19.0}}, Focused
+                                                          Link, 0x1187fc000, {{20.0, 7197.0}, {66.0, 19.0}}, label: 'About Us', Focused
+                                                            StaticText, 0x1187fc140, {{20.0, 7197.0}, {66.0, 19.0}}, label: 'About Us', value: About Us, Focused
+                                                        Other, 0x1187fc280, {{20.0, 7221.0}, {73.0, 19.0}}, Focused
+                                                          Link, 0x1187fc3c0, {{20.0, 7221.0}, {53.0, 19.0}}, label: 'Archive', Focused
+                                                            StaticText, 0x1187fc500, {{20.0, 7221.0}, {53.0, 19.0}}, label: 'Archive', value: Archive, Focused
+                                                        Other, 0x1187fc640, {{92.0, 7221.0}, {175.0, 19.0}}, Focused
+                                                          Link, 0x1187fc780, {{92.0, 7221.0}, {155.0, 19.0}}, label: 'Subscribe to ET Prime', Focused
+                                                            StaticText, 0x1187fc8c0, {{92.0, 7221.0}, {155.0, 19.0}}, label: 'Subscribe to ET Prime', value: Subscribe to ET Pr..., Focused
+                                                        Other, 0x1187fca00, {{20.0, 7245.0}, {190.0, 19.0}}, Focused
+                                                          Link, 0x1187fcb40, {{20.0, 7244.0}, {170.0, 19.0}}, label: 'Economic Times ePaper', Focused
+                                                            StaticText, 0x1187fcc80, {{20.0, 7244.0}, {170.0, 19.0}}, label: 'Economic Times ePaper', value: Economic Times ePa..., Focused
+                                                        Other, 0x1187fcdc0, {{209.0, 7245.0}, {91.0, 19.0}}, Focused
+                                                          Link, 0x1187fcf00, {{209.0, 7244.0}, {71.0, 19.0}}, label: 'Grow Fast', Focused
+                                                            StaticText, 0x1187fd040, {{209.0, 7244.0}, {71.0, 19.0}}, label: 'Grow Fast', value: Grow Fast, Focused
+                                                        Other, 0x1187fd180, {{20.0, 7268.0}, {115.0, 19.0}}, Focused
+                                                          Link, 0x1187fd2c0, {{20.0, 7268.0}, {95.0, 19.0}}, label: 'Privacy policy', Focused
+                                                            StaticText, 0x1187fd400, {{20.0, 7268.0}, {95.0, 19.0}}, label: 'Privacy policy', value: Privacy policy, Focused
+                                                        Other, 0x1187fd540, {{134.0, 7268.0}, {163.0, 19.0}}, Focused
+                                                          Link, 0x1187fd680, {{134.0, 7268.0}, {143.0, 19.0}}, label: 'Create Your Own Ad', Focused
+                                                            StaticText, 0x1187fd7c0, {{134.0, 7268.0}, {143.0, 19.0}}, label: 'Create Your Own Ad', value: Create Your Own Ad, Focused
+                                                        Other, 0x1187fd900, {{20.0, 7292.0}, {143.0, 19.0}}, Focused
+                                                          Link, 0x1187fda40, {{20.0, 7292.0}, {123.0, 19.0}}, label: 'Advertise with Us', Focused
+                                                            StaticText, 0x1187fdb80, {{20.0, 7292.0}, {123.0, 19.0}}, label: 'Advertise with Us', value: Advertise with Us, Focused
+                                                        Other, 0x1187fdcc0, {{20.0, 7316.0}, {268.0, 19.0}}, Focused
+                                                          Link, 0x1187fde00, {{20.0, 7316.0}, {248.0, 19.0}}, label: 'Terms of Use & Grievance Redressal', Focused
+                                                            StaticText, 0x1187fdf40, {{20.0, 7316.0}, {248.0, 19.0}}, label: 'Terms of Use & Grievance Redressal', value: Terms of Use & Gri..., Focused
+                                                        Other, 0x1187fe080, {{20.0, 7340.0}, {98.0, 19.0}}, Focused
+                                                          Link, 0x1187fe1c0, {{20.0, 7340.0}, {78.0, 19.0}}, label: 'Contact Us', Focused
+                                                            StaticText, 0x1187fe300, {{20.0, 7340.0}, {78.0, 19.0}}, label: 'Contact Us', value: Contact Us, Focused
+                                                        Other, 0x1187fe440, {{117.0, 7340.0}, {167.0, 19.0}}, Focused
+                                                          Link, 0x1187fe580, {{117.0, 7340.0}, {147.0, 19.0}}, label: 'DNPA Code of Ethics', Focused
+                                                            StaticText, 0x1187fe6c0, {{117.0, 7340.0}, {147.0, 19.0}}, label: 'DNPA Code of Ethics', value: DNPA Code of Ethics, Focused
+                                                        Other, 0x1187fe800, {{283.0, 7340.0}, {74.0, 19.0}}, Focused
+                                                          Link, 0x1187fe940, {{283.0, 7340.0}, {54.0, 19.0}}, label: 'Careers', Focused
+                                                            StaticText, 0x1187fea80, {{283.0, 7340.0}, {54.0, 19.0}}, label: 'Careers', value: Careers, Focused
+                                                      Other, 0x1187febc0, {{20.0, 7226.0}, {362.0, 32.0}}, label: 'Latest News', value: 2, Focused
+                                                        StaticText, 0x1187fed00, {{20.0, 7226.0}, {154.0, 32.0}}, label: 'Latest News', value: Latest News, Focused
+                                                      Other, 0x1187fee40, {{20.0, 7262.0}, {362.0, 17.0}}, Focused
+                                                        StaticText, 0x1187fef80, {{319.0, 7259.0}, {42.0, 18.0}}, label: 'MORE', value: MORE, Focused
+                                                        Other, 0x1187ff0c0, {{20.0, 7262.0}, {272.0, 34.0}}, Focused
+                                                          Link, 0x1187ff200, {{20.0, 7261.0}, {230.0, 52.0}}, label: 'AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government', Focused
+                                                            StaticText, 0x1187ff340, {{20.0, 7261.0}, {230.0, 52.0}}, label: 'AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government', value: AI could displace ..., Focused
+                                                        Other, 0x1187ff480, {{20.0, 7305.0}, {181.0, 34.0}}, Focused
+                                                          Link, 0x1187ff5c0, {{20.0, 7304.0}, {150.0, 102.0}}, label: 'Kana Shindo: Japanese politician turns heads with revealing photoshoot in bid to bring more people into politics', Focused
+                                                            StaticText, 0x1187ff700, {{20.0, 7304.0}, {150.0, 102.0}}, label: 'Kana Shindo: Japanese politician turns heads with revealing photoshoot in bid to bring more people into politics', value: Kana Shindo: Japan..., Focused
+                                                        Other, 0x1187ff840, {{201.0, 7305.0}, {181.0, 34.0}}, Focused
+                                                          Link, 0x1187ff980, {{201.0, 7304.0}, {157.0, 118.0}}, label: 'What time does Walmart close on New Year’s Eve 2026? Stores to keep regular hours on December 31 and New Year’s Day 2027', Focused
+                                                            StaticText, 0x1187ffac0, {{201.0, 7304.0}, {157.0, 118.0}}, label: 'What time does Walmart close on New Year’s Eve 2026? Stores to keep regular hours on December 31 and New Year’s Day 2027', value: What time does Wal..., Focused
+                                                        Other, 0x1187ffc00, {{20.0, 7348.0}, {181.0, 34.0}}, Focused
+                                                          Link, 0x1187ffd40, {{20.0, 7347.0}, {154.0, 102.0}}, label: 'Who is Dina Ruiz? Clint Eastwood's ex-wife shares emotional tribute after Hollywood legend's death', Focused
+                                                            StaticText, 0x1187ffe80, {{20.0, 7347.0}, {154.0, 102.0}}, label: 'Who is Dina Ruiz? Clint Eastwood's ex-wife shares emotional tribute after Hollywood legend's death', value: Who is Dina Ruiz? ..., Focused
+                                                        Other, 0x118800000, {{201.0, 7348.0}, {181.0, 34.0}}, Focused
+                                                          Link, 0x118800140, {{201.0, 7347.0}, {154.0, 102.0}}, label: 'Aluminium makers urges PM Modi to scrap 7.5% duty on primary aluminium, cites ₹5,600 crore cost burden', Focused
+                                                            StaticText, 0x118800280, {{201.0, 7347.0}, {154.0, 102.0}}, label: 'Aluminium makers urges PM Modi to scrap 7.5% duty on primary aluminium, cites ₹5,600 crore cost burden', value: Aluminium makers u..., Focused
+                                                        Other, 0x1188003c0, {{20.0, 7390.0}, {181.0, 34.0}}, Focused
+                                                          Link, 0x118800500, {{20.0, 7390.0}, {148.0, 85.0}}, label: 'PLI textile scheme: Government extends application deadline to February 28 amid low participation', Focused
+                                                            StaticText, 0x118800640, {{20.0, 7390.0}, {148.0, 85.0}}, label: 'PLI textile scheme: Government extends application deadline to February 28 amid low participation', value: PLI textile scheme..., Focused
+                                                        Other, 0x118800780, {{201.0, 7390.0}, {181.0, 34.0}}, Focused
+                                                          Link, 0x1188008c0, {{201.0, 7390.0}, {152.0, 118.0}}, label: 'Will DA for central government employees be revised every three months? Here’s what Finance Ministry says in Rajya Sabha', Focused
+                                                            StaticText, 0x118800a00, {{201.0, 7390.0}, {152.0, 118.0}}, label: 'Will DA for central government employees be revised every three months? Here’s what Finance Ministry says in Rajya Sabha', value: Will DA for centra..., Focused
+                                                        Other, 0x118800b40, {{20.0, 7433.0}, {181.0, 34.0}}, Focused
+                                                          Link, 0x118800c80, {{20.0, 7433.0}, {159.0, 167.0}}, label: 'Retired government officer books hall, buys gold and clothes for daughter’s wedding in Telangana; former colleague asks him to check groom’s CIBIL score, father cancels ceremony after finding it below 500', Focused
+                                                            StaticText, 0x118800dc0, {{20.0, 7433.0}, {159.0, 167.0}}, label: 'Retired government officer books hall, buys gold and clothes for daughter’s wedding in Telangana; former colleague asks him to check groom’s CIBIL score, father cancels ceremony after finding it below 500', value: Retired government..., Focused
+                                                        Other, 0x118800f00, {{201.0, 7433.0}, {181.0, 34.0}}, Focused
+                                                          Link, 0x118801040, {{201.0, 7433.0}, {152.0, 167.0}}, label: 'New York City man lived with his mother for a year before she died and later tried to retain her rent-stabilised apartment, but judges ruled he had not met the two-year residency requirement', Focused
+                                                            StaticText, 0x118801180, {{201.0, 7433.0}, {152.0, 167.0}}, label: 'New York City man lived with his mother for a year before she died and later tried to retain her rent-stabilised apartment, but judges ruled he had not met the two-year residency requirement', value: New York City man ..., Focused
+                                                        Other, 0x1188012c0, {{20.0, 7476.0}, {181.0, 34.0}}, Focused
+                                                          Link, 0x118801400, {{20.0, 7475.0}, {149.0, 135.0}}, label: 'Is the stock market open on New Year’s Eve 2026? NYSE, Nasdaq and US bond market hours on December 31 and when Wall Street reopens', Focused
+                                                            StaticText, 0x118801540, {{20.0, 7475.0}, {149.0, 135.0}}, label: 'Is the stock market open on New Year’s Eve 2026? NYSE, Nasdaq and US bond market hours on December 31 and when Wall Street reopens', value: Is the stock marke..., Focused
+                                                        Other, 0x118801680, {{201.0, 7476.0}, {181.0, 34.0}}, Focused
+                                                          Link, 0x1188017c0, {{201.0, 7475.0}, {159.0, 102.0}}, label: 'Bharat Startup Yatra Season 2 starts on Amazon MX Player, Waves OTT; focuses on entrepreneurs beyond metros', Focused
+                                                            StaticText, 0x118801900, {{201.0, 7475.0}, {159.0, 102.0}}, label: 'Bharat Startup Yatra Season 2 starts on Amazon MX Player, Waves OTT; focuses on entrepreneurs beyond metros', value: Bharat Startup Yat..., Focused
+                                                        Other, 0x118801a40, {{20.0, 7519.0}, {181.0, 34.0}}, Focused
+                                                          Link, 0x118801b80, {{20.0, 7518.0}, {150.0, 151.0}}, label: 'Harshad Mehta scam wiped out father’s savings; son started selling bags on Mumbai streets, now runs Rs 250-crore business; supplies to DMart, Reliance and Vishal Mega Mart', Focused
+                                                            StaticText, 0x118801cc0, {{20.0, 7518.0}, {150.0, 151.0}}, label: 'Harshad Mehta scam wiped out father’s savings; son started selling bags on Mumbai streets, now runs Rs 250-crore business; supplies to DMart, Reliance and Vishal Mega Mart', value: Harshad Mehta scam..., Focused
+                                                        Other, 0x118801e00, {{201.0, 7519.0}, {181.0, 34.0}}, Focused
+                                                          Link, 0x118801f40, {{201.0, 7518.0}, {138.0, 85.0}}, label: 'Seven in ten small-ticket personal loan borrowers already have three or more loans: RBI', Focused
+                                                            StaticText, 0x118802080, {{201.0, 7518.0}, {138.0, 85.0}}, label: 'Seven in ten small-ticket personal loan borrowers already have three or more loans: RBI', value: Seven in ten small..., Focused
+                                                        Other, 0x1188021c0, {{20.0, 7562.0}, {181.0, 34.0}}, Focused
+                                                          Link, 0x118802300, {{20.0, 7561.0}, {155.0, 102.0}}, label: 'Half your lifetime with your children is already gone by their ninth birthday and 80% before they turn 18, US data reveals', Focused
+                                                            StaticText, 0x118802440, {{20.0, 7561.0}, {155.0, 102.0}}, label: 'Half your lifetime with your children is already gone by their ninth birthday and 80% before they turn 18, US data reveals', value: Half your lifetime..., Focused
+                                                        Other, 0x118802580, {{201.0, 7562.0}, {181.0, 34.0}}, Focused
+                                                          Link, 0x1188026c0, {{201.0, 7561.0}, {157.0, 102.0}}, label: 'Laurus Labs shares plunge 9% in biggest fall in nearly two years. What triggered the selloff after a stellar 2026?', Focused
+                                                            StaticText, 0x118802800, {{201.0, 7561.0}, {157.0, 102.0}}, label: 'Laurus Labs shares plunge 9% in biggest fall in nearly two years. What triggered the selloff after a stellar 2026?', value: Laurus Labs shares..., Focused
+                                                      Other, 0x118802940, {{20.0, 7318.0}, {362.0, 35.0}}, label: 'DOWNLOAD ET APP', value: 3, Focused
+                                                        StaticText, 0x118802a80, {{99.0, 7318.0}, {204.0, 25.0}}, label: 'DOWNLOAD ET APP', value: DOWNLOAD ET APP, Focused
+                                                      Link, 0x118802bc0, {{43.0, 7352.0}, {159.0, 55.0}}, label: 'App Store', Focused
+                                                      Link, 0x118802d00, {{201.0, 7360.0}, {158.0, 47.0}}, label: 'Play Store', Focused
+                                                      Other, 0x118802e40, {{20.0, 7447.0}, {362.0, 35.0}}, label: 'FOLLOW US ON', value: 3, Focused
+                                                        StaticText, 0x118802f80, {{122.0, 7447.0}, {158.0, 25.0}}, label: 'FOLLOW US ON', value: FOLLOW US ON, Focused
+                                                      Other, 0x1188030c0, {{20.0, 7481.0}, {362.0, 51.0}}, Focused
+                                                        Link, 0x118803200, {{134.0, 7491.0}, {36.0, 36.0}}, label: 'Facebook', Focused
+                                                        Link, 0x118803340, {{183.0, 7491.0}, {36.0, 36.0}}, label: 'Twitter', Focused
+                                                        Link, 0x118803480, {{232.0, 7491.0}, {36.0, 36.0}}, label: 'LinkedIn', Focused
+                                                      Other, 0x1188035c0, {{20.0, 7602.0}, {362.0, 25.0}}, Focused
+                                                        StaticText, 0x118803700, {{100.0, 7606.0}, {76.0, 17.0}}, label: 'Powered by', value: Powered by , Focused
+                                                      Link, 0x118803840, {{82.0, 7669.0}, {248.0, 40.0}}, label: 'Terms of Use & Grievance Redressal Policy', Focused
+                                                        StaticText, 0x118803980, {{82.0, 7669.0}, {248.0, 40.0}}, label: 'Terms of Use & Grievance Redressal Policy', value: Terms of Use & Gri..., Focused
+                                                      StaticText, 0x118803ac0, {{138.0, 7688.0}, {6.0, 22.0}}, label: '|', value: |, Focused
+                                                      Link, 0x118803c00, {{153.0, 7690.0}, {147.0, 19.0}}, label: 'DNPA Code of Ethics', Focused
+                                                        StaticText, 0x118803d40, {{153.0, 7690.0}, {147.0, 19.0}}, label: 'DNPA Code of Ethics', value: DNPA Code of Ethics, Focused
+                                                      StaticText, 0x118803e80, {{309.0, 7688.0}, {6.0, 22.0}}, label: '|', value: |, Focused
+                                                      Other, 0x118804000, {{20.0, 7724.0}, {362.0, 22.0}}, Focused
+                                                        Link, 0x118804140, {{153.0, 7726.0}, {96.0, 19.0}}, label: 'Privacy Policy', Focused
+                                                          StaticText, 0x118804280, {{153.0, 7726.0}, {96.0, 19.0}}, label: 'Privacy Policy', value: Privacy Policy, Focused
+                                                      Other, 0x1188043c0, {{20.0, 7786.0}, {362.0, 37.0}}, Focused
+                                                        StaticText, 0x118804500, {{24.0, 7786.0}, {354.0, 37.0}}, label: 'Copyright © 2026 Bennett Coleman & Co. All rights reserved. Powered by Indiatimes.', value: Copyright © 2026 B..., Focused
+                                                      Button, 0x118804640, {{342.0, 593.0}, {60.0, 35.0}}, label: 'READ ON APP Get Free Trial', Focused
+                                                      Other, 0x118804780, {{0.0, 748.0}, {402.0, 50.0}}, label: 'content information', Focused
+                                                        Button, 0x1188048c0, {{4.0, 764.0}, {17.0, 18.0}}, label: 'Previous ad', Focused
+                                                        Button, 0x118804a00, {{381.0, 764.0}, {17.0, 18.0}}, label: 'Next ad', Focused
+                                            Other, 0x118804b40, {{0.0, 0.0}, {402.0, 874.0}}
+                                              Other, 0x118804c80, {{0.0, 0.0}, {402.0, 156.0}}
+                                            Other, 0x118804dc0, {{0.0, 798.0}, {402.0, 76.0}}
+                                            Other, 0x118804f00, {{369.0, 116.0}, {30.0, 682.0}}, label: 'Vertical scroll bar, 12 pages', value: 0%
+                                              Other, 0x118805040, {{396.0, 119.0}, {3.0, 76.0}}
+                                            Other, 0x118805180, {{62.0, 765.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                              Other, 0x1188052c0, {{65.0, 792.0}, {272.0, 3.0}}
+                                            Other, 0x118805400, {{369.0, 116.0}, {30.0, 682.0}}, label: 'Vertical scroll bar, 12 pages', value: 0%
+                                              Other, 0x118805540, {{396.0, 119.0}, {3.0, 76.0}}
+                                            Other, 0x118805680, {{62.0, 765.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                              Other, 0x1188057c0, {{65.0, 792.0}, {272.0, 3.0}}
+                                    Toolbar, 0x118805900, {{7.0, 798.0}, {388.0, 48.0}}, identifier: 'BottomBrowserToolbar', label: 'Toolbar'
+                                      Other, 0x118805a40, {{7.0, 798.0}, {388.0, 48.0}}
+                                        Other, 0x118805b80, {{17.0, 798.0}, {368.0, 48.0}}
+                                          Other, 0x118805cc0, {{17.0, 798.0}, {368.0, 48.0}}
+                                            Other, 0x118805e00, {{17.0, 798.0}, {0.0, 0.0}}
+                                              Other, 0x118805f40, {{17.0, 798.0}, {48.0, 48.0}}
+                                                Other, 0x118806080, {{17.0, 798.0}, {48.0, 48.0}}
+                                                  Other, 0x1188061c0, {{22.0, 803.0}, {38.0, 38.0}}
+                                                    Other, 0x118806300, {{22.0, 803.0}, {38.0, 38.0}}
+                                                      Button, 0x118806440, {{22.0, 803.0}, {38.0, 38.0}}, identifier: 'BackButton', label: 'Back', Disabled
+                                              Other, 0x118806580, {{225.7, 798.0}, {159.3, 48.0}}
+                                                Other, 0x1188066c0, {{225.7, 798.0}, {50.7, 48.0}}
+                                                  Other, 0x118806800, {{230.7, 803.0}, {40.7, 38.0}}
+                                                    Other, 0x118806940, {{230.7, 803.0}, {40.7, 38.0}}
+                                                      Button, 0x118806a80, {{230.7, 803.0}, {40.7, 38.0}}, identifier: 'ShareButton', label: 'Share'
+                                                Other, 0x118806bc0, {{280.3, 798.0}, {48.7, 48.0}}
+                                                  Other, 0x118806d00, {{285.3, 803.0}, {38.7, 38.0}}
+                                                    Other, 0x118806e40, {{285.3, 803.0}, {38.7, 38.0}}
+                                                      Button, 0x118806f80, {{285.3, 803.0}, {38.7, 38.0}}, identifier: 'ReloadButton', label: 'Stop'
+                                                Other, 0x1188070c0, {{333.0, 798.0}, {52.0, 48.0}}
+                                                  Other, 0x118807200, {{338.0, 803.0}, {42.0, 38.0}}
+                                                    Other, 0x118807340, {{338.0, 803.0}, {42.0, 38.0}}
+                                                      Button, 0x118807480, {{338.0, 803.0}, {42.0, 38.0}}, identifier: 'OpenInSafariButton', label: 'Open in Safari'
+                      Other, 0x1188075c0, {{0.0, 0.0}, {0.0, 0.0}}
+                Other, 0x118807700, {{0.0, 64.0}, {24.0, 810.0}}
+    Window, 0x118807840, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x118807980, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x118807ac0, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x1187a0f00, pid: 18640, label: 'Morning Page'
+Query chain:
+ →Find: Target Application 'com.morningpage.app'
+  Output: {
+    Application, 0x118807c00, pid: 18640, label: 'Morning Page'
+  }
