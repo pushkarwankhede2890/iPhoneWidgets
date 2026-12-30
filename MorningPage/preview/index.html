@@ -1,0 +1,27 @@
+<!DOCTYPE html><meta charset="utf-8"><title>The Morning Page preview</title>
+<style>
+body{margin:0;padding:24px;background:#8d99a6;font-family:-apple-system,"Segoe UI",Arial,sans-serif;width:1130px}
+.set{display:flex;gap:22px;align-items:flex-start;margin-bottom:26px}.col{display:grid;gap:22px}
+.w{--p:#F4EFE2;--i:#1A1A1A;--g:#5C574E;--r:#C8361F;--b:rgba(242,193,78,.26);--h:rgba(26,26,26,.35);background:var(--p);color:var(--i);border-radius:24px;overflow:hidden;box-sizing:border-box;display:flex;flex-direction:column;position:relative}
+.dark .w{--p:#1B1712;--i:#F2EBDC;--g:#B9B0A0;--r:#F0694C;--b:rgba(242,193,78,.14);--h:rgba(242,235,220,.35)}
+.s{width:158px;height:158px;padding:12px 12px 5px}.m{width:338px;height:158px;padding:8px 14px 12px}.l{width:338px;height:354px}.x{width:338px;height:550px}
+.t{font-family:"New York",Georgia,serif;font-weight:700;text-align:center;white-space:nowrap;line-height:1.2}
+.rule{border-top:2.5px solid;border-bottom:.75px solid;height:1.5px;margin-top:3px;flex:none}
+.date{text-align:center;color:var(--g);letter-spacing:1px;font-weight:500;white-space:nowrap}.hair{height:.5px;background:var(--h);flex:none}
+.band{background:var(--b)}.lab{color:var(--r);font-weight:700;letter-spacing:1.2px}.hd{font-family:"New York",Georgia,serif;font-weight:700;line-height:1.18;margin:3px 0;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+.why{color:var(--g);line-height:1.22}.why b{color:var(--r)}.cols{display:flex;gap:10px;flex:1;min-height:0}.cols>div{flex:1;min-width:0}.cols>i{width:.75px;background:var(--h)}
+.in{padding:9px 14px 6px;display:flex;flex-direction:column;flex:1;min-height:0}.strip{background:#141414;color:#EFE9DB;border-top:.5px solid rgba(242,193,78,.35);padding:8px 18px 11px;font-size:12px}
+.strip b{color:#F2C14E;letter-spacing:1.4px;font-size:10.5px;margin-right:8px}.row{display:flex;align-items:center}.ic{color:var(--g);font-size:15px;width:32px;text-align:center}
+.bar{height:4px;border-radius:2px;background:#444;margin-top:12px}.bar i{display:block;height:100%;width:67%;background:#F2C14E;border-radius:2px}
+</style><script>
+const S=[["AI","AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months","Sample reason: listeners may be cooling on machine-made music, which changes what platforms promote."],
+["CRICKET","Rain denies NZ chance of victory against Australia","Sample reason: the series stays open into the final Test."],
+["MARKETS","Rupee lingers near one-month low as dollar climbs, oil firms step up bids","Sample reason: a weak rupee makes imported fuel cost more."]];
+const R='<span class=ic>↻</span>',A='<span class=ic>‹</span><span class=ic>›</span>';
+const b=(k,w,h,n,r)=>`<div class=lab style="font-size:${Math.max(9,r-2)}px">${S[k][0]}</div><div class=hd style="font-size:${h}px;-webkit-line-clamp:${n}">${S[k][1]}</div><div class=why style="font-size:${r}px"><b>${w}</b> ${S[k][2]}</div>`;
+const full=x=>`<div class="w ${x?'x':'l'}"><div class=in><div class=t style="font-size:${x?30:26}px;position:relative">The Morning Page<span class=ic style="position:absolute;right:-8px;top:25%">↻</span></div><div class=rule></div><div class=date style="font-size:${x?10.5:9}px;padding:${x?7:4}px 0">TUE 15 DEC · AN EDITION OF ONE · 6:00 AM</div><div class=hair></div><div class=band style="margin:${x?12:6}px 0;padding:${x?12:7}px 10px">${b(0,"Why it matters:",x?22:17,x?3:2,x?15:12)}</div><div class=hair></div><div class=cols style="padding-top:${x?12:6}px"><div>${b(1,"Why:",x?16.5:13,x?5:3,x?13:10.5)}</div><i></i><div>${b(2,"Why:",x?16.5:13,x?5:3,x?13:10.5)}</div></div></div><div class=strip style="${x?'padding:13px 18px 17px':''}"><div class=row><b>TODAY</b>Next edition 6:00 AM${x?'<span style="margin-left:auto;color:#F2C14E">☾</span><span style="margin-left:9px;font-weight:600;font-size:15px">7:59:42</span>':''}</div>${x?'<div class=bar><i></i></div>':''}</div></div>`;
+const small=`<div class="w s"><div class=t style="font-size:14px">The Morning Page</div><div class=rule></div><div class=band style="flex:1;margin-top:5px;padding:4px 6px;min-height:0"><div class=hd style="margin:0;font-size:14px;font-weight:600;-webkit-line-clamp:5">${S[0][1]}</div></div><div class=row>${A}<span style="flex:1"></span>${R}</div></div>`;
+const med=`<div class="w m"><div class=row><span class=t style="font-size:19px;flex:1;text-align:left">The Morning Page</span>${A}${R}</div><div class=rule></div><div class=band style="flex:1;margin-top:6px;padding:5px 8px;min-height:0">${b(0,"Why it matters:",15,2,11.5)}</div></div>`;
+const quiet=`<div class="w m"><div class=row><span class=t style="font-size:19px;flex:1;text-align:left">The Morning Page</span>${R}</div><div class=rule></div><div style="margin:auto;text-align:center"><div class=t style="font-size:14px">The presses are quiet.</div><div class=why style="font-size:11px;margin-top:5px">First edition at 6:00 AM.</div></div></div>`;
+document.addEventListener("DOMContentLoaded",()=>{for(const d of["","dark"])document.body.insertAdjacentHTML("beforeend",`<div class="set ${d}">${full(1)}${full(0)}<div class=col>${med}${quiet}${small}</div></div>`)});
+</script><body>

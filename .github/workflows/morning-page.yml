@@ -1,0 +1,64 @@
+name: Morning Page
+on:
+  push:
+    branches: [main]
+    paths: [MorningPage/**, .github/workflows/morning-page.yml]
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: morning-page, cancel-in-progress: true }
+defaults:
+  run: { working-directory: MorningPage, shell: bash }
+jobs:
+  ipa:
+    runs-on: xcode-27
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p out && (which xcodegen || brew install xcodegen) && xcodegen generate
+      - name: Build without signing (Sideloadly signs it)
+        run: |
+          set -o pipefail
+          xcodebuild build -project MorningPage.xcodeproj -scheme MorningPage \
+            -configuration Release -destination 'generic/platform=iOS' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO 2>&1 | tee out/ipa.log | tail -40
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/MorningPage.app Payload/
+          test -d Payload/MorningPage.app/PlugIns/MorningPageWidget.appex
+          zip -qry out/MorningPage.ipa Payload
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: MorningPage-ipa, path: MorningPage/out }
+  test:
+    runs-on: xcode-27
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p shots && (which xcodegen || brew install xcodegen) && xcodegen generate
+      - name: Test and draw every size
+        run: |
+          set -o pipefail
+          ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')][-1])")
+          TEST_RUNNER_SHOTS_DIR="$PWD/shots" xcodebuild test -project MorningPage.xcodeproj \
+            -scheme MorningPage -destination "id=$ID" CODE_SIGNING_ALLOWED=NO 2>&1 | tee shots/test.log | tail -60
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: widget-pictures, path: MorningPage/shots }
+  # Keeps the latest log, pictures and app file on the build-results branch.
+  results:
+    needs: [ipa, test]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    defaults: { run: { working-directory: . } }
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: r, merge-multiple: true }
+      - env: { TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p r && cd r
+          echo "commit=${{ github.sha }} ipa=${{ needs.ipa.result }} test=${{ needs.test.result }}" | tee status.txt
+          git init -q -b build-results
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "Results for ${{ github.sha }}"
+          git push -qf "https://x-access-token:$TOKEN@github.com/${{ github.repository }}.git" build-results
