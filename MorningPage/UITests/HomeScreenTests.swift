@@ -7,34 +7,41 @@ final class HomeScreenTests: XCTestCase {
 
     override func setUp() { continueAfterFailure = false }
 
-    func testSmall() throws { try tapStory("small", swipes: 0, at: CGVector(dx: 0.5, dy: 0.5)) }
-    func testMedium() throws { try tapStory("medium", swipes: 1, at: CGVector(dx: 0.5, dy: 0.5)) }
-    func testLargeLead() throws { try tapStory("large", swipes: 2, at: CGVector(dx: 0.5, dy: 0.35)) }
+    func testSmall() throws { try tapStories("small", swipes: 0, height: 100...200, width: 100...200, ["story": CGVector(dx: 0.5, dy: 0.45)]) }
+    func testMedium() throws { try tapStories("medium", swipes: 1, height: 100...200, width: 300...400, ["story": CGVector(dx: 0.5, dy: 0.5)]) }
+    func testLarge() throws { try tapStories("large", swipes: 2, height: 300...450, width: 300...400, fullPage) }
+    func testExtraLarge() throws { try tapStories("xl", swipes: 3, height: 451...700, width: 300...400, fullPage) }
 
-    private func tapStory(_ name: String, swipes: Int, at spot: CGVector) throws {
+    private let fullPage = ["lead": CGVector(dx: 0.4, dy: 0.28), "cricket": CGVector(dx: 0.25, dy: 0.6), "markets": CGVector(dx: 0.75, dy: 0.6)]
+
+    private func tapStories(_ name: String, swipes: Int, height: ClosedRange<CGFloat>, width: ClosedRange<CGFloat>,
+                            _ spots: [String: CGVector]) throws {
         app.launch() // iOS lists a widget once its app has been opened
         sleep(2)
         XCUIDevice.shared.press(.home)
         sleep(2)
         try addWidget(name, swipes: swipes)
-
-        let refresh = home.buttons.matching(NSPredicate(format: "label IN {'New edition', 'Refresh failed. Try again'}")).firstMatch
-        try need(refresh, "\(name)-1-on-home", "the widget is not on the Home Screen")
-        refresh.tap()
-        sleep(25)
+        let refresh = home.buttons.matching(NSPredicate(format: "label IN {'New edition', 'Refresh failed. Try again'}"))
+        try need(refresh.firstMatch, "\(name)-1-on-home", "the widget is not on the Home Screen")
+        try XCTUnwrap(refresh.allElementsBoundByIndex.first { $0.isHittable }, "no refresh button on show").tap()
+        sleep(20)
         snap("\(name)-2-edition")
 
-        let widget = home.icons.matching(NSPredicate(format: "label CONTAINS 'Morning Page' AND value != ''")).allElementsBoundByIndex
-            .max { $0.frame.height < $1.frame.height }
-        let target = try XCTUnwrap(widget, "no widget to tap")
-        target.coordinate(withNormalizedOffset: spot).tap()
-        let opened = app.wait(for: .runningForeground, timeout: 20)
-        let page = app.webViews.firstMatch.waitForExistence(timeout: 20)
-        sleep(3)
-        snap("\(name)-3-after-tap")
-        dump(app, "\(name)-3-after-tap")
-        XCTAssertTrue(opened, "\(name): the app did not open")
-        XCTAssertTrue(page, "\(name): the app opened without the article")
+        for (story, spot) in spots.sorted(by: { $0.key < $1.key }) {
+            app.terminate()
+            sleep(1)
+            let widget = home.icons.allElementsBoundByIndex.first {
+                height.contains($0.frame.height) && width.contains($0.frame.width) && $0.isHittable
+            }
+            if widget == nil { dump(home, "\(name)-2-edition") }
+            try XCTUnwrap(widget, "\(name): no widget to tap").coordinate(withNormalizedOffset: spot).tap()
+            let page = app.webViews.firstMatch.waitForExistence(timeout: 25)
+            sleep(4)
+            snap("\(name)-3-\(story)")
+            XCTAssertTrue(page, "\(name) \(story): the article did not open")
+            XCUIDevice.shared.press(.home)
+            sleep(2)
+        }
     }
 
     private func addWidget(_ name: String, swipes: Int) throws {

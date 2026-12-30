@@ -301,7 +301,9 @@ private struct StoryLink<Content: View>: View {
     @ViewBuilder let content: Content
 
     var body: some View {
-        if let url = story.tapURL { Link(destination: url) { content.contentShape(Rectangle()) } } else { content }
+        Button(intent: OpenStoryIntent(link: story.link)) { content.contentShape(Rectangle()) }
+            .buttonStyle(.plain)
+            .accessibilityHint("Opens the article")
     }
 }
 

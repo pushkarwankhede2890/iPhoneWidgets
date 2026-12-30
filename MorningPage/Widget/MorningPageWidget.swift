@@ -40,8 +40,8 @@ struct WidgetRoot: View {
     var body: some View {
         PageView(size: size, entry: entry)
             .containerBackground(for: .widget) { Palette.paper }
-            // Small widgets ignore links inside them, so there the whole widget is the link.
-            .widgetURL(size == .small || size == .medium ? entry.story?.tapURL : nil)
+            // A tap beside the story buttons opens the story on show, or the lead.
+            .widgetURL((size == .small || size == .medium ? entry.story : entry.edition?.stories.first)?.tapURL)
     }
 }
 

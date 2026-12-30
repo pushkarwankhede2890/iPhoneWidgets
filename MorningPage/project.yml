@@ -12,7 +12,7 @@ targets:
   MorningPage:
     type: application
     platform: iOS
-    sources: [App]
+    sources: [App, Shared]
     dependencies:
       - target: MorningPageWidget
     settings:
@@ -30,7 +30,7 @@ targets:
   MorningPageWidget:
     type: app-extension
     platform: iOS
-    sources: [Core, Widget]
+    sources: [Core, Shared, Widget]
     settings:
       base: { PRODUCT_BUNDLE_IDENTIFIER: com.morningpage.app.widget }
     info:
@@ -47,6 +47,7 @@ targets:
     sources:
       - Tests
       - Core
+      - Shared
       - path: Widget
         excludes: [MorningPageWidget.swift, Info.plist]
     dependencies:

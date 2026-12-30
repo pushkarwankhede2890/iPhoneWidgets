@@ -3,12 +3,26 @@ import SwiftUI
 
 @main
 struct MorningPageApp: App {
-    var body: some Scene { WindowGroup { SetupView() } }
+    var body: some Scene { WindowGroup { RootView() } }
+}
+
+/// Shows the tapped article, or the setup steps when there is none.
+struct RootView: View {
+    @ObservedObject private var reader = Reader.shared
+
+    var body: some View {
+        Group {
+            if let url = reader.article {
+                SafariPage(url: url) { reader.article = nil }.id(url).ignoresSafeArea()
+            } else {
+                SetupView()
+            }
+        }
+        .onOpenURL { reader.open(widgetLink: $0) }
+    }
 }
 
 struct SetupView: View {
-    @State private var article: Article?
-
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
@@ -23,14 +37,6 @@ struct SetupView: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(24)
         }
-        // Tapping a story in the widget lands here and goes straight to the article.
-        .onOpenURL { url in
-            guard let story = Article(widgetLink: url) else { return }
-            var instantly = Transaction()
-            instantly.disablesAnimations = true
-            withTransaction(instantly) { article = story }
-        }
-        .fullScreenCover(item: $article) { SafariPage(url: $0.url).ignoresSafeArea() }
     }
 
     private func step(_ n: Int, _ text: String) -> some View {
@@ -41,22 +47,22 @@ struct SetupView: View {
     }
 }
 
-/// The source page carried by a widget link: morningpage://open?u=<web address>
-struct Article: Identifiable {
-    let url: URL
-    var id: URL { url }
-
-    init?(widgetLink: URL) {
-        guard let raw = URLComponents(url: widgetLink, resolvingAgainstBaseURL: false)?
-                .queryItems?.first(where: { $0.name == "u" })?.value,
-              let url = URL(string: raw), ["http", "https"].contains(url.scheme?.lowercased() ?? "") else { return nil }
-        self.url = url
-    }
-}
-
 /// Safari inside the app, with its usual reader, share and open-in-Safari buttons.
 private struct SafariPage: UIViewControllerRepresentable {
     let url: URL
-    func makeUIViewController(context: Context) -> SFSafariViewController { SFSafariViewController(url: url) }
+    let close: () -> Void
+
+    func makeCoordinator() -> Coordinator { Coordinator(close: close) }
+    func makeUIViewController(context: Context) -> SFSafariViewController {
+        let page = SFSafariViewController(url: url)
+        page.delegate = context.coordinator
+        return page
+    }
     func updateUIViewController(_ page: SFSafariViewController, context: Context) {}
+
+    final class Coordinator: NSObject, SFSafariViewControllerDelegate {
+        let close: () -> Void
+        init(close: @escaping () -> Void) { self.close = close }
+        func safariViewControllerDidFinish(_ controller: SFSafariViewController) { close() }
+    }
 }
