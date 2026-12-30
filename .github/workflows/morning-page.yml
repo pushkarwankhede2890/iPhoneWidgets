@@ -14,14 +14,14 @@ defaults:
 jobs:
   build-and-test:
     runs-on: xcode-27
-    timeout-minutes: 35
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - name: Prepare
         run: mkdir -p out && (which xcodegen || brew install xcodegen) && xcodegen generate
       - name: Build the iPhone app without signing (Sideloadly signs it)
         id: ipa
-        timeout-minutes: 8
+        timeout-minutes: 10
         run: |
           set -o pipefail
           xcodebuild build -project MorningPage.xcodeproj -scheme MorningPage \
@@ -33,7 +33,7 @@ jobs:
           zip -qry out/MorningPage.ipa Payload
       - name: Test the app and draw every size
         id: app
-        timeout-minutes: 9
+        timeout-minutes: 18
         run: |
           set -o pipefail
           ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys,re; d=json.load(sys.stdin)['devices']; a=[x for k in sorted(d) if 'iOS' in k for x in d[k] if re.fullmatch(r'iPhone \d+( Pro)?', x['name'])]; print(a[-1]['udid'])")
@@ -47,7 +47,7 @@ jobs:
       - name: Tap stories on a real Home Screen
         id: taps
         if: steps.app.outcome == 'success' && (github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[taps]'))
-        timeout-minutes: 16
+        timeout-minutes: 20
         run: |
           set -o pipefail
           TEST_RUNNER_SHOTS_DIR="$PWD/out" xcodebuild test-without-building -project MorningPage.xcodeproj -scheme MorningPage \

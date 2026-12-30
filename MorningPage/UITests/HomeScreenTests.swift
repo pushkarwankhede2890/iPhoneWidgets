@@ -24,7 +24,7 @@ final class HomeScreenTests: XCTestCase {
         let refresh = home.buttons.matching(NSPredicate(format: "label IN {'New edition', 'Refresh failed. Try again'}"))
         try need(refresh.firstMatch, "\(name)-1-on-home", "the widget is not on the Home Screen")
         try XCTUnwrap(refresh.allElementsBoundByIndex.first { $0.isHittable }, "no refresh button on show").tap()
-        sleep(35)
+        sleep(30)
         snap("\(name)-2-edition")
         dump(home, "\(name)-2-edition")
 
