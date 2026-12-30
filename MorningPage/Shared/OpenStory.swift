@@ -1,12 +1,16 @@
 import AppIntents
 import Foundation
+import OSLog
+
+let taps = Logger(subsystem: "com.morningpage.taps", category: "taps")
 
 /// A story button in the widget. iOS opens the app and runs this there, so the app knows which story was tapped.
 /// (Links inside the widget are not used: iOS 27 opened the app without passing the link on.)
 struct OpenStoryIntent: AppIntent {
     static var title: LocalizedStringResource = "Read the Story"
     static var isDiscoverable = false
-    static var openAppWhenRun = true
+    static var openAppWhenRun: Bool { true }
+    @available(iOS 26.0, *) static var supportedModes: IntentModes { .foreground }
 
     @Parameter(title: "Address")
     var link: String
@@ -15,6 +19,7 @@ struct OpenStoryIntent: AppIntent {
     init(link: String) { self.link = link }
 
     @MainActor func perform() async throws -> some IntentResult {
+        taps.notice("TAP intent ran in \(Bundle.main.bundleIdentifier ?? "?", privacy: .public) with \(link, privacy: .public)")
         Reader.shared.open(link)
         return .result()
     }

@@ -1,15 +1,16 @@
 name: Morning Page
 on:
   push:
-    branches: [main]
+    branches: [try-story-taps]
     paths: [MorningPage/**, .github/workflows/morning-page.yml]
   workflow_dispatch:
 permissions: { contents: read }
-concurrency: { group: morning-page, cancel-in-progress: true }
+concurrency: { group: morning-page-try, cancel-in-progress: true }
 defaults:
   run: { working-directory: MorningPage, shell: bash }
 jobs:
   ipa:
+    if: false
     runs-on: xcode-27
     timeout-minutes: 30
     steps:
@@ -32,7 +33,7 @@ jobs:
     name: test (${{ matrix.part }})
     strategy:
       fail-fast: false
-      matrix: { part: [app, home-screen] }
+      matrix: { part: [home-screen] }
     runs-on: xcode-27
     timeout-minutes: 30
     steps:
@@ -52,13 +53,14 @@ jobs:
             run -only-testing:MorningPageUITests/OpenStoryTests -test-iterations 3 || failed=1
           else
             # The real widget, on a real Home Screen.
-            run -only-testing:MorningPageUITests/HomeScreenTests || failed=1
+            run -only-testing:MorningPageUITests/HomeScreenTests/testLarge || failed=1
+            xcrun simctl spawn "$ID" log show --last 15m --style compact --predicate 'subsystem == "com.morningpage.taps"' > shots/taps.log || true
           fi
           exit $failed
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "widget-pictures-${{ matrix.part }}", path: MorningPage/shots }
-  # Keeps the latest log, pictures and app file on the build-results branch.
+  # Keeps the latest log, pictures and app file on the try-results branch.
   results:
     needs: [ipa, test]
     if: always()
@@ -72,8 +74,8 @@ jobs:
         run: |
           mkdir -p r && cd r
           echo "commit=${{ github.sha }} ipa=${{ needs.ipa.result }} test=${{ needs.test.result }}" | tee status.txt
-          git init -q -b build-results
+          git init -q -b try-results
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -qm "Results for ${{ github.sha }}"
-          git push -qf "https://x-access-token:$TOKEN@github.com/${{ github.repository }}.git" build-results
+          git push -qf "https://x-access-token:$TOKEN@github.com/${{ github.repository }}.git" try-results

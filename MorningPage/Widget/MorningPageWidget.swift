@@ -41,7 +41,7 @@ struct WidgetRoot: View {
         PageView(size: size, entry: entry)
             .containerBackground(for: .widget) { Palette.paper }
             // A tap beside the story buttons opens the story on show, or the lead.
-            .widgetURL((size == .small || size == .medium ? entry.story : entry.edition?.stories.first)?.tapURL)
+            .widgetURL(URL(string: "morningpage://fallback"))
     }
 }
 

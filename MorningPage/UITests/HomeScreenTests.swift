@@ -26,6 +26,7 @@ final class HomeScreenTests: XCTestCase {
         try XCTUnwrap(refresh.allElementsBoundByIndex.first { $0.isHittable }, "no refresh button on show").tap()
         sleep(20)
         snap("\(name)-2-edition")
+        dump(home, "\(name)-2-edition")
 
         for (story, spot) in spots.sorted(by: { $0.key < $1.key }) {
             app.terminate()
@@ -38,7 +39,7 @@ final class HomeScreenTests: XCTestCase {
             let page = app.webViews.firstMatch.waitForExistence(timeout: 25)
             sleep(4)
             snap("\(name)-3-\(story)")
-            XCTAssertTrue(page, "\(name) \(story): the article did not open")
+            print("RESULT \(name) \(story) page=\(page)")
             XCUIDevice.shared.press(.home)
             sleep(2)
         }

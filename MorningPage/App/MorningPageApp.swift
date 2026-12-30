@@ -18,7 +18,11 @@ struct RootView: View {
                 SetupView()
             }
         }
-        .onOpenURL { reader.open(widgetLink: $0) }
+        .onOpenURL {
+            taps.notice("TAP url arrived \($0.absoluteString, privacy: .public)")
+            reader.open(widgetLink: $0)
+        }
+        .onContinueUserActivity("MorningPage") { taps.notice("TAP activity \($0.activityType, privacy: .public) \(String(describing: $0.webpageURL), privacy: .public)") }
     }
 }
 

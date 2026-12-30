@@ -256,7 +256,7 @@ private struct StoryBlock: View {
         }
         .multilineTextAlignment(.leading)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .invalidatableContent()
+        .modifier(Dimming(on: story.section == .cricket))
     }
 
     private var reasonText: Text {
@@ -267,6 +267,11 @@ private struct StoryBlock: View {
         let label = Text(why).bold().foregroundStyle(Palette.red)
         return Text("\(label) \(Text(line).foregroundStyle(Palette.grey))")
     }
+}
+
+private struct Dimming: ViewModifier {
+    let on: Bool
+    func body(content: Content) -> some View { if on { content.invalidatableContent() } else { content } }
 }
 
 private struct Missing: View {
@@ -301,9 +306,12 @@ private struct StoryLink<Content: View>: View {
     @ViewBuilder let content: Content
 
     var body: some View {
-        Button(intent: OpenStoryIntent(link: story.link)) { content.contentShape(Rectangle()) }
-            .buttonStyle(.plain)
-            .accessibilityHint("Opens the article")
+        // Experiment: lead = link, cricket = link with dimming, markets = button.
+        if story.section == .markets {
+            Button(intent: OpenStoryIntent(link: story.link)) { content.contentShape(Rectangle()) }.buttonStyle(.plain)
+        } else {
+            Link(destination: story.tapURL!) { content }
+        }
     }
 }
 
