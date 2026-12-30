@@ -1,0 +1,67 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Habit Garden preview</title>
+<!-- A browser copy of Widget/SceneView.swift and GardenView.swift, for checking the look without a Mac. -->
+<style>
+body{margin:0;padding:24px;background:#8d99a6;font-family:-apple-system,"Segoe UI",Arial,sans-serif;width:1430px}
+.set{display:flex;gap:22px;align-items:flex-start;margin-bottom:24px;flex-wrap:wrap}
+.w{--p:#F4F1E8;--i:#26302A;--s:#64826A;--g:#6E6E67;--e:#E4DCCB;background:var(--p);color:var(--i);border-radius:24px;overflow:hidden;display:flex;line-height:1.2;white-space:nowrap}
+.dark{--p:#1D231E;--i:#F1EFE6;--s:#93B49A;--g:#A9ADA3;--e:#3A433B}
+.small{flex-direction:column}canvas{display:block;flex:none}
+.p{flex:1;min-width:0;box-sizing:border-box;display:flex;flex-direction:column}
+.small .p{padding:7px 12px 11px}.medium .p{padding:14px 14px 13px}.large .p{padding:18px 16px 16px}.xl .p{padding:22px 16px 16px}
+.t{color:var(--s);font-weight:600;letter-spacing:1.8px}.n{font-weight:600}.d{color:var(--g)}.sp{flex:1}
+.wk{display:flex;gap:5px}.wk div{flex:1;text-align:center;font-size:10px;color:var(--g)}.wk b{color:var(--i)}
+.wk i{display:block;aspect-ratio:1;border-radius:5px;background:var(--e)}.wk span,.wk b{display:block;margin-bottom:4px}
+.dots{display:flex;gap:3px}.dots i{flex:1;aspect-ratio:1;border-radius:50%;background:var(--e)}
+.cap{display:flex;justify-content:space-between;font-size:10px;color:var(--g);margin-top:5px}
+.ms{display:grid;gap:9px;font-size:13px}.ms div{display:flex;gap:7px;align-items:center}.ms span:last-child{margin-left:auto;font-size:12px;color:var(--g)}
+.ms i{width:11px;height:11px;border-radius:50%;box-sizing:border-box;border:1px solid var(--g)}.ms .y{font-weight:600}.ms .y i{background:#4A9A5B;border:0}
+.b{display:flex;gap:6px}.b div{flex:1;display:grid;place-items:center;color:#fff;font-weight:600}
+</style><body><script>
+const GOAL=14,LEAF=[3,6,9,12],TODAY=3;
+const height=d=>16+(Math.min(d,GOAL)-1)*5.2;
+function scene(w,h,s,dark){
+ const c=document.createElement('canvas'),k=2;c.width=w*k;c.height=h*k;c.style.width=w+'px';c.style.height=h+'px';
+ const x=c.getContext('2d');x.scale(k,k);const g=h*2/3,sky=s.h<5||s.h>=19?'night':s.h<9?'morning':s.h<17?'day':'evening';
+ const cs=sky=='night'?['#16234A','#22335F']:dark?['#3B3A63','#A8677A']:{morning:['#EEF7FA','#D9EDF4'],day:['#D4ECF5','#B5DCEC'],evening:['#FBD9BC','#F5B08C']}[sky];
+ const gr=x.createLinearGradient(0,0,0,g);gr.addColorStop(0,cs[0]);gr.addColorStop(1,cs[1]);x.fillStyle=gr;x.fillRect(0,0,w,h);
+ const ci=(X,Y,r,f)=>{x.fillStyle=f;x.beginPath();x.arc(X,Y,r,0,7);x.fill()};
+ const r=Math.min(Math.max(Math.min(w,h)*.11,8),17),X=w-Math.max(r*1.9,24),Y=Math.max(r*1.8,19);
+ if(sky=='night'){ // even-odd clip keeps only what lies outside the second circle
+  x.save();x.beginPath();x.rect(0,0,w,h);x.arc(X-r*.5,Y-r*.28,r*.85,0,Math.PI*2);x.clip('evenodd');ci(X,Y,r,'#F4F1E8');x.restore()
+ }else ci(X,Y,r,'#F5C842');
+ x.fillStyle='#7A4A2A';x.fillRect(0,g,w,h-g);x.save();x.beginPath();x.rect(0,g,w,h-g);x.clip();
+ for(let o=0;o<Math.trunc((h-g)/13+1);o++)for(let q=0;q<Math.trunc(w/13+1);q++){const a=((o*37+q*61+11)%17)/17,b=((o*53+q*29+5)%13)/13;ci((q+.15+a*.7)*13,g+4+(o+b*.7)*13,.8+a*.5,'#5C3519')}
+ x.restore();
+ const u=Math.min(g*.82,w*1.6)/100,fx=w*.46,n=s.n,dr=s.miss>=2;
+ if(!n){const R=Math.max(u*5,4);x.fillStyle='#E6C48D';x.beginPath();x.ellipse(fx,g+R*1.4,R,R*.7,0,0,7);x.fill();return c}
+ const H=height(n),C=dr?[-H*.05,H*1.1]:[5,H*.5],T=dr?[H*.4,H*.55]:[0,H],P=p=>[fx+p[0]*u,g-p[1]*u],A=t=>[0,1].map(i=>2*t*(1-t)*C[i]+t*t*T[i]);
+ x.strokeStyle=dr?'#7C8A4A':'#3F8F4F';x.lineWidth=Math.max(u*3.4,2);x.lineCap='round';x.beginPath();x.moveTo(...P([0,-1.5]));x.lineTo(fx,g);x.quadraticCurveTo(...P(C),...P(T));x.stroke();
+ const pair=(at,len,lift)=>{const b=P(at),an=(dr?-58:lift)*Math.PI/180;for(const sd of[-1,1]){const al=[Math.cos(an)*sd,-Math.sin(an)],ac=[-al[1],al[0]],L=len*u,pt=(a,z)=>[b[0]+(al[0]*a+ac[0]*z)*L,b[1]+(al[1]*a+ac[1]*z)*L];
+  x.fillStyle=sd<0?(dr?'#9BAA58':'#4CAF5F'):(dr?'#88984C':'#3D9A50');x.beginPath();x.moveTo(...b);x.quadraticCurveTo(...pt(.45,.5),...pt(1,0));x.quadraticCurveTo(...pt(.45,-.5),...b);x.fill()}};
+ LEAF.forEach((d,i)=>{if(n>=d)pair(A(height(d)*.7/H),Math.min(24,14+(n-d)*2.5)-i*1.5,28)});
+ if(n>=GOAL){const t=P(T);for(let p=0;p<6;p++){const a=p*Math.PI/3+Math.PI/6;ci(t[0]+Math.cos(a)*9*u,t[1]+Math.sin(a)*9*u,6.6*u,'#F48FB1')}ci(...t,5.6*u,'#F5C842')}
+ else pair(T,n<3?12:10,42);return c}
+function card(size,w,h,s,dark){
+ const e=document.createElement('div');e.className='w '+size+(dark?' dark':'');e.style.cssText+=`width:${w}px;height:${h}px`;
+ const sm=size=='small',xl=size=='xl',tall=xl||size=='large';e.append(sm?scene(w,h*.42,s,dark):scene(w*.44,h,s,dark));
+ const last=s.done?0:-(s.miss||0)-1,kept=o=>o<=last&&o>last-s.n;
+ const wk=()=>`<div class=wk>${[...'SMTWTFS'].map((l,i)=>`<div>${tall?(i==TODAY?`<b>${l}</b>`:`<span>${l}</span>`):''}<i${kept(i-TODAY)?' style="background:#4A9A5B"':''}></i></div>`).join('')}</div>`;
+ const bt=(t,c,H,f,x='')=>`<div style="background:${c};height:${H}px;font-size:${f}px;border-radius:${H*.36}px;${x}">${t}</div>`;
+ const btn=(H,f)=>'<div class=b>'+(s.n>=GOAL?bt('New plant','#2D6A3E',H,f)+(s.done?bt('✓','#4A9A5B',H,f,`flex:none;width:${H*1.15}px`):''):s.done?bt('Done ✓','#4A9A5B',H,f):s.miss>=2?bt(`Day ${s.n} · missed ${s.miss}`,'#7D6E5D',H,f):bt('Done today','#2D6A3E',H,f))+'</div>';
+ const date=n=>{const o=n<=s.n?last-(s.n-n):(s.done?1:0)+n-s.n-1;return new Date(Date.UTC(2026,11,30+o)).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'})};
+ const T=z=>`<div class=t style="font-size:${z}px">HABIT GARDEN</div>`,N=(z,m)=>`<div class=n style="font-size:${z}px;margin-top:${m}px">Read 10 pages</div>`,D=`Day ${s.n} of 14`,sp='<div class=sp></div>';
+ const p=document.createElement('div');p.className='p';
+ p.innerHTML=sm?N(14,0)+`<div class=d style="font-size:11px">${D}</div>`+sp+btn(30,13)
+ :!tall?T(9)+N(17,3)+`<div class=d style="font-size:12px;margin-top:1px">${D}</div>`+sp+wk()+sp+btn(34,14)
+ :T(xl?10.5:10)+N(xl?20:18,5)+`<div style="font-weight:700;font-size:${(xl?29:27)*.93}px;margin-top:${xl?14:10}px">${D}</div>`+sp+wk()+sp+`<div><div class=dots>${Array.from({length:14},(_,i)=>`<i${i<s.n?` style="background:${i==13?'#F48FB1':'#4A9A5B'}"`:''}></i>`).join('')}</div><div class=cap><span>Seed</span><span>Bloom</span></div></div>`
+  +(xl?sp+`<div class=ms>${[[1,'Sprout'],[3,'First leaves'],[12,'Full leaf'],[14,'Bloom']].map(([d,l])=>`<div class="${s.n>=d?'y':''}"><i></i><span>${l}</span><span>${date(d)}</span></div>`).join('')}</div>`:'')+sp+btn(xl?48:44,16);
+ e.append(p);return e}
+function row(...c){const d=document.createElement('div');d.className='set';d.append(...c);document.body.append(d)}
+const M=(s,d)=>card('medium',338,158,s,d),S=(s,d)=>card('small',158,158,s,d);
+const seed={n:0,h:7},one={n:1,h:12,done:1},six={n:6,h:12},eve={n:9,h:18,done:1},miss={n:10,h:12,miss:2},night={n:12,h:22,done:1},bloom={n:14,h:12,done:1},later={n:14,h:12};
+row(M(seed),M(one),M(six),M(eve));row(M(miss),M(night),M(bloom),M(later));
+row(S(seed),S(six),S(eve),S(miss),S(night),S(bloom),S(six,1),S(miss,1));
+row(card('large',338,354,six),card('large',338,354,miss),card('large',338,354,bloom),card('large',338,354,six,1));
+row(card('xl',338,550,eve),card('xl',338,550,bloom),card('xl',338,550,night),card('xl',338,550,six,1));
+row(M(six,1),M(night,1),card('medium',321,148,miss),S(night,1));
+</script>
