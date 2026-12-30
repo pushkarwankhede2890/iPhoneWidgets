@@ -106,8 +106,17 @@ final class MorningPageTests: XCTestCase {
     }
 
     /// Draws every size, light and dark, to PNG files that the build uploads.
-    @MainActor func testDrawPages() throws {
+    @MainActor func testDrawPages() async throws {
         guard let dir = ProcessInfo.processInfo.environment["SHOTS_DIR"] else { throw XCTSkip("No SHOTS_DIR") }
+        // Views only draw inside the test app's on-screen window, so wait for it.
+        var found: UIView?
+        for _ in 0..<50 where found == nil {
+            found = UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }
+                .flatMap(\.windows).first { $0.rootViewController != nil }
+            if found == nil { try await Task.sleep(for: .milliseconds(100)) }
+        }
+        let screen = try XCTUnwrap(found, "The test app never showed a window")
+        var drawn = Set<Data>()
         let sizes: [PageSize: CGSize] = [.small: .init(width: 158, height: 158), .medium: .init(width: 338, height: 158),
                                          .large: .init(width: 338, height: 354), .extraLarge: .init(width: 338, height: 550)]
         let night = Calendar.current.date(bySettingHour: 22, minute: 0, second: 0, of: Date())!
@@ -122,16 +131,18 @@ final class MorningPageTests: XCTestCase {
         for style in [UIUserInterfaceStyle.light, .dark] {
             for size in PageSize.allCases {
                 for (name, entry) in [("page", PageEntry(date: night, edition: edition)), ("quiet", PageEntry(date: night))] {
-                    let host = UIHostingController(rootView: PageView(size: size, entry: entry).background(Palette.paper).ignoresSafeArea())
-                    let window = UIWindow(frame: CGRect(origin: .zero, size: sizes[size]!))
-                    window.overrideUserInterfaceStyle = style
-                    window.rootViewController = host
-                    window.isHidden = false
-                    window.layoutIfNeeded()
-                    RunLoop.main.run(until: Date().addingTimeInterval(0.2))
-                    let png = UIGraphicsImageRenderer(bounds: window.bounds).pngData { _ in
-                        _ = window.drawHierarchy(in: window.bounds, afterScreenUpdates: true)
+                    let host = UIHostingController(rootView: PageView(size: size, entry: entry).background(Palette.paper))
+                    host.safeAreaRegions = []
+                    host.overrideUserInterfaceStyle = style
+                    host.view.frame = CGRect(origin: .zero, size: sizes[size]!)
+                    screen.addSubview(host.view)
+                    host.view.layoutIfNeeded()
+                    try await Task.sleep(for: .milliseconds(200))
+                    let png = UIGraphicsImageRenderer(bounds: host.view.bounds).pngData { _ in
+                        XCTAssertTrue(host.view.drawHierarchy(in: host.view.bounds, afterScreenUpdates: true))
                     }
+                    host.view.removeFromSuperview()
+                    XCTAssertTrue(drawn.insert(png).inserted, "\(size) \(name) looks the same as another page, so it is probably blank")
                     try png.write(to: URL(fileURLWithPath: dir).appendingPathComponent("\(size.rawValue)-\(name)-\(style == .dark ? "dark" : "light").png"))
                 }
             }
