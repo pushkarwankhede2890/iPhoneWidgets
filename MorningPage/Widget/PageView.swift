@@ -301,7 +301,7 @@ private struct StoryLink<Content: View>: View {
     @ViewBuilder let content: Content
 
     var body: some View {
-        if let url = story.tapURL { Link(destination: url) { content } } else { content }
+        if let url = story.tapURL { Link(destination: url) { content.contentShape(Rectangle()) } } else { content }
     }
 }
 

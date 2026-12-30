@@ -1,3 +1,4 @@
+import SafariServices
 import SwiftUI
 
 @main
@@ -6,7 +7,7 @@ struct MorningPageApp: App {
 }
 
 struct SetupView: View {
-    @Environment(\.openURL) private var openURL
+    @State private var article: Article?
 
     var body: some View {
         ScrollView {
@@ -22,14 +23,14 @@ struct SetupView: View {
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(24)
         }
-        // Tapping a story in the widget lands here, then opens in the browser.
+        // Tapping a story in the widget lands here and goes straight to the article.
         .onOpenURL { url in
-            guard let raw = URLComponents(url: url, resolvingAgainstBaseURL: false)?
-                    .queryItems?.first(where: { $0.name == "u" })?.value,
-                  let story = URL(string: raw),
-                  ["http", "https"].contains(story.scheme?.lowercased() ?? "") else { return }
-            openURL(story)
+            guard let story = Article(widgetLink: url) else { return }
+            var instantly = Transaction()
+            instantly.disablesAnimations = true
+            withTransaction(instantly) { article = story }
         }
+        .fullScreenCover(item: $article) { SafariPage(url: $0.url).ignoresSafeArea() }
     }
 
     private func step(_ n: Int, _ text: String) -> some View {
@@ -38,4 +39,24 @@ struct SetupView: View {
             Text(text)
         }
     }
+}
+
+/// The source page carried by a widget link: morningpage://open?u=<web address>
+struct Article: Identifiable {
+    let url: URL
+    var id: URL { url }
+
+    init?(widgetLink: URL) {
+        guard let raw = URLComponents(url: widgetLink, resolvingAgainstBaseURL: false)?
+                .queryItems?.first(where: { $0.name == "u" })?.value,
+              let url = URL(string: raw), ["http", "https"].contains(url.scheme?.lowercased() ?? "") else { return nil }
+        self.url = url
+    }
+}
+
+/// Safari inside the app, with its usual reader, share and open-in-Safari buttons.
+private struct SafariPage: UIViewControllerRepresentable {
+    let url: URL
+    func makeUIViewController(context: Context) -> SFSafariViewController { SFSafariViewController(url: url) }
+    func updateUIViewController(_ page: SFSafariViewController, context: Context) {}
 }

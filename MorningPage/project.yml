@@ -53,7 +53,15 @@ targets:
       - target: MorningPage
     settings:
       base: { GENERATE_INFOPLIST_FILE: "YES" }
+  MorningPageUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies:
+      - target: MorningPage
+    settings:
+      base: { GENERATE_INFOPLIST_FILE: "YES" }
 schemes:
   MorningPage:
     build: { targets: { MorningPage: all } }
-    test: { targets: [MorningPageTests] }
+    test: { targets: [MorningPageTests, MorningPageUITests] }
