@@ -29,6 +29,10 @@ jobs:
         if: always()
         with: { name: HabitGarden-ipa, path: HabitGarden/out }
   test:
+    name: test (${{ matrix.part }})
+    strategy:
+      fail-fast: false
+      matrix: { part: [app, home-screen] }
     runs-on: xcode-27
     timeout-minutes: 30
     steps:
@@ -40,13 +44,16 @@ jobs:
           ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; import re; a=[x for k in sorted(d) if 'iOS' in k for x in d[k] if re.fullmatch(r'iPhone \d+( Pro)?', x['name'])]; print(a[-1]['name'], file=sys.stderr); print(a[-1]['udid'])")
           xcrun simctl bootstatus "$ID" -b
           run() { TEST_RUNNER_SHOTS_DIR="$PWD/shots" xcodebuild test -project HabitGarden.xcodeproj \
-            -scheme HabitGarden -destination "id=$ID" CODE_SIGN_IDENTITY=- "$@" 2>&1 | tee -a shots/test.log | tail -40; }
-          run -only-testing:HabitGardenTests
-          # The real widget, on a real Home Screen.
-          run -only-testing:HabitGardenUITests/HomeScreenTests
+            -scheme HabitGarden -destination "id=$ID" CODE_SIGN_IDENTITY=- "$@" 2>&1 | tee -a shots/test-${{ matrix.part }}.log | tail -40; }
+          if [ "${{ matrix.part }}" = app ]; then
+            run -only-testing:HabitGardenTests
+          else
+            # The real widget, on a real Home Screen.
+            run -only-testing:HabitGardenUITests/HomeScreenTests
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: widget-pictures, path: HabitGarden/shots }
+        with: { name: "widget-pictures-${{ matrix.part }}", path: HabitGarden/shots }
   # Keeps the latest log, pictures and app file on the habit-garden-results branch.
   results:
     needs: [ipa, test]
