@@ -57,7 +57,8 @@ jobs:
   # Keeps the latest log, pictures and app file on the habit-garden-results branch.
   results:
     needs: [ipa, test]
-    if: always()
+    # Not when no Mac was free to build: that would replace the last good app with nothing.
+    if: always() && (needs.ipa.result == 'success' || needs.ipa.result == 'failure')
     runs-on: ubuntu-latest
     permissions: { contents: write }
     defaults: { run: { working-directory: . } }
