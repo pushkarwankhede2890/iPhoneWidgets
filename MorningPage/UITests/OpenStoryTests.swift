@@ -4,6 +4,7 @@ final class OpenStoryTests: XCTestCase {
     /// Opens stories the way a widget tap does: once with the app closed, once with it already showing a story.
     func testTappingAStoryOpensItsSource() throws {
         let app = XCUIApplication()
+        app.launch() // the first start after installing is slow on the test machine
         app.terminate()
         app.open(URL(string: "morningpage://open?u=https://www.iana.org/help/example-domains?a%3D1%26b%3D2")!)
         try check(app, shows: "Example Domains", "story-app-closed")

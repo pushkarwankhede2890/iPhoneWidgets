@@ -29,6 +29,10 @@ jobs:
         if: always()
         with: { name: MorningPage-ipa, path: MorningPage/out }
   test:
+    name: test (${{ matrix.part }})
+    strategy:
+      fail-fast: false
+      matrix: { part: [app, home-screen] }
     runs-on: xcode-27
     timeout-minutes: 30
     steps:
@@ -40,15 +44,20 @@ jobs:
           ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; import re; a=[x for k in sorted(d) if 'iOS' in k for x in d[k] if re.fullmatch(r'iPhone \d+( Pro)?', x['name'])]; print(a[-1]['name'], file=sys.stderr); print(a[-1]['udid'])")
           xcrun simctl bootstatus "$ID" -b
           run() { TEST_RUNNER_SHOTS_DIR="$PWD/shots" xcodebuild test -project MorningPage.xcodeproj \
-            -scheme MorningPage -destination "id=$ID" CODE_SIGN_IDENTITY=- "$@" 2>&1 | tee -a shots/test.log | tail -40; }
-          run -only-testing:MorningPageTests
-          # Three times over, and every one has to pass.
-          run -only-testing:MorningPageUITests/OpenStoryTests -test-iterations 3
-          # The real widget, on a real Home Screen.
-          run -only-testing:MorningPageUITests/HomeScreenTests
+            -scheme MorningPage -destination "id=$ID" CODE_SIGN_IDENTITY=- "$@" 2>&1 | tee -a shots/test-${{ matrix.part }}.log | tail -40; }
+          failed=0
+          if [ "${{ matrix.part }}" = app ]; then
+            run -only-testing:MorningPageTests || failed=1
+            # Three times over, and every one has to pass.
+            run -only-testing:MorningPageUITests/OpenStoryTests -test-iterations 3 || failed=1
+          else
+            # The real widget, on a real Home Screen.
+            run -only-testing:MorningPageUITests/HomeScreenTests || failed=1
+          fi
+          exit $failed
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: widget-pictures, path: MorningPage/shots }
+        with: { name: "widget-pictures-${{ matrix.part }}", path: MorningPage/shots }
   # Keeps the latest log, pictures and app file on the build-results branch.
   results:
     needs: [ipa, test]
