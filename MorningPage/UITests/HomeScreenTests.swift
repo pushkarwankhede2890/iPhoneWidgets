@@ -1,6 +1,6 @@
 import XCTest
 
-/// Does what a person does: adds the real widget to the Home Screen, prints an edition and taps the story.
+/// Slow, so it runs only for commits marked [taps]. Does what a person does: adds the real widget to the Home Screen, prints an edition and taps the story.
 final class HomeScreenTests: XCTestCase {
     private let home = XCUIApplication(bundleIdentifier: "com.apple.springboard")
     private let app = XCUIApplication()

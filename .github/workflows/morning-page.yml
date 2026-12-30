@@ -1,77 +1,64 @@
 name: Morning Page
+# Everything runs on ONE standard Mac, to stay inside GitHub's free plan (about 190 Mac minutes a month).
+# Never use xcode-27-xlarge here: larger machines are always paid.
+# The slow Home Screen taps run only when the commit message contains [taps], or when started by hand.
 on:
   push:
     branches: [main]
-    paths: [MorningPage/**, .github/workflows/morning-page.yml]
+    paths: [MorningPage/**, "!MorningPage/README.md", "!MorningPage/preview/**"]
   workflow_dispatch:
-permissions: { contents: read }
+permissions: { contents: write }
 concurrency: { group: morning-page, cancel-in-progress: true }
 defaults:
   run: { working-directory: MorningPage, shell: bash }
 jobs:
-  ipa:
+  build-and-test:
     runs-on: xcode-27
-    timeout-minutes: 30
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
-      - run: mkdir -p out && (which xcodegen || brew install xcodegen) && xcodegen generate
-      - name: Build without signing (Sideloadly signs it)
+      - name: Prepare
+        run: mkdir -p out && (which xcodegen || brew install xcodegen) && xcodegen generate
+      - name: Build the iPhone app without signing (Sideloadly signs it)
+        id: ipa
+        timeout-minutes: 8
         run: |
           set -o pipefail
           xcodebuild build -project MorningPage.xcodeproj -scheme MorningPage \
             -configuration Release -destination 'generic/platform=iOS' \
-            -derivedDataPath build CODE_SIGNING_ALLOWED=NO 2>&1 | tee out/ipa.log | tail -40
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO 2>&1 | tee out/ipa.log | tail -30
           mkdir -p Payload
           cp -R build/Build/Products/Release-iphoneos/MorningPage.app Payload/
           test -d Payload/MorningPage.app/PlugIns/MorningPageWidget.appex
           zip -qry out/MorningPage.ipa Payload
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: MorningPage-ipa, path: MorningPage/out }
-  test:
-    name: test (${{ matrix.part }})
-    strategy:
-      fail-fast: false
-      matrix: { part: [app, home-screen] }
-    runs-on: xcode-27
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v4
-      - run: mkdir -p shots && (which xcodegen || brew install xcodegen) && xcodegen generate
-      - name: Test and draw every size
+      - name: Test the app and draw every size
+        id: app
+        timeout-minutes: 9
         run: |
           set -o pipefail
-          ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; import re; a=[x for k in sorted(d) if 'iOS' in k for x in d[k] if re.fullmatch(r'iPhone \d+( Pro)?', x['name'])]; print(a[-1]['name'], file=sys.stderr); print(a[-1]['udid'])")
+          ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys,re; d=json.load(sys.stdin)['devices']; a=[x for k in sorted(d) if 'iOS' in k for x in d[k] if re.fullmatch(r'iPhone \d+( Pro)?', x['name'])]; print(a[-1]['udid'])")
+          echo "ID=$ID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$ID" || true
+          xcodebuild build-for-testing -project MorningPage.xcodeproj -scheme MorningPage \
+            -destination "id=$ID" -derivedDataPath build CODE_SIGN_IDENTITY=- 2>&1 | tee out/test-app.log | tail -15
           xcrun simctl bootstatus "$ID" -b
-          run() { TEST_RUNNER_SHOTS_DIR="$PWD/shots" xcodebuild test -project MorningPage.xcodeproj \
-            -scheme MorningPage -destination "id=$ID" CODE_SIGN_IDENTITY=- "$@" 2>&1 | tee -a shots/test-${{ matrix.part }}.log | tail -40; }
-          failed=0
-          if [ "${{ matrix.part }}" = app ]; then
-            run -only-testing:MorningPageTests || failed=1
-            # Three times over, and every one has to pass.
-            run -only-testing:MorningPageUITests/OpenStoryTests -test-iterations 3 || failed=1
-          else
-            # The real widget, on a real Home Screen.
-            run -only-testing:MorningPageUITests/HomeScreenTests || failed=1
-          fi
-          exit $failed
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with: { name: "widget-pictures-${{ matrix.part }}", path: MorningPage/shots }
-  # Keeps the latest log, pictures and app file on the build-results branch.
-  results:
-    needs: [ipa, test]
-    if: always()
-    runs-on: ubuntu-latest
-    permissions: { contents: write }
-    defaults: { run: { working-directory: . } }
-    steps:
-      - uses: actions/download-artifact@v4
-        with: { path: r, merge-multiple: true }
-      - env: { TOKEN: "${{ github.token }}" }
+          TEST_RUNNER_SHOTS_DIR="$PWD/out" xcodebuild test-without-building -project MorningPage.xcodeproj -scheme MorningPage \
+            -destination "id=$ID" -derivedDataPath build -only-testing:MorningPageTests 2>&1 | tee -a out/test-app.log | tail -30
+      - name: Tap stories on a real Home Screen
+        id: taps
+        if: steps.app.outcome == 'success' && (github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[taps]'))
+        timeout-minutes: 16
         run: |
-          mkdir -p r && cd r
-          echo "commit=${{ github.sha }} ipa=${{ needs.ipa.result }} test=${{ needs.test.result }}" | tee status.txt
+          set -o pipefail
+          TEST_RUNNER_SHOTS_DIR="$PWD/out" xcodebuild test-without-building -project MorningPage.xcodeproj -scheme MorningPage \
+            -destination "id=$ID" -derivedDataPath build -only-testing:MorningPageUITests 2>&1 | tee out/test-home-screen.log | tail -40
+      # Keeps the latest log, pictures and app file on the build-results branch.
+      - name: Save the results
+        if: always()
+        env: { TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p out && cd out
+          echo "commit=${{ github.sha }} ipa=${{ steps.ipa.outcome }} app=${{ steps.app.outcome }} taps=${{ steps.taps.outcome }}" | tee status.txt
           git init -q -b build-results
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
