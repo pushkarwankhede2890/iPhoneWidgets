@@ -54,9 +54,12 @@ struct Provider: AppIntentTimelineProvider {
 
     func timeline(for configuration: PaperSettings, in context: Context) async -> Timeline<PageEntry> {
         let pasted = configuration.key?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
-        if !pasted.isEmpty, pasted != Store.key { Store.key = pasted }
+        if !pasted.isEmpty, pasted != Store.key {
+            Store.key = pasted
+            Store.askedAt = .distantPast // a new key: ask for reasons now
+        }
 
-        await Newsroom.shared.printIfDue()
+        await Newsroom.shared.catchUp()
 
         let now = Date()
         let six = Schedule.next(after: now)
@@ -67,7 +70,8 @@ struct Provider: AppIntentTimelineProvider {
             dates.insert(dusk, at: 1)
         }
         let stillDue = Schedule.isDue(edition: Store.edition, addedAt: Store.addedAt, now: now)
-        let retry = stillDue ? now.addingTimeInterval(15 * 60) : six
+        let noReasons = Store.key != nil && Store.edition?.stories.contains { $0.why == nil } == true
+        let retry = stillDue ? now.addingTimeInterval(15 * 60) : noReasons ? now.addingTimeInterval(30 * 60) : six
         return Timeline(entries: dates.map { .current(at: $0) }, policy: .after(min(retry, six)))
     }
 }

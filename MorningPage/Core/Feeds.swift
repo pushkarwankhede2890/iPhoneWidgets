@@ -1,8 +1,9 @@
 import Foundation
 
 enum Feeds {
-    static let cricket = ["https://www.espncricinfo.com/rss/content/story/feeds/0.xml",
-                          "https://feeds.bbci.co.uk/sport/cricket/rss.xml"]
+    // Business Standard turns apps away from its own feeds, so its headlines come from Google News' public feed.
+    static let business = ["https://news.google.com/rss/search?q=site:business-standard.com+(companies+OR+economy+OR+industry)+when:1d&hl=en-IN&gl=IN&ceid=IN:en",
+                           "https://www.livemint.com/rss/companies"]
     static let markets = ["https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
                           "https://www.livemint.com/rss/markets"]
     static let perSection = 8
@@ -10,7 +11,7 @@ enum Feeds {
     static func candidates(for section: Section, now: Date) async -> [Candidate] {
         switch section {
         case .ai: return await hackerNews(now: now)
-        case .cricket: return await firstWorking(cricket, now: now)
+        case .business: return await firstWorking(business, now: now)
         case .markets: return await firstWorking(markets, now: now)
         }
     }
@@ -106,10 +107,16 @@ final class RSS: NSObject, XMLParserDelegate {
         guard inItem else { return }
         if name == "item" {
             inItem = false
-            let title = Self.clean(fields["title"] ?? "")
+            var title = Self.clean(fields["title"] ?? "")
+            var summary = String(Self.clean(fields["description"] ?? "").prefix(300))
+            // Google News adds the paper's name to each headline and repeats the headline as the description.
+            if let paper = fields["source"].map(Self.clean), !paper.isEmpty, title.hasSuffix(" - " + paper) {
+                title = String(title.dropLast(paper.count + 3))
+                summary = ""
+            }
             let link = (fields["link"] ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
             if !title.isEmpty, link.hasPrefix("http") {
-                items.append(Candidate(title: title, summary: String(Self.clean(fields["description"] ?? "").prefix(300)),
+                items.append(Candidate(title: title, summary: summary,
                                        link: link, date: Self.date(fields["pubDate"] ?? "")))
             }
         } else if fields[name] == nil {

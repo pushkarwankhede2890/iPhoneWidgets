@@ -12,7 +12,7 @@ final class HomeScreenTests: XCTestCase {
     func testLarge() throws { try tapStories("large", swipes: 2, height: 300...450, width: 300...400, fullPage) }
     func testExtraLarge() throws { try tapStories("xl", swipes: 3, height: 451...700, width: 300...400, fullPage) }
 
-    private let fullPage = ["lead": CGVector(dx: 0.4, dy: 0.28), "cricket": CGVector(dx: 0.25, dy: 0.6), "markets": CGVector(dx: 0.75, dy: 0.6)]
+    private let fullPage = ["lead": CGVector(dx: 0.4, dy: 0.28), "business": CGVector(dx: 0.25, dy: 0.6), "markets": CGVector(dx: 0.75, dy: 0.6)]
 
     private func tapStories(_ name: String, swipes: Int, height: ClosedRange<CGFloat>, width: ClosedRange<CGFloat>,
                             _ spots: [String: CGVector]) throws {
@@ -41,14 +41,14 @@ final class HomeScreenTests: XCTestCase {
             dump(app, "\(name)-3-\(story)")
             XCTAssertTrue(page, "\(name) \(story): the article did not open")
             // Each section has its own publishers, so the address shows whether it is the right story.
-            let sites = ["cricket": ["cricinfo", "bbc."], "markets": ["indiatimes", "livemint"]]
+            let sites = ["business": ["business-standard", "news.google", "livemint"], "markets": ["indiatimes", "livemint"]]
             func showing(_ names: [String]) -> Bool {
                 names.contains { n in
                     app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] %@ OR value CONTAINS[c] %@", n, n)).firstMatch.exists
                 }
             }
             if let own = sites[story] { XCTAssertTrue(showing(own), "\(name) \(story): opened a different story") }
-            if story == "lead" { XCTAssertFalse(showing(["cricinfo", "indiatimes", "livemint"]), "\(name) lead: opened a different story") }
+            if story == "lead" { XCTAssertFalse(showing(["business-standard", "indiatimes", "livemint"]), "\(name) lead: opened a different story") }
             XCUIDevice.shared.press(.home)
             sleep(2)
         }

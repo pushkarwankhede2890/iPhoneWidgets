@@ -93,7 +93,7 @@ private struct MediumPage: View {
             DoubleRule()
             if let story = entry.story {
                 StoryLink(story: story) {
-                    StoryBlock(story: story, hasKey: entry.hasKey, why: "Why it matters:",
+                    StoryBlock(story: story, note: entry.note, why: "Why it matters:",
                                headline: 15, headlineLines: 2, reason: 11.5, reasonLines: 3)
                         .frame(maxHeight: .infinity, alignment: .top)
                         .padding(.horizontal, 8).padding(.vertical, 5)
@@ -128,6 +128,7 @@ private struct FullPage: View {
                         .font(.system(size: xl ? 10.5 : 9, weight: .medium)).tracking(1)
                         .foregroundStyle(Palette.grey).lineLimit(1).minimumScaleFactor(0.7)
                         .padding(.vertical, xl ? 7 : 4)
+                        .invalidatableContent()
                     Hairline()
                     lead(edition).padding(.vertical, xl ? 12 : 6)
                     Hairline()
@@ -146,7 +147,7 @@ private struct FullPage: View {
         Group {
             if let story = edition.story(.ai) {
                 StoryLink(story: story) {
-                    StoryBlock(story: story, hasKey: entry.hasKey, why: "Why it matters:",
+                    StoryBlock(story: story, note: entry.note, why: "Why it matters:",
                                headline: xl ? 22 : 17, headlineLines: xl ? 3 : 2, reason: xl ? 15 : 12, reasonLines: xl ? 4 : 3)
                 }
             } else {
@@ -160,7 +161,7 @@ private struct FullPage: View {
 
     private func columns(_ edition: Edition) -> some View {
         HStack(alignment: .top, spacing: 10) {
-            column(edition, .cricket)
+            column(edition, .business)
             Rectangle().fill(Palette.ink.opacity(0.35)).frame(width: 0.75)
             column(edition, .markets)
         }
@@ -169,7 +170,7 @@ private struct FullPage: View {
 
     private func columnStory(_ story: Story, lines: Int) -> some View {
         StoryLink(story: story) {
-            StoryBlock(story: story, hasKey: entry.hasKey, why: "Why:", headline: xl ? 16.5 : 13, headlineLines: lines,
+            StoryBlock(story: story, note: entry.note, why: "Why:", headline: xl ? 16.5 : 13, headlineLines: lines,
                        reason: xl ? 13 : 10.5, reasonLines: xl ? 5 : 4)
         }
     }
@@ -239,7 +240,7 @@ private struct Strip: View {
 
 private struct StoryBlock: View {
     let story: Story
-    let hasKey: Bool
+    let note: String
     let why: String
     let headline: CGFloat
     let headlineLines: Int
@@ -260,7 +261,7 @@ private struct StoryBlock: View {
 
     private var reasonText: Text {
         guard let line = story.why else {
-            return Text(hasKey ? "No reason came back. Tap refresh to try again." : "Hold, Edit Widget, add your AI key.")
+            return Text(note)
                 .italic().foregroundStyle(Palette.grey)
         }
         let label = Text(why).bold().foregroundStyle(Palette.red)

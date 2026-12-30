@@ -67,8 +67,8 @@ final class MorningPageTests: XCTestCase {
     func testReplies() throws {
         let list = [Candidate(title: "A", summary: "", link: "https://a", date: nil),
                     Candidate(title: "B", summary: "", link: "https://b", date: nil)]
-        let lists: [Section: [Candidate]] = [.ai: list, .cricket: list, .markets: []]
-        let text = #"{"ai":{"pick":1,"why":"It matters."},"cricket":{"pick":9,"why":"Out of range."}}"#
+        let lists: [Section: [Candidate]] = [.ai: list, .business: list, .markets: []]
+        let text = #"{"ai":{"pick":1,"why":"It matters."},"business":{"pick":9,"why":"Out of range."}}"#
         func reply(_ p: AIProvider, _ ok: Bool) throws -> Data {
             let json: [String: Any]
             switch p {
@@ -82,40 +82,64 @@ final class MorningPageTests: XCTestCase {
             return try JSONSerialization.data(withJSONObject: json)
         }
         for p in AIProvider.allCases {
-            XCTAssertTrue(JSONSerialization.isValidJSONObject(Editor.body(for: lists, provider: p)))
+            XCTAssertTrue(JSONSerialization.isValidJSONObject(Editor.body(for: lists, provider: p, model: p.models[0])))
             XCTAssertEqual(Editor.parse(try reply(p, true), lists: lists, provider: p), [.ai: .init(pick: 1, why: "It matters.")])
             XCTAssertTrue(Editor.parse(try reply(p, false), lists: lists, provider: p).isEmpty)
         }
         let edition = Newsroom.assemble(lists, [.ai: .init(pick: 1, why: "It matters.")], printedAt: Date())
         XCTAssertEqual(edition.stories.map(\.headline), ["B", "A"])
-        XCTAssertNil(edition.story(.cricket)?.why)
+        XCTAssertNil(edition.story(.business)?.why)
         XCTAssertNil(edition.story(.markets))
     }
 
     @MainActor func testTappedStoryAlwaysWins() throws {
         let edition = Edition(printedAt: Date(), stories: [
             Story(section: .ai, headline: "One & two?", link: "https://ai.example/a?x=1&y=2#z", why: nil),
-            Story(section: .cricket, headline: "50% + 1", link: "https://cricket.example/b", why: nil)])
+            Story(section: .business, headline: "50% + 1", link: "https://business.example/b", why: nil)])
         let page = try XCTUnwrap(edition.tapURL)
         XCTAssertEqual(WidgetLink.headlines(in: page).map(\.link), edition.stories.map(\.link))
         XCTAssertEqual(WidgetLink.headlines(in: page).map(\.title), edition.stories.map(\.headline))
-        let now = Date(), cricket = URL(string: "https://cricket.example/b")
+        let now = Date(), business = URL(string: "https://business.example/b")
 
         let first = Reader()
-        first.open("https://cricket.example/b", now: now)
+        first.open("https://business.example/b", now: now)
         first.open(widgetLink: page, now: now.addingTimeInterval(1))
-        XCTAssertEqual(first.article, cricket, "the page link arrived second")
+        XCTAssertEqual(first.article, business, "the page link arrived second")
 
         let second = Reader()
         second.open(widgetLink: page, now: now)
         XCTAssertNil(second.article, "never guess a story")
-        second.open("https://cricket.example/b", now: now)
-        XCTAssertEqual(second.article, cricket, "the story arrived second")
+        second.open("https://business.example/b", now: now)
+        XCTAssertEqual(second.article, business, "the story arrived second")
 
         second.open(widgetLink: page, now: now.addingTimeInterval(60))
         XCTAssertNil(second.article, "a later tap on the page shows the headlines")
         second.open(widgetLink: try XCTUnwrap(edition.stories[0].tapURL), now: now)
         XCTAssertEqual(second.article?.absoluteString, "https://ai.example/a?x=1&y=2#z")
+    }
+
+    func testRefreshBringsNewStories() {
+        let a = Candidate(title: "A", summary: "", link: "https://a", date: nil), b = Candidate(title: "B", summary: "", link: "https://b", date: nil)
+        let old = Edition(printedAt: Date(), stories: [Story(section: .ai, headline: "A", link: "https://a"),
+                                                       Story(section: .business, headline: "A", link: "https://a")])
+        let lists = Newsroom.withoutRepeats([.ai: [a, b], .business: [a], .markets: [b]], of: old)
+        XCTAssertEqual(lists, [.ai: [b], .business: [a], .markets: [b]])
+    }
+
+    func testAIProblemsAreExplained() {
+        XCTAssertTrue(Editor.explain(400, "reason: API_KEY_INVALID").contains("key refused"))
+        XCTAssertTrue(Editor.explain(429, "").contains("limit"))
+        XCTAssertTrue(Editor.explain(503, "").contains("busy"))
+        XCTAssertEqual(Editor.explain(400, #"[{"error":{"message":"Bad field"}}]"#), "AI error 400. Bad field")
+    }
+
+    func testGoogleNewsHeadline() {
+        let xml = """
+        <rss><channel><item><title>Exporters wait - and wait - Business Standard</title><link>https://news.google.com/x</link>
+        <description>&lt;a href="x"&gt;Exporters&lt;/a&gt;</description><source url="https://b">Business Standard</source></item></channel></rss>
+        """
+        XCTAssertEqual(RSS.parse(Data(xml.utf8)).map(\.title), ["Exporters wait - and wait"])
+        XCTAssertEqual(RSS.parse(Data(xml.utf8)).map(\.summary), [""])
     }
 
     func testLiveFeeds() async {
@@ -152,8 +176,8 @@ final class MorningPageTests: XCTestCase {
         let edition = Edition(printedAt: Schedule.last(before: night), stories: [
             Story(section: .ai, headline: "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months", link: "https://a",
                   why: "Sample reason: listeners may be cooling on machine-made music, which changes what platforms promote."),
-            Story(section: .cricket, headline: "Rain denies NZ chance of victory against Australia", link: "https://a",
-                  why: "Sample reason: the series stays open into the final Test."),
+            Story(section: .business, headline: "Govt extends deadline for companies to file annual statements till Jan 31", link: "https://a",
+                  why: "Sample reason: firms get an extra month to file."),
             Story(section: .markets, headline: "Rupee lingers near one-month low as dollar climbs, oil firms step up bids", link: "https://a",
                   why: "Sample reason: a weak rupee makes imported fuel cost more."),
         ])

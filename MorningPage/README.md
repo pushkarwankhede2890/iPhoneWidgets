@@ -1,6 +1,6 @@
 # The Morning Page
 
-A one-person newspaper widget for iPhone. At 6:00 AM it picks an AI story (Hacker News), a cricket story (ESPNcricinfo, or BBC Sport) and a markets story (Economic Times, or Mint). An AI (Gemini, OpenAI or Claude) writes why each one matters.
+A one-person newspaper widget for iPhone. At 6:00 AM it picks an AI story (Hacker News), a business story (Business Standard through Google News, or Mint) and a markets story (Economic Times, or Mint). An AI (Gemini, OpenAI or Claude) writes why each one matters.
 
 Small, medium and large need iOS 17. Extra large needs iOS 27.
 

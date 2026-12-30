@@ -1,7 +1,7 @@
 import Foundation
 
 enum Section: String, Codable, CaseIterable {
-    case ai, cricket, markets
+    case ai, business, markets
     var label: String { self == .ai ? "AI" : rawValue.uppercased() }
 }
 
@@ -18,6 +18,7 @@ struct Story: Codable, Equatable {
     var link: String
     /// The AI's line. Nil when it could not be reached or no key is set.
     var why: String?
+    var summary: String?
 
     /// Goes through the app, which opens the story in the browser.
     var tapURL: URL? { WidgetLink.story(link) }
