@@ -256,7 +256,6 @@ private struct StoryBlock: View {
         }
         .multilineTextAlignment(.leading)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .invalidatableContent()
     }
 
     private var reasonText: Text {

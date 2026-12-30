@@ -6,19 +6,56 @@ struct MorningPageApp: App {
     var body: some Scene { WindowGroup { RootView() } }
 }
 
-/// Shows the tapped article, or the setup steps when there is none.
+/// Shows the tapped article. Otherwise today's headlines, or the setup steps if the app was opened by its icon.
 struct RootView: View {
     @ObservedObject private var reader = Reader.shared
+    @Environment(\.scenePhase) private var phase
+    /// False for a moment after opening, while iOS is still telling us what was tapped.
+    @State private var settled = false
 
     var body: some View {
-        Group {
+        ZStack {
+            Color(red: 0.957, green: 0.937, blue: 0.886).ignoresSafeArea()
             if let url = reader.article {
                 SafariPage(url: url) { reader.article = nil }.id(url).ignoresSafeArea()
-            } else {
-                SetupView()
+            } else if settled {
+                Group { if reader.headlines.isEmpty { SetupView() } else { FrontPage(headlines: reader.headlines) } }
+                    .environment(\.colorScheme, .light)
             }
         }
         .onOpenURL { reader.open(widgetLink: $0) }
+        .task(id: phase) {
+            if phase == .active {
+                try? await Task.sleep(for: .seconds(1.2))
+                if !Task.isCancelled { settled = true }
+            } else if phase == .background, reader.article == nil {
+                settled = false
+            }
+        }
+    }
+}
+
+struct FrontPage: View {
+    let headlines: [Headline]
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 22) {
+                Text("The Morning Page").font(.system(size: 34, weight: .bold, design: .serif))
+                ForEach(headlines) { story in
+                    Button { Reader.shared.open(story.link) } label: {
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text(story.label).font(.caption.bold()).tracking(1.2)
+                                .foregroundStyle(Color(red: 0.784, green: 0.212, blue: 0.122))
+                            Text(story.title).font(.system(.title3, design: .serif).bold()).multilineTextAlignment(.leading)
+                        }
+                        .frame(maxWidth: .infinity, alignment: .leading).contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+            .padding(24)
+        }
     }
 }
 

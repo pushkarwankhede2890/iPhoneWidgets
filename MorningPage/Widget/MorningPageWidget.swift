@@ -40,8 +40,8 @@ struct WidgetRoot: View {
     var body: some View {
         PageView(size: size, entry: entry)
             .containerBackground(for: .widget) { Palette.paper }
-            // A tap beside the story buttons opens the story on show, or the lead.
-            .widgetURL((size == .small || size == .medium ? entry.story : entry.edition?.stories.first)?.tapURL)
+            // A tap beside the story buttons: the story on show, or in the full page all of today's headlines.
+            .widgetURL(size == .small || size == .medium ? entry.story?.tapURL : entry.edition?.tapURL)
     }
 }
 

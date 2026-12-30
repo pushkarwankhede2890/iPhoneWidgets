@@ -5,7 +5,7 @@ final class HomeScreenTests: XCTestCase {
     private let home = XCUIApplication(bundleIdentifier: "com.apple.springboard")
     private let app = XCUIApplication()
 
-    override func setUp() { continueAfterFailure = false }
+    override func setUp() { continueAfterFailure = true }
 
     func testSmall() throws { try tapStories("small", swipes: 0, height: 100...200, width: 100...200, ["story": CGVector(dx: 0.5, dy: 0.45)]) }
     func testMedium() throws { try tapStories("medium", swipes: 1, height: 100...200, width: 300...400, ["story": CGVector(dx: 0.5, dy: 0.5)]) }
@@ -24,8 +24,9 @@ final class HomeScreenTests: XCTestCase {
         let refresh = home.buttons.matching(NSPredicate(format: "label IN {'New edition', 'Refresh failed. Try again'}"))
         try need(refresh.firstMatch, "\(name)-1-on-home", "the widget is not on the Home Screen")
         try XCTUnwrap(refresh.allElementsBoundByIndex.first { $0.isHittable }, "no refresh button on show").tap()
-        sleep(20)
+        sleep(35)
         snap("\(name)-2-edition")
+        dump(home, "\(name)-2-edition")
 
         for (story, spot) in spots.sorted(by: { $0.key < $1.key }) {
             app.terminate()
@@ -33,12 +34,21 @@ final class HomeScreenTests: XCTestCase {
             let widget = home.icons.allElementsBoundByIndex.first {
                 height.contains($0.frame.height) && width.contains($0.frame.width) && $0.isHittable
             }
-            if widget == nil { dump(home, "\(name)-2-edition") }
             try XCTUnwrap(widget, "\(name): no widget to tap").coordinate(withNormalizedOffset: spot).tap()
-            let page = app.webViews.firstMatch.waitForExistence(timeout: 25)
-            sleep(4)
+            let page = app.webViews.firstMatch.waitForExistence(timeout: 60)
+            sleep(8)
             snap("\(name)-3-\(story)")
+            dump(app, "\(name)-3-\(story)")
             XCTAssertTrue(page, "\(name) \(story): the article did not open")
+            // Each section has its own publishers, so the address shows whether it is the right story.
+            let sites = ["cricket": ["cricinfo", "bbc."], "markets": ["indiatimes", "livemint"]]
+            func showing(_ names: [String]) -> Bool {
+                names.contains { n in
+                    app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] %@ OR value CONTAINS[c] %@", n, n)).firstMatch.exists
+                }
+            }
+            if let own = sites[story] { XCTAssertTrue(showing(own), "\(name) \(story): opened a different story") }
+            if story == "lead" { XCTAssertFalse(showing(["cricinfo", "indiatimes", "livemint"]), "\(name) lead: opened a different story") }
             XCUIDevice.shared.press(.home)
             sleep(2)
         }

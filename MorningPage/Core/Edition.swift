@@ -20,13 +20,7 @@ struct Story: Codable, Equatable {
     var why: String?
 
     /// Goes through the app, which opens the story in the browser.
-    var tapURL: URL? {
-        var c = URLComponents()
-        c.scheme = "morningpage"
-        c.host = "open"
-        c.queryItems = [URLQueryItem(name: "u", value: link)]
-        return c.url
-    }
+    var tapURL: URL? { WidgetLink.story(link) }
 }
 
 struct Edition: Codable, Equatable {
@@ -34,7 +28,7 @@ struct Edition: Codable, Equatable {
     var stories: [Story]
 
     func story(_ s: Section) -> Story? { stories.first { $0.section == s } }
-    var hasEveryReason: Bool { stories.allSatisfy { $0.why != nil } }
+    var tapURL: URL? { WidgetLink.page(stories.map { Headline(label: $0.section.label, title: $0.headline, link: $0.link) }) }
 }
 
 /// All the 6:00 AM arithmetic, in the phone's own time zone.

@@ -92,6 +92,32 @@ final class MorningPageTests: XCTestCase {
         XCTAssertNil(edition.story(.markets))
     }
 
+    @MainActor func testTappedStoryAlwaysWins() throws {
+        let edition = Edition(printedAt: Date(), stories: [
+            Story(section: .ai, headline: "One & two?", link: "https://ai.example/a?x=1&y=2#z", why: nil),
+            Story(section: .cricket, headline: "50% + 1", link: "https://cricket.example/b", why: nil)])
+        let page = try XCTUnwrap(edition.tapURL)
+        XCTAssertEqual(WidgetLink.headlines(in: page).map(\.link), edition.stories.map(\.link))
+        XCTAssertEqual(WidgetLink.headlines(in: page).map(\.title), edition.stories.map(\.headline))
+        let now = Date(), cricket = URL(string: "https://cricket.example/b")
+
+        let first = Reader()
+        first.open("https://cricket.example/b", now: now)
+        first.open(widgetLink: page, now: now.addingTimeInterval(1))
+        XCTAssertEqual(first.article, cricket, "the page link arrived second")
+
+        let second = Reader()
+        second.open(widgetLink: page, now: now)
+        XCTAssertNil(second.article, "never guess a story")
+        second.open("https://cricket.example/b", now: now)
+        XCTAssertEqual(second.article, cricket, "the story arrived second")
+
+        second.open(widgetLink: page, now: now.addingTimeInterval(60))
+        XCTAssertNil(second.article, "a later tap on the page shows the headlines")
+        second.open(widgetLink: try XCTUnwrap(edition.stories[0].tapURL), now: now)
+        XCTAssertEqual(second.article?.absoluteString, "https://ai.example/a?x=1&y=2#z")
+    }
+
     func testLiveFeeds() async {
         for section in Section.allCases {
             let found = await Feeds.candidates(for: section, now: Date())
