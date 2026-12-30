@@ -38,8 +38,12 @@ jobs:
         run: |
           set -o pipefail
           ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; print([x['udid'] for k in sorted(d) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')][-1])")
-          TEST_RUNNER_SHOTS_DIR="$PWD/shots" xcodebuild test -project MorningPage.xcodeproj \
-            -scheme MorningPage -destination "id=$ID" CODE_SIGNING_ALLOWED=NO 2>&1 | tee shots/test.log | tail -60
+          xcrun simctl bootstatus "$ID" -b
+          run() { TEST_RUNNER_SHOTS_DIR="$PWD/shots" xcodebuild test -project MorningPage.xcodeproj \
+            -scheme MorningPage -destination "id=$ID" CODE_SIGNING_ALLOWED=NO "$@" 2>&1 | tee -a shots/test.log | tail -40; }
+          run -only-testing:MorningPageTests
+          # Three times over, and every one has to pass.
+          run -only-testing:MorningPageUITests -test-iterations 3
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: widget-pictures, path: MorningPage/shots }
