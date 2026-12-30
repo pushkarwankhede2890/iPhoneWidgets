@@ -8,11 +8,11 @@ final class OpenStoryTests: XCTestCase {
         app.open(URL(string: "morningpage://open?u=https://www.iana.org/help/example-domains?a%3D1%26b%3D2")!)
         try check(app, shows: "Example Domains", "story-app-closed")
         app.open(URL(string: "morningpage://open?u=https://example.com/")!)
-        try check(app, shows: "Example Domain", "story-app-open")
+        try check(app, shows: "documentation examples", "story-app-open")
     }
 
-    private func check(_ app: XCUIApplication, shows heading: String, _ name: String) throws {
-        let found = app.webViews.staticTexts[heading].firstMatch.waitForExistence(timeout: 40)
+    private func check(_ app: XCUIApplication, shows text: String, _ name: String) throws {
+        let found = app.webViews.staticTexts.matching(NSPredicate(format: "label CONTAINS %@", text)).firstMatch.waitForExistence(timeout: 40)
         if let dir = ProcessInfo.processInfo.environment["SHOTS_DIR"] {
             try XCUIScreen.main.screenshot().pngRepresentation
                 .write(to: URL(fileURLWithPath: dir).appendingPathComponent("\(name).png"))
