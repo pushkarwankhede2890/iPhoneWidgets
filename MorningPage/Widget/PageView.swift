@@ -55,6 +55,7 @@ private struct SmallPage: View {
             if let story = entry.story {
                 StoryLink(story: story) {
                     Text(story.headline).font(serif(14, .semibold)).lineLimit(5).minimumScaleFactor(0.75)
+                        .multilineTextAlignment(.leading)
                         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
                         .padding(.horizontal, 6).padding(.vertical, 4)
                         .background(story.section == .ai ? Palette.band : .clear)
@@ -166,13 +167,22 @@ private struct FullPage: View {
         .frame(maxHeight: .infinity, alignment: .top)
     }
 
+    private func columnStory(_ story: Story, lines: Int) -> some View {
+        StoryLink(story: story) {
+            StoryBlock(story: story, hasKey: entry.hasKey, why: "Why:", headline: xl ? 16.5 : 13, headlineLines: lines,
+                       reason: xl ? 13 : 10.5, reasonLines: xl ? 5 : 4)
+        }
+    }
+
     @ViewBuilder private func column(_ edition: Edition, _ section: Section) -> some View {
         Group {
             if let story = edition.story(section) {
-                StoryLink(story: story) {
-                    StoryBlock(story: story, hasKey: entry.hasKey, why: "Why:",
-                               headline: xl ? 16.5 : 13, headlineLines: xl ? 5 : 3,
-                               reason: xl ? 13 : 10.5, reasonLines: xl ? 5 : 3)
+                // As many headline lines as this iPhone has room for, so the reason is never cut off.
+                ViewThatFits(in: .vertical) {
+                    columnStory(story, lines: xl ? 6 : 4)
+                    columnStory(story, lines: xl ? 5 : 3)
+                    columnStory(story, lines: xl ? 4 : 2)
+                    columnStory(story, lines: xl ? 3 : 1)
                 }
             } else {
                 Missing(section: section)
@@ -195,7 +205,8 @@ private struct Strip: View {
             HStack(spacing: 8) {
                 Text("TODAY").font(.system(size: xl ? 12 : 10.5, weight: .bold)).tracking(1.4)
                     .foregroundStyle(Palette.gold)
-                Text("Next edition 6:00 AM").font(.system(size: xl ? 14 : 12)).foregroundStyle(Palette.stripText)
+                Text("Next edition 6:00 AM").font(.system(size: xl ? 13 : 12)).foregroundStyle(Palette.stripText)
+                    .minimumScaleFactor(0.8).layoutPriority(1)
                 Spacer(minLength: 4)
                 if xl {
                     if Schedule.isNight(date) {
@@ -203,10 +214,10 @@ private struct Strip: View {
                             .accessibilityLabel("Night")
                     }
                     Text(timerInterval: date...next, countsDown: true)
-                        .font(.system(size: 15, weight: .semibold).monospacedDigit())
+                        .font(.system(size: 14, weight: .semibold).monospacedDigit())
                         .foregroundStyle(Palette.stripText)
                         .multilineTextAlignment(.trailing)
-                        .frame(width: 74, alignment: .trailing)
+                        .frame(width: 68, alignment: .trailing)
                 }
             }
             if xl {

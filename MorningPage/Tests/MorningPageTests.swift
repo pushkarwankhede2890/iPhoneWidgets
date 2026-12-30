@@ -117,8 +117,11 @@ final class MorningPageTests: XCTestCase {
         }
         let screen = try XCTUnwrap(found, "The test app never showed a window")
         var drawn = Set<Data>()
-        let sizes: [PageSize: CGSize] = [.small: .init(width: 158, height: 158), .medium: .init(width: 338, height: 158),
-                                         .large: .init(width: 338, height: 354), .extraLarge: .init(width: 338, height: 550)]
+        // The usual iPhone sizes, then the smallest ones.
+        let screens: [(String, [PageSize: CGSize])] = [("", [.small: .init(width: 158, height: 158), .medium: .init(width: 338, height: 158),
+                                         .large: .init(width: 338, height: 354), .extraLarge: .init(width: 338, height: 550)]),
+            ("compact-", [.small: .init(width: 148, height: 148), .medium: .init(width: 321, height: 148),
+                          .large: .init(width: 321, height: 324)])]
         let night = Calendar.current.date(bySettingHour: 22, minute: 0, second: 0, of: Date())!
         let edition = Edition(printedAt: Schedule.last(before: night), stories: [
             Story(section: .ai, headline: "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months", link: "https://a",
@@ -129,7 +132,8 @@ final class MorningPageTests: XCTestCase {
                   why: "Sample reason: a weak rupee makes imported fuel cost more."),
         ])
         for style in [UIUserInterfaceStyle.light, .dark] {
-            for size in PageSize.allCases {
+            for (prefix, sizes) in screens {
+            for size in PageSize.allCases where sizes[size] != nil {
                 for (name, entry) in [("page", PageEntry(date: night, edition: edition)), ("quiet", PageEntry(date: night))] {
                     let host = UIHostingController(rootView: PageView(size: size, entry: entry).background(Palette.paper))
                     host.safeAreaRegions = []
@@ -143,8 +147,9 @@ final class MorningPageTests: XCTestCase {
                     }
                     host.view.removeFromSuperview()
                     XCTAssertTrue(drawn.insert(png).inserted, "\(size) \(name) looks the same as another page, so it is probably blank")
-                    try png.write(to: URL(fileURLWithPath: dir).appendingPathComponent("\(size.rawValue)-\(name)-\(style == .dark ? "dark" : "light").png"))
+                    try png.write(to: URL(fileURLWithPath: dir).appendingPathComponent("\(prefix)\(size.rawValue)-\(name)-\(style == .dark ? "dark" : "light").png"))
                 }
+            }
             }
         }
     }
