@@ -1,0 +1,66 @@
+name: Flip Card Tutor
+# Everything runs on ONE standard Mac, to stay inside GitHub's free plan (about 190 Mac minutes a month).
+# Never use xcode-27-xlarge here: larger machines are always paid.
+# The slow Home Screen taps run only when the commit message contains [taps], or when started by hand.
+on:
+  push:
+    branches: [main]
+    paths: [FlipCardTutor/**, "!FlipCardTutor/README.md", "!FlipCardTutor/preview/**"]
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: flip-card-tutor, cancel-in-progress: true }
+defaults:
+  run: { working-directory: FlipCardTutor, shell: bash }
+jobs:
+  build-and-test:
+    runs-on: xcode-27
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare
+        run: mkdir -p out && (which xcodegen || brew install xcodegen) && xcodegen generate
+      - name: Build the iPhone app without signing (Sideloadly signs it)
+        id: ipa
+        timeout-minutes: 10
+        run: |
+          set -o pipefail
+          xcodebuild build -project FlipCardTutor.xcodeproj -scheme FlipCardTutor \
+            -configuration Release -destination 'generic/platform=iOS' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO 2>&1 | tee out/ipa.log | tail -30
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/FlipCardTutor.app Payload/
+          test -d Payload/FlipCardTutor.app/PlugIns/FlipCardTutorWidget.appex
+          zip -qry out/FlipCardTutor.ipa Payload
+      - name: Test the app and draw every size
+        id: app
+        timeout-minutes: 18
+        run: |
+          set -o pipefail
+          ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys,re; d=json.load(sys.stdin)['devices']; a=[x for k in sorted(d) if 'iOS' in k for x in d[k] if re.fullmatch(r'iPhone \d+( Pro)?', x['name'])]; print(a[-1]['udid'])")
+          echo "ID=$ID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$ID" || true
+          xcodebuild build-for-testing -project FlipCardTutor.xcodeproj -scheme FlipCardTutor \
+            -destination "id=$ID" -derivedDataPath build CODE_SIGN_IDENTITY=- 2>&1 | tee out/test-app.log | tail -15
+          xcrun simctl bootstatus "$ID" -b
+          TEST_RUNNER_SHOTS_DIR="$PWD/out" xcodebuild test-without-building -project FlipCardTutor.xcodeproj -scheme FlipCardTutor \
+            -destination "id=$ID" -derivedDataPath build -only-testing:FlipCardTutorTests 2>&1 | tee -a out/test-app.log | tail -30
+      - name: Tap the cards on a real Home Screen
+        id: taps
+        if: steps.app.outcome == 'success' && (github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[taps]'))
+        timeout-minutes: 20
+        run: |
+          set -o pipefail
+          TEST_RUNNER_SHOTS_DIR="$PWD/out" xcodebuild test-without-building -project FlipCardTutor.xcodeproj -scheme FlipCardTutor \
+            -destination "id=$ID" -derivedDataPath build -only-testing:FlipCardTutorUITests 2>&1 | tee out/test-home-screen.log | tail -40
+      # Keeps the latest log, pictures and app file on the flip-card-tutor-results branch.
+      - name: Save the results
+        if: always()
+        env: { TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p out && cd out
+          echo "commit=${{ github.sha }} ipa=${{ steps.ipa.outcome }} app=${{ steps.app.outcome }} taps=${{ steps.taps.outcome }}" | tee status.txt
+          git init -q -b flip-card-tutor-results
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "Results for ${{ github.sha }}"
+          git push -qf "https://x-access-token:$TOKEN@github.com/${{ github.repository }}.git" flip-card-tutor-results

@@ -1,0 +1,57 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Flip Card Tutor preview</title>
+<!-- A browser copy of Widget/CardView.swift, for checking the look without a Mac. -->
+<style>
+body{margin:0;padding:24px;background:#c9ced8;font-family:-apple-system,"Segoe UI","Nirmala UI",Arial,sans-serif;width:1430px}
+.set{display:flex;gap:22px;align-items:flex-start;margin-bottom:24px;flex-wrap:wrap}
+.w{background:#3F51E0;border-radius:24px;box-sizing:border-box;padding:16px 16px 12px;display:flex;flex-direction:column;gap:8px;line-height:1.2;white-space:nowrap;overflow:hidden}
+.dark{background:#1A2280}.large{padding-bottom:16px;gap:11px}
+.st{display:flex;justify-content:space-between;color:#fff;font-size:13px;font-weight:600}
+.c{flex:1;min-height:0;background:#fff;border-radius:12px;color:#141B4D;display:flex;flex-direction:column;overflow:hidden}.large .c{border-radius:16px}
+.h{display:flex;align-items:center;gap:7px;height:16px;padding:6px 12px 4px;border-bottom:1px solid #EF5A5F}
+.small .h{padding:6px 9px 4px}.large .h{padding:11px 16px 7px}
+.t{color:#D92D3A;font-weight:600;font-size:13px;letter-spacing:1px}.small .t{font-size:11px}.g{color:#6B7086}.sp{flex:1}
+.n{font-size:10px;font-weight:600;letter-spacing:.6px;color:#6B7086}
+.dots{display:flex;gap:3px}.dots i{width:7px;height:7px;border-radius:50%;background:#D5D9EC;box-sizing:border-box}.dots .y{background:#2F3FC8}.dots .o{border:1.5px solid #2F3FC8}
+.b{flex:1;min-height:0;box-sizing:border-box;padding:2px 12px;display:flex;flex-direction:column;justify-content:center;background:repeating-linear-gradient(#0000 0 16px,#E9ECF8 16px 17px)}
+.small .b{padding:2px 9px}.large .b{padding:10px 16px;background:repeating-linear-gradient(#0000 0 25px,#E9ECF8 25px 26px)}
+.b>div{overflow:hidden}.m{text-align:center}.s{color:#2F3FC8}
+.tiles{display:flex;gap:8px}.tiles i{flex:1;height:28px;box-sizing:border-box;border-radius:8px;background:#EAECF5;color:#6B7086;display:grid;place-items:center;font:700 14px "Segoe UI"}
+.tiles .y{background:#2F3FC8;color:#fff}.tiles .o{border:1.5px solid #2F3FC8;color:#2F3FC8}
+.p{display:flex;gap:8px}.p div{flex:1;height:36px;border-radius:18px;display:grid;place-items:center;font-weight:600;font-size:14px;background:#2F3FC8;color:#fff}
+.small .p div{height:32px}.large .p div{height:42px;border-radius:21px;font-size:16px}.p .wh{background:#fff;color:#2F3FC8}.p .dim{background:#ffffff24;color:#ffffff8c}
+.row{display:flex;justify-content:space-between;font-size:14px;margin-top:6px}
+</style><body><script>
+const M=['Meticulous','muh-TIK-yuh-luhs','Very careful about small details','बहुत बारीकी से काम करने वाला','She is meticulous about checking bills.','thorough, precise, careful'];
+const Q=['Quintessential','kwin-tuh-SEN-shuhl','The most perfect example','आदर्श उदाहरण','Poha is the quintessential Indore breakfast.','classic, ideal'];
+const R=['Repair','rih-PAIR'];
+const DONE=[['Meticulous','बहुत बारीकी से काम करने वाला'],['Articulate','स्पष्ट बोलने वाला'],['Resilient','मुश्किल से जल्दी उबरने वाला'],['Candid','बेबाक'],['Concise','संक्षिप्त']];
+const fire='<svg width=11 height=13 viewBox="0 0 11 13" style="vertical-align:-1px"><path fill="#F0862B" d="M6 0c.5 3 4.800 4 4.800 8A5.200 5 0 0 1 .3 8C.3 6 1.500 5 2 3.500 2.700 4 3 4.600 3.200 5.200 4.800 4 6 2.400 6 0z"/></svg>';
+const d=(t,z,x='')=>`<div style="font-size:${z}px;${x}">${t}</div>`,B='font-weight:700;',S='font-weight:600;',G='color:#6B7086;';
+function w(size,W,H,s,dark){
+ const L=size=='large',m=size=='medium',k=s.k||[],face=s.face,at=face=='done'?5:s.at||0;
+ const marks=c=>`<div class=${c}>${[0,1,2,3,4].map(i=>`<i class=${i<at?'y':i==at?'o':''}>${c=='tiles'?(i<at?'✓':i+1):''}</i>`).join('')}</div>`;
+ const title=s.review?'REVIEW':size=='small'?'ENGLISH':'ENGLISH VOCABULARY',back=face=='back';
+ const head=(back&&!L?`<b style="font-size:14px">${k[0]}</b>`+(m?`<span class=g style="font-size:12px">${k[1]}</span>`:''):`<span class=t>${title}</span>`)+'<span class=sp></span>'+
+  (m?`<b style="font-size:12px">${fire} ${s.streak}</b>`+marks('dots'):face=='done'||back&&!L?'':`<span class=n>${at+1} OF 5</span>`);
+ const note=z=>s.note?d(s.note,z,G):'';
+ let b;
+ if(face=='front')b=L?`<div class=sp></div><div class=m>${d(k[0],Math.min(48,560/k[0].length),S)}${d(k[1],17,G)}</div><div class=sp></div><div class=m>${note(11)}</div><div style="height:8px"></div>${marks('tiles')}`
+  :`<div class=m>${m?d(`What does <span style="font-weight:800">${k[0]}</span> mean?`,20,S)+note(9):d(k[0],Math.min(27,200/k[0].length),S)}</div>`;
+ if(back)b=L?`<div>${`<span style="font-size:25px;${S}">${k[0]}</span> <span style="font-size:14px;${G}">${k[1]}</span>`}</div>${d(k[2],17,B+'margin-top:5px')}${d(k[3],16,'margin-top:5px')}${d(`“${k[4]}”`,14,'font-style:italic;margin-top:5px')}${d('= '+k[5],13,'color:#2F3FC8;margin-top:5px')}<div class=sp></div>${marks('tiles')}`
+  :m?d(k[2],14,B)+`<div><span style="font-size:12px">${k[3]}</span>&nbsp; <span class=s style="font-size:11px">= ${k[5]}</span></div>`+d(`“${k[4]}”`,11,'font-style:italic')
+  :`<div class=m style="white-space:normal">${d(k[2],13,B)}${d(k[1],10.5,G)}</div>`;
+ if(face=='done')b=`<div class=m>${d('All 5 Done ✓',L?30:m?22:18,B)}</div>`+(L?DONE.map(x=>`<div class=row><b>${x[0]}</b><span class=g style="font-size:13px">${x[1]}</span></div>`).join(''):'')+`<div class=m>${size=='small'?`<b style="font-size:12px">${fire} ${s.streak}</b> <span class=g style="font-size:12px">Level 7</span>`:d('Next: five words at level 7',L?14:12,G+(L?'margin-top:10px':''))}</div>`;
+ const P=(t,c='',x='')=>`<div class="${c}" style="${x}">${t}</div>`,sm=size=='small';
+ const pills=face=='done'?P('Review','wh'):back?(sm?P('↻','','flex:none;width:38px'):P('Again')+P('Flip','dim'))+P('Got it','wh'):sm?P('Flip','wh'):P('Again')+P('Flip','wh')+P('Got it');
+ const e=document.createElement('div');e.className=`w ${size}${dark?' dark':''}`;e.style.cssText=`width:${W}px;height:${H}px`;
+ e.innerHTML=(L?`<div class=st><span>${fire} ${s.streak} days</span><span>Level ${face=='done'?7:s.level||6} of 10</span><span>${face=='done'?'New at midnight':'Updated today'}</span></div>`:'')+`<div class=c><div class=h>${head}</div><div class=b>${b}</div></div><div class=p>${pills}</div>`;
+ return e}
+function row(...c){const r=document.createElement('div');r.className='set';r.append(...c);document.body.append(r)}
+const front={face:'front',k:M,streak:12},back={face:'back',k:M,streak:12},long={face:'back',k:Q,streak:12,at:4,level:10},done={face:'done',streak:13},
+ start={face:'front',k:R,streak:0,level:1,note:'Starter word · add your AI key in Edit Widget'},rev={face:'front',k:M,streak:13,review:1,level:7},longF={face:'front',k:Q,streak:12,at:4,level:10};
+const m=(s,x)=>w('medium',338,158,s,x),s=(x,y)=>w('small',158,158,x,y),l=(x,y)=>w('large',338,354,x,y);
+row(m(front),m(back),m(long),m(done));row(m(start),m(rev),m(front,1),m(back,1));
+row(s(front),s(back),s(longF),s(long),s(done),s(rev),s(front,1),s(back,1));
+row(l(front),l(back),l(long),l(done));row(l(start),l(front,1),l(back,1),w('large',321,324,back));
+row(w('medium',321,148,back),w('medium',321,148,long),w('small',148,148,back),w('small',148,148,long));
+</script>
