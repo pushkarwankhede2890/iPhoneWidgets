@@ -50,8 +50,13 @@ jobs:
         timeout-minutes: 20
         run: |
           set -o pipefail
-          TEST_RUNNER_SHOTS_DIR="$PWD/out" xcodebuild test-without-building -project FlipCardTutor.xcodeproj -scheme FlipCardTutor \
-            -destination "id=$ID" -derivedDataPath build -only-testing:FlipCardTutorUITests 2>&1 | tee out/test-home-screen.log | tail -40
+          run() {
+            xcrun simctl bootstatus "$ID" -b
+            TEST_RUNNER_SHOTS_DIR="$PWD/out" xcodebuild test-without-building -project FlipCardTutor.xcodeproj -scheme FlipCardTutor \
+              -destination "id=$ID" -derivedDataPath build -only-testing:FlipCardTutorUITests 2>&1 | tee out/test-home-screen.log | tail -40
+          }
+          # The Mac sometimes loses sight of its simulators for a moment. Only then is a second try fair.
+          run || { grep -q "Unable to find a device" out/test-home-screen.log && sleep 20 && run; }
       # Keeps the latest log, pictures and app file on the flip-card-tutor-results branch.
       - name: Save the results
         if: always()

@@ -103,7 +103,7 @@ private struct IndexCard: View {
             // Small and medium have no other room for the word once the card is turned.
             if case .back(let card) = entry.face, size != .large {
                 Text(card.word).font(.system(size: 14, weight: .bold)).layoutPriority(1)
-                if size == .medium { Text(card.say).font(.system(size: 12)).foregroundStyle(Palette.grey) }
+                if size == .medium { Text(card.say).font(.system(size: 12)).minimumScaleFactor(0.5).foregroundStyle(Palette.grey) }
             } else {
                 Text(title).font(.system(size: size == .small ? 11 : 13, weight: .semibold)).tracking(1).foregroundStyle(Palette.red)
             }
