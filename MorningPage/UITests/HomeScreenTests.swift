@@ -41,14 +41,14 @@ final class HomeScreenTests: XCTestCase {
             dump(app, "\(name)-3-\(story)")
             XCTAssertTrue(page, "\(name) \(story): the article did not open")
             // Each section has its own publishers, so the address shows whether it is the right story.
-            let sites = ["business": ["business-standard", "news.google", "livemint"], "markets": ["indiatimes", "livemint"]]
+            let sites = ["business": ["business-standard", "news.google", "livemint"], "markets": ["economictimes", "livemint"]]
             func showing(_ names: [String]) -> Bool {
                 names.contains { n in
                     app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[c] %@ OR value CONTAINS[c] %@", n, n)).firstMatch.exists
                 }
             }
             if let own = sites[story] { XCTAssertTrue(showing(own), "\(name) \(story): opened a different story") }
-            if story == "lead" { XCTAssertFalse(showing(["business-standard", "indiatimes", "livemint"]), "\(name) lead: opened a different story") }
+            if story == "lead" { XCTAssertFalse(showing(["business-standard", "news.google", "economictimes", "livemint"]), "\(name) lead: opened a different story") }
             XCUIDevice.shared.press(.home)
             sleep(2)
         }
