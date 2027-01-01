@@ -1,0 +1,54 @@
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project MyWidgets.xcodeproj -scheme MyWidgets -destination id=F852F897-E237-4900-A00E-504F5C61EED1 -derivedDataPath build "-only-testing:HabitGardenTests"
+
+2027-01-01 11:05:04.451 xcodebuild[8322:29032] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:05:47.170348+0000 MyWidgets[8867:32097] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2027-01-01 11:05:47.800898+0000 MyWidgets[8867:32064] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+Test Suite 'All tests' started at 2027-01-01 11:05:52.459.
+Test Suite 'HabitGardenTests.xctest' started at 2027-01-01 11:05:52.465.
+Test Suite 'DrawTests' started at 2027-01-01 11:05:52.465.
+Test Case '-[HabitGardenTests.DrawTests testDrawGarden]' started.
+2027-01-01 11:05:52.870805+0000 MyWidgets[8867:30982] [XPCErrors] non-launching port is incompatible with service identifier "com.apple.PointerUI.pointeruid.default-service"
+IOSurfaceClientSetSurfaceNotify failed e00002c7
+2027-01-01 11:05:52.889430+0000 MyWidgets[8867:30982] fopen failed for data file: errno = 2 (No such file or directory)
+2027-01-01 11:05:54.035501+0000 MyWidgets[8867:30982] fopen failed for data file: errno = 2 (No such file or directory)
+2027-01-01 11:05:54.057682+0000 MyWidgets[8867:30982] [error] building pipeline path_edges-hba15feba4 took 1.168719 seconds
+Test Case '-[HabitGardenTests.DrawTests testDrawGarden]' passed (38.008 seconds).
+Test Suite 'DrawTests' passed at 2027-01-01 11:06:30.480.
+	 Executed 1 test, with 0 failures (0 unexpected) in 38.008 (38.014) seconds
+Test Suite 'GardenTests' started at 2027-01-01 11:06:30.481.
+Test Case '-[HabitGardenTests.GardenTests testBloomAndNewPlant]' started.
+Test Case '-[HabitGardenTests.GardenTests testBloomAndNewPlant]' passed (0.005 seconds).
+Test Case '-[HabitGardenTests.GardenTests testDayNumbers]' started.
+Test Case '-[HabitGardenTests.GardenTests testDayNumbers]' passed (0.008 seconds).
+Test Case '-[HabitGardenTests.GardenTests testDroopsAfterTwoMissedDaysAndRecovers]' started.
+Test Case '-[HabitGardenTests.GardenTests testDroopsAfterTwoMissedDaysAndRecovers]' passed (0.000 seconds).
+Test Case '-[HabitGardenTests.GardenTests testMilestoneDates]' started.
+Test Case '-[HabitGardenTests.GardenTests testMilestoneDates]' passed (0.008 seconds).
+Test Case '-[HabitGardenTests.GardenTests testSky]' started.
+Test Case '-[HabitGardenTests.GardenTests testSky]' passed (0.001 seconds).
+Test Case '-[HabitGardenTests.GardenTests testStateSurvivesSaving]' started.
+Test Case '-[HabitGardenTests.GardenTests testStateSurvivesSaving]' passed (0.007 seconds).
+Test Case '-[HabitGardenTests.GardenTests testTapAndUndo]' started.
+Test Case '-[HabitGardenTests.GardenTests testTapAndUndo]' passed (0.001 seconds).
+Test Case '-[HabitGardenTests.GardenTests testTravellingWestDoesNotAddADayTwice]' started.
+Test Case '-[HabitGardenTests.GardenTests testTravellingWestDoesNotAddADayTwice]' passed (0.001 seconds).
+Test Suite 'GardenTests' passed at 2027-01-01 11:06:30.519.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.032 (0.038) seconds
+Test Suite 'HabitGardenTests.xctest' passed at 2027-01-01 11:06:30.525.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 38.040 (38.060) seconds
+Test Suite 'All tests' passed at 2027-01-01 11:06:30.525.
+	 Executed 9 tests, with 0 failures (0 unexpected) in 38.040 (38.065) seconds
+2027-01-01 11:06:31.077 xcodebuild[8322:29032] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:06:31.086 xcodebuild[8322:29032] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:06:31.124 xcodebuild[8322:29032] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:06:31.892 xcodebuild[8322:29032] [MT] IDETestOperationsObserverDebug: 90.864 elapsed -- Testing started completed.
+2027-01-01 11:06:31.892 xcodebuild[8322:29032] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2027-01-01 11:06:31.892 xcodebuild[8322:29032] [MT] IDETestOperationsObserverDebug: 90.864 sec, +90.864 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/iPhoneWidgets/iPhoneWidgets/build/Logs/Test/Test-MyWidgets-2027.01.01_11-05-00-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

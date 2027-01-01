@@ -1,0 +1,820 @@
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project MyWidgets.xcodeproj -scheme MyWidgets -destination id=F852F897-E237-4900-A00E-504F5C61EED1 -derivedDataPath build "-only-testing:MyWidgetsUITests/OpenStoryTests" "-only-testing:MyWidgetsUITests/HabitGardenUITests/testSmall" "-only-testing:MyWidgetsUITests/MorningPageUITests/testSmall" "-only-testing:MyWidgetsUITests/FlipCardTutorUITests/testSmall"
+
+2027-01-01 11:12:04.818 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:12:12.177826+0000 MyWidgetsUITests-Runner[14090:48694] [Default] Running tests...
+objc[14090]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.4yARd9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x105878310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.4yARd9/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x1058ac398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2027-01-01 11:12:22.578.
+Test Suite 'MyWidgetsUITests.xctest' started at 2027-01-01 11:12:22.579.
+Test Suite 'FlipCardTutorUITests' started at 2027-01-01 11:12:22.580.
+Test Case '-[MyWidgetsUITests.FlipCardTutorUITests testSmall]' started.
+    t =     0.01s Start Test at 2027-01-01 11:12:22.587
+    t =     1.30s Set Up
+    t =     1.30s Open com.habitgarden.app
+    t =     1.30s     Launch com.habitgarden.app
+2027-01-01 11:12:26.344 xcodebuild[13633:47344] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2027-01-01 11:12:26.345 xcodebuild[13633:47344] [MT] IDELaunchParametersSnapshot: no debugger version
+2027-01-01 11:12:26.637 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     8.12s         Setting up automation session
+    t =    15.94s         Wait for com.habitgarden.app to idle
+    t =    21.28s Pressing Home button
+    t =    23.95s Press Application 'com.apple.springboard'[0.50, 0.72] for 2.5 seconds
+    t =    23.96s     Wait for com.apple.springboard to idle
+    t =    24.14s     Find the Application 'com.apple.springboard'
+    t =    24.35s     Check for interrupting elements affecting " " Application
+    t =    24.48s     Synthesize event
+    t =    24.48s         Find the Application 'com.apple.springboard'
+    t =    24.57s         Find the Application 'com.apple.springboard'
+    t =    24.70s         Find the Application 'com.apple.springboard'
+    t =    27.56s     Wait for com.apple.springboard to idle
+    t =    27.59s Waiting 12.0s for "Edit" Button to exist
+    t =    28.60s     Checking `Expect predicate `existsNoRetry == 1` for object "Edit" Button`
+    t =    28.60s         Checking existence of `"Edit" Button`
+    t =    28.72s Tap "Edit" Button
+    t =    28.72s     Wait for com.apple.springboard to idle
+    t =    28.72s     Find the "Edit" Button
+    t =    28.83s     Check for interrupting elements affecting "Edit" Button
+    t =    28.95s     Synthesize event
+    t =    31.69s     Wait for com.apple.springboard to idle
+    t =    32.44s Waiting 12.0s for "Add Widget" Button to exist
+    t =    33.46s     Checking `Expect predicate `existsNoRetry == 1` for object "Add Widget" Button`
+    t =    33.47s         Checking existence of `"Add Widget" Button`
+    t =    34.44s Tap "Add Widget" Button
+    t =    34.45s     Wait for com.apple.springboard to idle
+    t =    34.46s     Find the "Add Widget" Button
+    t =    34.75s     Check for interrupting elements affecting "Add Widget" Button
+    t =    34.88s     Synthesize event
+    t =    36.01s     Wait for com.apple.springboard to idle
+    t =    37.41s Waiting 12.0s for SearchField (First Match) to exist
+    t =    38.45s     Checking `Expect predicate `existsNoRetry == 1` for object SearchField (First Match)`
+    t =    38.45s         Checking existence of `SearchField (First Match)`
+    t =    38.67s Tap SearchField (First Match)
+    t =    38.67s     Wait for com.apple.springboard to idle
+    t =    38.67s     Find the SearchField (First Match)
+    t =    38.85s     Check for interrupting elements affecting "Search Widgets" SearchField
+    t =    38.99s     Synthesize event
+    t =    39.81s     Wait for com.apple.springboard to idle
+    t =    40.31s Type 'My Widgets' into "Search Widgets" SearchField
+    t =    40.31s     Wait for com.apple.springboard to idle
+    t =    40.32s     Find the "Search Widgets" SearchField
+    t =    40.62s     Check for interrupting elements affecting "Search Widgets" SearchField
+    t =    40.78s     Synthesize event
+    t =    41.29s     Wait for com.apple.springboard to idle
+    t =    43.47s Get all elements bound by index for: Elements matching predicate 'label BEGINSWITH "My Widgets"'
+    t =    43.71s Find the Any (Element at index 2)
+    t =    43.94s Find the Any (Element at index 1)
+    t =    44.10s Find the "My Widgets" Cell
+    t =    44.26s Find the "Search Widgets" SearchField
+    t =    44.99s Requesting snapshot of accessibility hierarchy for app with pid 2520
+    t =    46.70s Requesting snapshot of accessibility hierarchy for app with pid 2520
+    t =    47.03s Tap "My Widgets" Cell
+    t =    47.03s     Wait for com.apple.springboard to idle
+    t =    47.04s     Find the "My Widgets" Cell
+    t =    47.24s     Check for interrupting elements affecting "My Widgets" Cell
+    t =    47.40s     Synthesize event
+    t =    48.76s     Wait for com.apple.springboard to idle
+    t =    51.38s Find the Application 'com.apple.springboard'
+    t =    51.48s Get all elements bound by index for: Elements matching predicate 'label == "Flip Card Tutor"'
+    t =    51.60s Find the StaticText (Element at index 0)
+    t =    51.69s Find the "Flip Card Tutor" StaticText
+    t =    51.82s Find the "Flip Card Tutor" StaticText
+    t =    51.94s Get all elements bound by index for: Elements matching predicate 'label == "Flip Card Tutor"'
+    t =    52.06s Find the StaticText (Element at index 0)
+    t =    52.17s Find the "Flip Card Tutor" StaticText
+    t =    52.28s Find the "Flip Card Tutor" StaticText
+    t =    52.40s Get all elements bound by index for: Elements matching predicate 'label == "Flip Card Tutor"'
+    t =    52.50s Find the StaticText (Element at index 0)
+    t =    52.65s Find the "Flip Card Tutor" StaticText
+    t =    52.92s Find the "Flip Card Tutor" StaticText
+    t =    53.18s Get all elements bound by index for: Elements matching predicate 'label == "Flip Card Tutor"'
+    t =    53.31s Find the StaticText (Element at index 0)
+    t =    53.94s Find the "Flip Card Tutor" StaticText
+    t =    54.14s Find the "Flip Card Tutor" StaticText
+    t =    54.27s Get all elements bound by index for: Elements matching predicate 'label == "Flip Card Tutor"'
+    t =    54.42s Find the StaticText (Element at index 0)
+    t =    54.54s Find the "Flip Card Tutor" StaticText
+    t =    54.68s Find the "Flip Card Tutor" StaticText
+    t =    54.80s Get all elements bound by index for: Elements matching predicate 'label == "Flip Card Tutor"'
+    t =    54.93s Find the StaticText (Element at index 0)
+    t =    55.09s Find the "Flip Card Tutor" StaticText
+    t =    55.22s Find the "Flip Card Tutor" StaticText
+    t =    55.39s Get all elements bound by index for: Elements matching predicate 'label == "Flip Card Tutor"'
+    t =    55.55s Find the StaticText (Element at index 0)
+    t =    55.69s Find the "Flip Card Tutor" StaticText
+    t =    55.83s Find the "Flip Card Tutor" StaticText
+    t =    55.96s Get all elements bound by index for: Elements matching predicate 'label == "Flip Card Tutor"'
+    t =    56.09s Find the StaticText (Element at index 0)
+    t =    56.23s Find the "Flip Card Tutor" StaticText
+    t =    56.37s Find the "Flip Card Tutor" StaticText
+    t =    56.50s Get all elements bound by index for: Elements matching predicate 'label == "Flip Card Tutor"'
+    t =    56.62s Find the StaticText (Element at index 0)
+    t =    56.74s Find the "Flip Card Tutor" StaticText
+    t =    56.86s Find the "Flip Card Tutor" StaticText
+    t =    56.98s Get all elements bound by index for: Elements matching predicate 'label == "Flip Card Tutor"'
+    t =    57.09s Find the StaticText (Element at index 0)
+    t =    57.22s Find the "Flip Card Tutor" StaticText
+    t =    57.34s Find the "Flip Card Tutor" StaticText
+    t =    57.85s Get all elements bound by index for: Elements matching predicate 'label == "Flip Card Tutor"'
+    t =    57.97s Find the StaticText (Element at index 0)
+    t =    58.05s Find the "Flip Card Tutor" StaticText
+    t =    58.14s Find the "Flip Card Tutor" StaticText
+    t =    58.21s Get all elements bound by index for: Elements matching predicate 'label == "Flip Card Tutor"'
+    t =    58.31s Find the StaticText (Element at index 0)
+    t =    58.39s Find the "Flip Card Tutor" StaticText
+    t =    58.47s Find the "Flip Card Tutor" StaticText
+    t =    58.56s Requesting snapshot of accessibility hierarchy for app with pid 2520
+    t =    59.92s Requesting snapshot of accessibility hierarchy for app with pid 2520
+    t =    60.14s Get all elements bound by index for: Elements matching predicate 'label == "Flip Card Tutor"'
+    t =    60.25s Find the StaticText (Element at index 0)
+    t =    60.39s Find the "Flip Card Tutor" StaticText
+    t =    60.49s Find the "Flip Card Tutor" StaticText
+    t =    61.06s Waiting 12.0s for Button (First Match) to exist
+    t =    62.13s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    62.13s         Checking existence of `Button (First Match)`
+    t =    62.52s Tap Button (First Match)
+    t =    62.52s     Wait for com.apple.springboard to idle
+    t =    62.52s     Find the Button (First Match)
+    t =    62.74s     Check for interrupting elements affecting " Add Widget" Button
+    t =    62.85s     Synthesize event
+    t =    65.28s     Wait for com.apple.springboard to idle
+    t =    67.98s Checking existence of `"Done" Button`
+    t =    68.16s Tap "Done" Button
+    t =    68.16s     Wait for com.apple.springboard to idle
+    t =    68.21s     Find the "Done" Button
+    t =    68.35s     Check for interrupting elements affecting "Done" Button
+    t =    68.51s     Synthesize event
+    t =    69.10s     Wait for com.apple.springboard to idle
+    t =    74.71s Waiting 12.0s for Button (First Match) to exist
+    t =    75.75s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    75.75s         Checking existence of `Button (First Match)`
+    t =    76.13s         Capturing element debug description
+    t =    76.73s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    76.74s         Checking existence of `Button (First Match)`
+    t =    76.91s         Capturing element debug description
+    t =    77.73s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    77.73s         Checking existence of `Button (First Match)`
+    t =    77.88s         Capturing element debug description
+    t =    78.72s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    78.72s         Checking existence of `Button (First Match)`
+    t =    78.93s         Capturing element debug description
+    t =    79.78s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    79.78s         Checking existence of `Button (First Match)`
+    t =    80.05s         Capturing element debug description
+    t =    80.75s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    80.75s         Checking existence of `Button (First Match)`
+    t =    81.15s Waiting 12.0s for Button (First Match) to exist
+    t =    82.17s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    82.17s         Checking existence of `Button (First Match)`
+    t =    84.70s Get all elements bound by index for: Elements matching predicate 'label IN {"Flip"}'
+    t =    84.88s Find the Button (Element at index 0)
+    t =    85.19s Tap "Flip" Button
+    t =    85.19s     Wait for com.apple.springboard to idle
+    t =    85.19s     Find the "Flip" Button
+    t =    85.29s     Check for interrupting elements affecting "Flip" Button
+    t =    85.42s     Synthesize event
+    t =    85.83s     Wait for com.apple.springboard to idle
+    t =    85.90s Waiting 12.0s for Button (First Match) to exist
+    t =    86.92s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    86.92s         Checking existence of `Button (First Match)`
+    t =    89.55s Get all elements bound by index for: Elements matching predicate 'label IN {"Again"}'
+    t =    89.70s Find the Button (Element at index 0)
+    t =    89.85s Tap "Again" Button
+    t =    89.85s     Wait for com.apple.springboard to idle
+    t =    89.87s     Find the "Again" Button
+    t =    89.96s     Check for interrupting elements affecting "Again" Button
+    t =    90.07s     Synthesize event
+    t =    90.41s     Wait for com.apple.springboard to idle
+    t =    90.50s Waiting 12.0s for Button (First Match) to exist
+    t =    91.57s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    91.57s         Checking existence of `Button (First Match)`
+    t =    94.16s Get all elements bound by index for: Elements matching predicate 'label IN {"Flip"}'
+    t =    94.27s Find the Button (Element at index 0)
+    t =    94.36s Tap "Flip" Button
+    t =    94.36s     Wait for com.apple.springboard to idle
+    t =    94.36s     Find the "Flip" Button
+    t =    94.46s     Check for interrupting elements affecting "Flip" Button
+    t =    94.53s     Synthesize event
+    t =    94.91s     Wait for com.apple.springboard to idle
+    t =    94.91s Waiting 12.0s for Button (First Match) to exist
+    t =    95.93s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    95.93s         Checking existence of `Button (First Match)`
+    t =    98.52s Get all elements bound by index for: Elements matching predicate 'label IN {"Got it"}'
+    t =    98.65s Find the Button (Element at index 0)
+    t =    98.76s Tap "Got it" Button
+    t =    98.76s     Wait for com.apple.springboard to idle
+    t =    98.77s     Find the "Got it" Button
+    t =    98.85s     Check for interrupting elements affecting "Got it" Button
+    t =    98.94s     Synthesize event
+    t =    99.29s     Wait for com.apple.springboard to idle
+    t =    99.29s Waiting 12.0s for Button (First Match) to exist
+    t =   100.33s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =   100.33s         Checking existence of `Button (First Match)`
+    t =   102.91s Get all elements bound by index for: Elements matching predicate 'label IN {"Flip"}'
+    t =   103.00s Find the Button (Element at index 0)
+    t =   103.08s Tap "Flip" Button
+    t =   103.08s     Wait for com.apple.springboard to idle
+    t =   103.09s     Find the "Flip" Button
+    t =   103.18s     Check for interrupting elements affecting "Flip" Button
+    t =   103.26s     Synthesize event
+    t =   103.60s     Wait for com.apple.springboard to idle
+    t =   103.61s Waiting 12.0s for Button (First Match) to exist
+    t =   104.63s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =   104.64s         Checking existence of `Button (First Match)`
+    t =   107.20s Get all elements bound by index for: Elements matching predicate 'label IN {"Got it"}'
+    t =   107.31s Find the Button (Element at index 0)
+    t =   107.43s Tap "Got it" Button
+    t =   107.43s     Wait for com.apple.springboard to idle
+    t =   107.44s     Find the "Got it" Button
+    t =   107.52s     Check for interrupting elements affecting "Got it" Button
+    t =   107.66s     Synthesize event
+    t =   108.03s     Wait for com.apple.springboard to idle
+    t =   108.04s Waiting 12.0s for Button (First Match) to exist
+    t =   109.10s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =   109.10s         Checking existence of `Button (First Match)`
+    t =   111.68s Get all elements bound by index for: Elements matching predicate 'label IN {"Flip"}'
+    t =   111.77s Find the Button (Element at index 0)
+    t =   111.89s Tap "Flip" Button
+    t =   111.89s     Wait for com.apple.springboard to idle
+    t =   111.90s     Find the "Flip" Button
+    t =   111.99s     Check for interrupting elements affecting "Flip" Button
+    t =   112.09s     Synthesize event
+    t =   112.67s     Wait for com.apple.springboard to idle
+    t =   112.70s Waiting 12.0s for Button (First Match) to exist
+    t =   113.73s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =   113.73s         Checking existence of `Button (First Match)`
+    t =   116.24s Get all elements bound by index for: Elements matching predicate 'label IN {"Got it"}'
+    t =   116.34s Find the Button (Element at index 0)
+    t =   116.42s Tap "Got it" Button
+    t =   116.42s     Wait for com.apple.springboard to idle
+    t =   116.43s     Find the "Got it" Button
+    t =   116.50s     Check for interrupting elements affecting "Got it" Button
+    t =   116.61s     Synthesize event
+    t =   116.95s     Wait for com.apple.springboard to idle
+    t =   116.96s Waiting 12.0s for Button (First Match) to exist
+    t =   117.98s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =   117.99s         Checking existence of `Button (First Match)`
+    t =   120.61s Get all elements bound by index for: Elements matching predicate 'label IN {"Flip"}'
+    t =   120.71s Find the Button (Element at index 0)
+    t =   120.82s Tap "Flip" Button
+    t =   120.82s     Wait for com.apple.springboard to idle
+    t =   120.83s     Find the "Flip" Button
+    t =   120.94s     Check for interrupting elements affecting "Flip" Button
+    t =   121.05s     Synthesize event
+    t =   121.44s     Wait for com.apple.springboard to idle
+    t =   121.46s Waiting 12.0s for Button (First Match) to exist
+    t =   122.47s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =   122.47s         Checking existence of `Button (First Match)`
+    t =   125.09s Get all elements bound by index for: Elements matching predicate 'label IN {"Got it"}'
+    t =   125.25s Find the Button (Element at index 0)
+    t =   125.35s Tap "Got it" Button
+    t =   125.35s     Wait for com.apple.springboard to idle
+    t =   125.36s     Find the "Got it" Button
+    t =   125.47s     Check for interrupting elements affecting "Got it" Button
+    t =   125.59s     Synthesize event
+    t =   125.95s     Wait for com.apple.springboard to idle
+    t =   125.95s Waiting 12.0s for Button (First Match) to exist
+    t =   126.97s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =   126.97s         Checking existence of `Button (First Match)`
+    t =   129.57s Get all elements bound by index for: Elements matching predicate 'label IN {"Flip"}'
+    t =   129.73s Find the Button (Element at index 0)
+    t =   129.89s Tap "Flip" Button
+    t =   129.89s     Wait for com.apple.springboard to idle
+    t =   129.90s     Find the "Flip" Button
+    t =   130.04s     Check for interrupting elements affecting "Flip" Button
+    t =   130.18s     Synthesize event
+    t =   130.56s     Wait for com.apple.springboard to idle
+    t =   130.59s Waiting 12.0s for Button (First Match) to exist
+    t =   131.65s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =   131.65s         Checking existence of `Button (First Match)`
+    t =   134.27s Get all elements bound by index for: Elements matching predicate 'label IN {"Got it"}'
+    t =   134.49s Find the Button (Element at index 0)
+    t =   134.81s Tap "Got it" Button
+    t =   134.81s     Wait for com.apple.springboard to idle
+    t =   134.83s     Find the "Got it" Button
+    t =   134.98s     Check for interrupting elements affecting "Got it" Button
+    t =   135.16s     Synthesize event
+    t =   135.59s     Wait for com.apple.springboard to idle
+    t =   135.63s Waiting 12.0s for Button (First Match) to exist
+    t =   136.67s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =   136.67s         Checking existence of `Button (First Match)`
+    t =   137.31s Tear Down
+Test Case '-[MyWidgetsUITests.FlipCardTutorUITests testSmall]' passed (138.035 seconds).
+Test Suite 'FlipCardTutorUITests' passed at 2027-01-01 11:14:40.622.
+	 Executed 1 test, with 0 failures (0 unexpected) in 138.035 (138.042) seconds
+Test Suite 'HabitGardenUITests' started at 2027-01-01 11:14:40.622.
+Test Case '-[MyWidgetsUITests.HabitGardenUITests testSmall]' started.
+    t =     0.00s Start Test at 2027-01-01 11:14:40.623
+    t =     0.05s Set Up
+    t =     0.05s Open com.habitgarden.app
+    t =     0.05s     Launch com.habitgarden.app
+    t =     0.05s         Terminate com.habitgarden.app:14677
+2027-01-01 11:14:40.939 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:14:40.940 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:14:40.944 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:14:41.722 xcodebuild[13633:47344] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2027-01-01 11:14:41.722 xcodebuild[13633:47344] [MT] IDELaunchParametersSnapshot: no debugger version
+2027-01-01 11:14:41.738 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     2.04s         Setting up automation session
+    t =     9.79s         Wait for com.habitgarden.app to idle
+    t =    14.64s Pressing Home button
+    t =    17.14s Press Application 'com.apple.springboard'[0.50, 0.72] for 2.5 seconds
+    t =    17.14s     Wait for com.apple.springboard to idle
+    t =    17.15s     Find the Application 'com.apple.springboard'
+    t =    17.26s     Check for interrupting elements affecting " " Application
+    t =    17.35s     Synthesize event
+    t =    17.36s         Find the Application 'com.apple.springboard'
+    t =    17.41s         Find the Application 'com.apple.springboard'
+    t =    17.50s         Find the Application 'com.apple.springboard'
+    t =    20.31s     Wait for com.apple.springboard to idle
+    t =    20.32s Waiting 12.0s for "Edit" Button to exist
+    t =    21.36s     Checking `Expect predicate `existsNoRetry == 1` for object "Edit" Button`
+    t =    21.36s         Checking existence of `"Edit" Button`
+    t =    21.47s Tap "Edit" Button
+    t =    21.47s     Wait for com.apple.springboard to idle
+    t =    21.48s     Find the "Edit" Button
+    t =    21.57s     Check for interrupting elements affecting "Edit" Button
+    t =    21.70s     Synthesize event
+    t =    22.32s     Wait for com.apple.springboard to idle
+    t =    23.30s Waiting 12.0s for "Add Widget" Button to exist
+    t =    24.36s     Checking `Expect predicate `existsNoRetry == 1` for object "Add Widget" Button`
+    t =    24.36s         Checking existence of `"Add Widget" Button`
+    t =    24.78s Tap "Add Widget" Button
+    t =    24.78s     Wait for com.apple.springboard to idle
+    t =    24.79s     Find the "Add Widget" Button
+    t =    25.16s     Check for interrupting elements affecting "Add Widget" Button
+    t =    25.32s     Synthesize event
+    t =    25.97s     Wait for com.apple.springboard to idle
+    t =    27.22s Waiting 12.0s for SearchField (First Match) to exist
+    t =    28.23s     Checking `Expect predicate `existsNoRetry == 1` for object SearchField (First Match)`
+    t =    28.23s         Checking existence of `SearchField (First Match)`
+    t =    28.32s Tap SearchField (First Match)
+    t =    28.32s     Wait for com.apple.springboard to idle
+    t =    28.33s     Find the SearchField (First Match)
+    t =    28.43s     Check for interrupting elements affecting "Search Widgets" SearchField
+    t =    28.54s     Synthesize event
+    t =    29.30s     Wait for com.apple.springboard to idle
+    t =    29.68s Type 'My Widgets' into "Search Widgets" SearchField
+    t =    29.68s     Wait for com.apple.springboard to idle
+    t =    29.70s     Find the "Search Widgets" SearchField
+    t =    29.93s     Check for interrupting elements affecting "Search Widgets" SearchField
+    t =    30.04s     Synthesize event
+    t =    30.44s     Wait for com.apple.springboard to idle
+    t =    32.52s Get all elements bound by index for: Elements matching predicate 'label BEGINSWITH "My Widgets"'
+    t =    32.67s Find the Any (Element at index 3)
+    t =    32.81s Find the Any (Element at index 2)
+    t =    32.98s Find the "My Widgets" Cell
+    t =    33.11s Find the "Search Widgets" SearchField
+    t =    33.58s Requesting snapshot of accessibility hierarchy for app with pid 2520
+    t =    35.06s Requesting snapshot of accessibility hierarchy for app with pid 2520
+    t =    35.34s Tap "My Widgets" Cell
+    t =    35.34s     Wait for com.apple.springboard to idle
+    t =    35.35s     Find the "My Widgets" Cell
+    t =    35.48s     Check for interrupting elements affecting "My Widgets" Cell
+    t =    35.58s     Synthesize event
+    t =    36.86s     Wait for com.apple.springboard to idle
+    t =    39.42s Find the Application 'com.apple.springboard'
+    t =    39.53s Get all elements bound by index for: Elements matching predicate 'label == "Habit Garden"'
+    t =    39.65s Swipe left Application 'com.apple.springboard'
+    t =    39.65s     Wait for com.apple.springboard to idle
+    t =    39.66s     Find the Application 'com.apple.springboard'
+    t =    39.74s     Check for interrupting elements affecting " " Application
+    t =    39.85s     Synthesize event
+    t =    40.30s     Wait for com.apple.springboard to idle
+    t =    41.78s Get all elements bound by index for: Elements matching predicate 'label == "Habit Garden"'
+    t =    42.00s Swipe left Application 'com.apple.springboard'
+    t =    42.00s     Wait for com.apple.springboard to idle
+    t =    42.02s     Find the Application 'com.apple.springboard'
+    t =    42.20s     Check for interrupting elements affecting " " Application
+    t =    42.45s     Synthesize event
+    t =    42.93s     Wait for com.apple.springboard to idle
+    t =    44.45s Get all elements bound by index for: Elements matching predicate 'label == "Habit Garden"'
+    t =    44.66s Swipe left Application 'com.apple.springboard'
+    t =    44.66s     Wait for com.apple.springboard to idle
+    t =    44.71s     Find the Application 'com.apple.springboard'
+    t =    44.84s     Check for interrupting elements affecting " " Application
+    t =    45.00s     Synthesize event
+    t =    45.45s     Wait for com.apple.springboard to idle
+    t =    47.00s Get all elements bound by index for: Elements matching predicate 'label == "Habit Garden"'
+    t =    47.12s Swipe left Application 'com.apple.springboard'
+    t =    47.12s     Wait for com.apple.springboard to idle
+    t =    47.13s     Find the Application 'com.apple.springboard'
+    t =    47.21s     Check for interrupting elements affecting " " Application
+    t =    47.34s     Synthesize event
+    t =    47.77s     Wait for com.apple.springboard to idle
+    t =    49.49s Get all elements bound by index for: Elements matching predicate 'label == "Habit Garden"'
+    t =    49.81s Swipe left Application 'com.apple.springboard'
+    t =    49.81s     Wait for com.apple.springboard to idle
+    t =    49.84s     Find the Application 'com.apple.springboard'
+    t =    50.20s     Check for interrupting elements affecting " " Application
+    t =    50.43s     Synthesize event
+    t =    50.91s     Wait for com.apple.springboard to idle
+    t =    52.39s Get all elements bound by index for: Elements matching predicate 'label == "Habit Garden"'
+    t =    52.57s Swipe left Application 'com.apple.springboard'
+    t =    52.58s     Wait for com.apple.springboard to idle
+    t =    52.59s     Find the Application 'com.apple.springboard'
+    t =    52.76s     Check for interrupting elements affecting " " Application
+    t =    52.98s     Synthesize event
+    t =    53.43s     Wait for com.apple.springboard to idle
+    t =    54.91s Get all elements bound by index for: Elements matching predicate 'label == "Habit Garden"'
+    t =    55.17s Swipe left Application 'com.apple.springboard'
+    t =    55.18s     Wait for com.apple.springboard to idle
+    t =    55.19s     Find the Application 'com.apple.springboard'
+    t =    55.39s     Check for interrupting elements affecting " " Application
+    t =    55.57s     Synthesize event
+    t =    56.03s     Wait for com.apple.springboard to idle
+    t =    57.58s Get all elements bound by index for: Elements matching predicate 'label == "Habit Garden"'
+    t =    57.84s Find the StaticText (Element at index 0)
+    t =    58.13s Find the "Habit Garden" StaticText
+    t =    58.42s Find the "Habit Garden" StaticText
+    t =    58.65s Get all elements bound by index for: Elements matching predicate 'label == "Habit Garden"'
+    t =    58.81s Find the StaticText (Element at index 0)
+    t =    59.02s Find the "Habit Garden" StaticText
+    t =    59.23s Find the "Habit Garden" StaticText
+    t =    59.48s Get all elements bound by index for: Elements matching predicate 'label == "Habit Garden"'
+    t =    59.72s Find the StaticText (Element at index 0)
+    t =    59.94s Find the "Habit Garden" StaticText
+    t =    60.14s Find the "Habit Garden" StaticText
+    t =    60.33s Get all elements bound by index for: Elements matching predicate 'label == "Habit Garden"'
+    t =    60.54s Find the StaticText (Element at index 0)
+    t =    60.75s Find the "Habit Garden" StaticText
+    t =    60.98s Find the "Habit Garden" StaticText
+    t =    61.19s Get all elements bound by index for: Elements matching predicate 'label == "Habit Garden"'
+    t =    61.42s Find the StaticText (Element at index 0)
+    t =    61.64s Find the "Habit Garden" StaticText
+    t =    61.85s Find the "Habit Garden" StaticText
+    t =    62.06s Requesting snapshot of accessibility hierarchy for app with pid 2520
+    t =    74.79s Requesting snapshot of accessibility hierarchy for app with pid 2520
+    t =    75.87s Get all elements bound by index for: Elements matching predicate 'label == "Habit Garden"'
+    t =    76.47s Find the StaticText (Element at index 0)
+    t =    76.76s Find the "Habit Garden" StaticText
+    t =    77.13s Find the "Habit Garden" StaticText
+    t =    77.96s Waiting 12.0s for Button (First Match) to exist
+    t =    78.97s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    78.98s         Checking existence of `Button (First Match)`
+    t =    79.70s Tap Button (First Match)
+    t =    79.70s     Wait for com.apple.springboard to idle
+    t =    79.73s     Find the Button (First Match)
+    t =    80.36s     Check for interrupting elements affecting " Add Widget" Button
+    t =    80.62s     Synthesize event
+    t =    84.10s     Wait for com.apple.springboard to idle
+    t =    86.98s Checking existence of `"Done" Button`
+    t =    87.13s Tap "Done" Button
+    t =    87.14s     Wait for com.apple.springboard to idle
+    t =    87.16s     Find the "Done" Button
+    t =    87.35s     Check for interrupting elements affecting "Done" Button
+    t =    87.53s     Synthesize event
+    t =    88.71s     Wait for com.apple.springboard to idle
+    t =    94.16s Waiting 12.0s for Button (First Match) to exist
+    t =    95.19s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    95.19s         Checking existence of `Button (First Match)`
+    t =    98.25s Get all elements bound by index for: Elements matching predicate 'label IN {"Done today"}'
+    t =    98.41s Find the Button (Element at index 0)
+    t =    98.57s Tap "Done today" Button
+    t =    98.57s     Wait for com.apple.springboard to idle
+    t =    98.57s     Find the "Done today" Button
+    t =    98.73s     Check for interrupting elements affecting "Done today" Button
+    t =    98.88s     Synthesize event
+    t =    99.30s     Wait for com.apple.springboard to idle
+    t =    99.31s Waiting 12.0s for Button (First Match) to exist
+    t =   100.32s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =   100.32s         Checking existence of `Button (First Match)`
+    t =   102.96s Get all elements bound by index for: Elements matching predicate 'label IN {"Done for today"}'
+    t =   103.14s Find the Button (Element at index 0)
+    t =   103.31s Tap "Done for today" Button
+    t =   103.31s     Wait for com.apple.springboard to idle
+    t =   103.32s     Find the "Done for today" Button
+    t =   103.44s     Check for interrupting elements affecting "Done for today" Button
+    t =   103.60s     Synthesize event
+    t =   104.03s     Wait for com.apple.springboard to idle
+    t =   104.06s Waiting 12.0s for Button (First Match) to exist
+    t =   105.07s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =   105.08s         Checking existence of `Button (First Match)`
+    t =   105.85s Tear Down
+Test Case '-[MyWidgetsUITests.HabitGardenUITests testSmall]' passed (107.183 seconds).
+Test Suite 'HabitGardenUITests' passed at 2027-01-01 11:16:27.807.
+	 Executed 1 test, with 0 failures (0 unexpected) in 107.183 (107.185) seconds
+Test Suite 'MorningPageUITests' started at 2027-01-01 11:16:27.812.
+Test Case '-[MyWidgetsUITests.MorningPageUITests testSmall]' started.
+    t =     0.00s Start Test at 2027-01-01 11:16:27.813
+    t =     0.15s Set Up
+    t =     0.15s Open com.habitgarden.app
+    t =     0.16s     Launch com.habitgarden.app
+    t =     0.16s         Terminate com.habitgarden.app:17024
+2027-01-01 11:16:28.606 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:16:28.617 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:16:28.648 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:16:29.345 xcodebuild[13633:47344] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2027-01-01 11:16:29.345 xcodebuild[13633:47344] [MT] IDELaunchParametersSnapshot: no debugger version
+2027-01-01 11:16:29.508 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     2.56s         Setting up automation session
+    t =     9.89s         Wait for com.habitgarden.app to idle
+    t =    14.60s Pressing Home button
+    t =    17.30s Press Application 'com.apple.springboard'[0.50, 0.72] for 2.5 seconds
+    t =    17.30s     Wait for com.apple.springboard to idle
+    t =    17.32s     Find the Application 'com.apple.springboard'
+    t =    17.44s     Check for interrupting elements affecting " " Application
+    t =    17.57s     Synthesize event
+    t =    17.58s         Find the Application 'com.apple.springboard'
+    t =    17.66s         Find the Application 'com.apple.springboard'
+    t =    17.73s         Find the Application 'com.apple.springboard'
+    t =    20.57s     Wait for com.apple.springboard to idle
+    t =    20.59s Waiting 12.0s for "Edit" Button to exist
+    t =    21.60s     Checking `Expect predicate `existsNoRetry == 1` for object "Edit" Button`
+    t =    21.60s         Checking existence of `"Edit" Button`
+    t =    21.73s Tap "Edit" Button
+    t =    21.73s     Wait for com.apple.springboard to idle
+    t =    21.74s     Find the "Edit" Button
+    t =    21.83s     Check for interrupting elements affecting "Edit" Button
+    t =    21.94s     Synthesize event
+    t =    22.55s     Wait for com.apple.springboard to idle
+    t =    23.48s Waiting 12.0s for "Add Widget" Button to exist
+    t =    24.50s     Checking `Expect predicate `existsNoRetry == 1` for object "Add Widget" Button`
+    t =    24.50s         Checking existence of `"Add Widget" Button`
+    t =    24.86s Tap "Add Widget" Button
+    t =    24.86s     Wait for com.apple.springboard to idle
+    t =    24.87s     Find the "Add Widget" Button
+    t =    25.23s     Check for interrupting elements affecting "Add Widget" Button
+    t =    25.38s     Synthesize event
+    t =    26.10s     Wait for com.apple.springboard to idle
+    t =    27.28s Waiting 12.0s for SearchField (First Match) to exist
+    t =    28.30s     Checking `Expect predicate `existsNoRetry == 1` for object SearchField (First Match)`
+    t =    28.30s         Checking existence of `SearchField (First Match)`
+    t =    28.39s Tap SearchField (First Match)
+    t =    28.39s     Wait for com.apple.springboard to idle
+    t =    28.40s     Find the SearchField (First Match)
+    t =    28.47s     Check for interrupting elements affecting "Search Widgets" SearchField
+    t =    28.60s     Synthesize event
+    t =    29.26s     Wait for com.apple.springboard to idle
+    t =    29.77s Type 'My Widgets' into "Search Widgets" SearchField
+    t =    29.77s     Wait for com.apple.springboard to idle
+    t =    29.78s     Find the "Search Widgets" SearchField
+    t =    30.03s     Check for interrupting elements affecting "Search Widgets" SearchField
+    t =    30.18s     Synthesize event
+    t =    30.59s     Wait for com.apple.springboard to idle
+    t =    32.60s Get all elements bound by index for: Elements matching predicate 'label BEGINSWITH "My Widgets"'
+    t =    32.74s Find the Any (Element at index 4)
+    t =    32.92s Find the Any (Element at index 3)
+    t =    33.10s Find the "My Widgets" Cell
+    t =    33.26s Find the "Search Widgets" SearchField
+    t =    33.86s Requesting snapshot of accessibility hierarchy for app with pid 2520
+    t =    35.45s Requesting snapshot of accessibility hierarchy for app with pid 2520
+    t =    35.69s Tap "My Widgets" Cell
+    t =    35.69s     Wait for com.apple.springboard to idle
+    t =    35.69s     Find the "My Widgets" Cell
+    t =    35.81s     Check for interrupting elements affecting "My Widgets" Cell
+    t =    35.95s     Synthesize event
+    t =    37.30s     Wait for com.apple.springboard to idle
+    t =    39.91s Find the Application 'com.apple.springboard'
+    t =    40.01s Get all elements bound by index for: Elements matching predicate 'label == "The Morning Page"'
+    t =    40.16s Swipe left Application 'com.apple.springboard'
+    t =    40.16s     Wait for com.apple.springboard to idle
+    t =    40.17s     Find the Application 'com.apple.springboard'
+    t =    40.29s     Check for interrupting elements affecting " " Application
+    t =    40.41s     Synthesize event
+    t =    40.86s     Wait for com.apple.springboard to idle
+    t =    42.34s Get all elements bound by index for: Elements matching predicate 'label == "The Morning Page"'
+    t =    42.52s Swipe left Application 'com.apple.springboard'
+    t =    42.52s     Wait for com.apple.springboard to idle
+    t =    42.53s     Find the Application 'com.apple.springboard'
+    t =    42.66s     Check for interrupting elements affecting " " Application
+    t =    42.80s     Synthesize event
+    t =    43.24s     Wait for com.apple.springboard to idle
+    t =    44.71s Get all elements bound by index for: Elements matching predicate 'label == "The Morning Page"'
+    t =    44.85s Swipe left Application 'com.apple.springboard'
+    t =    44.85s     Wait for com.apple.springboard to idle
+    t =    44.86s     Find the Application 'com.apple.springboard'
+    t =    44.98s     Check for interrupting elements affecting " " Application
+    t =    45.11s     Synthesize event
+    t =    45.54s     Wait for com.apple.springboard to idle
+    t =    47.06s Get all elements bound by index for: Elements matching predicate 'label == "The Morning Page"'
+    t =    47.18s Find the StaticText (Element at index 0)
+    t =    47.30s Find the "The Morning Page" StaticText
+    t =    47.43s Find the "The Morning Page" StaticText
+    t =    47.57s Get all elements bound by index for: Elements matching predicate 'label == "The Morning Page"'
+    t =    47.70s Find the StaticText (Element at index 0)
+    t =    47.84s Find the "The Morning Page" StaticText
+    t =    47.97s Find the "The Morning Page" StaticText
+    t =    48.11s Get all elements bound by index for: Elements matching predicate 'label == "The Morning Page"'
+    t =    48.23s Find the StaticText (Element at index 0)
+    t =    48.35s Find the "The Morning Page" StaticText
+    t =    48.48s Find the "The Morning Page" StaticText
+    t =    48.62s Get all elements bound by index for: Elements matching predicate 'label == "The Morning Page"'
+    t =    48.74s Find the StaticText (Element at index 0)
+    t =    48.87s Find the "The Morning Page" StaticText
+    t =    49.01s Find the "The Morning Page" StaticText
+    t =    49.13s Get all elements bound by index for: Elements matching predicate 'label == "The Morning Page"'
+    t =    49.27s Find the StaticText (Element at index 0)
+    t =    49.40s Find the "The Morning Page" StaticText
+    t =    49.58s Find the "The Morning Page" StaticText
+    t =    49.71s Get all elements bound by index for: Elements matching predicate 'label == "The Morning Page"'
+    t =    49.89s Find the StaticText (Element at index 0)
+    t =    50.09s Find the "The Morning Page" StaticText
+    t =    50.30s Find the "The Morning Page" StaticText
+    t =    50.43s Get all elements bound by index for: Elements matching predicate 'label == "The Morning Page"'
+    t =    50.60s Find the StaticText (Element at index 0)
+    t =    50.77s Find the "The Morning Page" StaticText
+    t =    50.96s Find the "The Morning Page" StaticText
+    t =    51.11s Get all elements bound by index for: Elements matching predicate 'label == "The Morning Page"'
+    t =    51.25s Find the StaticText (Element at index 0)
+    t =    51.42s Find the "The Morning Page" StaticText
+    t =    51.54s Find the "The Morning Page" StaticText
+    t =    51.69s Get all elements bound by index for: Elements matching predicate 'label == "The Morning Page"'
+    t =    51.81s Find the StaticText (Element at index 0)
+    t =    51.95s Find the "The Morning Page" StaticText
+    t =    52.07s Find the "The Morning Page" StaticText
+    t =    52.20s Requesting snapshot of accessibility hierarchy for app with pid 2520
+    t =    53.98s Requesting snapshot of accessibility hierarchy for app with pid 2520
+    t =    54.31s Get all elements bound by index for: Elements matching predicate 'label == "The Morning Page"'
+    t =    54.46s Find the StaticText (Element at index 0)
+    t =    54.58s Find the "The Morning Page" StaticText
+    t =    54.75s Find the "The Morning Page" StaticText
+    t =    55.30s Waiting 12.0s for Button (First Match) to exist
+    t =    56.34s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    56.34s         Checking existence of `Button (First Match)`
+    t =    56.62s Tap Button (First Match)
+    t =    56.62s     Wait for com.apple.springboard to idle
+    t =    56.62s     Find the Button (First Match)
+    t =    56.88s     Check for interrupting elements affecting " Add Widget" Button
+    t =    57.05s     Synthesize event
+    t =    59.04s     Wait for com.apple.springboard to idle
+    t =    62.05s Checking existence of `"Done" Button`
+    t =    62.14s Tap "Done" Button
+    t =    62.14s     Wait for com.apple.springboard to idle
+    t =    62.17s     Find the "Done" Button
+    t =    62.28s     Check for interrupting elements affecting "Done" Button
+    t =    62.39s     Synthesize event
+    t =    63.08s     Wait for com.apple.springboard to idle
+    t =    68.73s Waiting 12.0s for Button (First Match) to exist
+    t =    69.80s     Checking `Expect predicate `existsNoRetry == 1` for object Button (First Match)`
+    t =    69.80s         Checking existence of `Button (First Match)`
+    t =    72.70s Get all elements bound by index for: Elements matching predicate 'label IN {"New edition", "Refresh failed. Try again"}'
+    t =    72.88s Find the Button (Element at index 0)
+    t =    73.04s Tap "New edition" Button
+    t =    73.04s     Wait for com.apple.springboard to idle
+    t =    73.05s     Find the "New edition" Button
+    t =    73.17s     Check for interrupting elements affecting "New edition" Button
+    t =    73.33s     Synthesize event
+    t =    73.71s     Wait for com.apple.springboard to idle
+    t =   104.13s Requesting snapshot of accessibility hierarchy for app with pid 2520
+    t =   105.74s Requesting snapshot of accessibility hierarchy for app with pid 2520
+    t =   105.98s Terminate com.habitgarden.app:18424
+2027-01-01 11:18:14.112 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:18:14.113 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:18:14.118 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =   112.06s Get all elements bound by index for: Elements matching predicate 'label IN {"New edition", "Refresh failed. Try again"}'
+    t =   112.23s Find the Button (Element at index 0)
+    t =   112.37s Find the "New edition" Button
+    t =   112.59s Get all elements bound by index for: Descendants matching type Icon
+    t =   112.81s Find the Icon (Element at index 0)
+    t =   112.95s Find the Icon (Element at index 1)
+    t =   113.08s Find the Icon (Element at index 2)
+    t =   113.25s Find the "Maps" Icon
+    t =   113.41s Find the Icon (Element at index 3)
+    t =   113.56s Find the "Calendar" Icon
+    t =   113.70s Find the Icon (Element at index 4)
+    t =   113.83s Find the Icon (Element at index 5)
+    t =   113.94s Find the Icon (Element at index 6)
+    t =   114.06s Find the Icon (Element at index 7)
+    t =   114.17s Find the Icon (Element at index 8)
+    t =   114.33s Find the Icon (Element at index 9)
+    t =   114.47s Find the Icon (Element at index 10)
+    t =   114.62s Find the Icon (Element at index 11)
+    t =   114.79s Find the Icon (Element at index 12)
+    t =   115.00s Find the "My Widgets" Icon
+    t =   115.20s Tap "My Widgets" Icon[0.50, 0.45]
+    t =   115.20s     Wait for com.apple.springboard to idle
+    t =   115.21s     Find the "My Widgets" Icon
+    t =   115.43s     Check for interrupting elements affecting "My Widgets" Icon
+    t =   115.62s     Synthesize event
+    t =   115.66s         Find the "My Widgets" Icon
+    t =   115.81s         Find the "My Widgets" Icon
+    t =   115.97s         Find the "My Widgets" Icon
+    t =   116.46s     Wait for com.apple.springboard to idle
+    t =   116.46s Waiting 60.0s for WebView (First Match) to exist
+    t =   117.47s     Checking `Expect predicate `existsNoRetry == 1` for object WebView (First Match)`
+    t =   117.47s         Checking existence of `WebView (First Match)`
+    t =   123.56s         Capturing element debug description
+    t =   124.55s     Checking `Expect predicate `existsNoRetry == 1` for object WebView (First Match)`
+    t =   124.55s         Checking existence of `WebView (First Match)`
+    t =   124.93s         Capturing element debug description
+    t =   125.62s     Checking `Expect predicate `existsNoRetry == 1` for object WebView (First Match)`
+    t =   125.63s         Checking existence of `WebView (First Match)`
+    t =   126.23s         Capturing element debug description
+    t =   126.54s     Checking `Expect predicate `existsNoRetry == 1` for object WebView (First Match)`
+    t =   126.54s         Checking existence of `WebView (First Match)`
+    t =   126.56s         Capturing element debug description
+    t =   127.52s     Checking `Expect predicate `existsNoRetry == 1` for object WebView (First Match)`
+    t =   127.52s         Checking existence of `WebView (First Match)`
+    t =   127.55s         Capturing element debug description
+    t =   128.47s     Checking `Expect predicate `existsNoRetry == 1` for object WebView (First Match)`
+    t =   128.47s         Checking existence of `WebView (First Match)`
+    t =   128.50s         Capturing element debug description
+    t =   129.54s     Checking `Expect predicate `existsNoRetry == 1` for object WebView (First Match)`
+    t =   129.54s         Checking existence of `WebView (First Match)`
+    t =   129.55s         Capturing element debug description
+    t =   130.47s     Checking `Expect predicate `existsNoRetry == 1` for object WebView (First Match)`
+    t =   130.47s         Checking existence of `WebView (First Match)`
+    t =   130.48s         Capturing element debug description
+    t =   131.51s     Checking `Expect predicate `existsNoRetry == 1` for object WebView (First Match)`
+    t =   131.51s         Checking existence of `WebView (First Match)`
+    t =   131.52s         Capturing element debug description
+    t =   132.49s     Checking `Expect predicate `existsNoRetry == 1` for object WebView (First Match)`
+    t =   132.49s         Checking existence of `WebView (First Match)`
+    t =   132.50s         Capturing element debug description
+    t =   133.54s     Checking `Expect predicate `existsNoRetry == 1` for object WebView (First Match)`
+    t =   133.54s         Checking existence of `WebView (First Match)`
+    t =   133.58s         Capturing element debug description
+    t =   134.53s     Checking `Expect predicate `existsNoRetry == 1` for object WebView (First Match)`
+    t =   134.54s         Checking existence of `WebView (First Match)`
+    t =   144.69s Requesting snapshot of accessibility hierarchy for app with pid 21917
+    t =   145.90s Requesting snapshot of accessibility hierarchy for app with pid 21917
+    t =   146.04s Pressing Home button
+    t =   148.98s Tear Down
+Test Case '-[MyWidgetsUITests.MorningPageUITests testSmall]' passed (149.482 seconds).
+Test Suite 'MorningPageUITests' passed at 2027-01-01 11:18:57.295.
+	 Executed 1 test, with 0 failures (0 unexpected) in 149.482 (149.483) seconds
+Test Suite 'OpenStoryTests' started at 2027-01-01 11:18:57.296.
+Test Case '-[MyWidgetsUITests.OpenStoryTests testTappingAStoryOpensItsSource]' started.
+    t =     0.00s Start Test at 2027-01-01 11:18:57.296
+    t =     0.06s Set Up
+    t =     0.07s Open com.habitgarden.app
+    t =     0.07s     Launch com.habitgarden.app
+    t =     0.07s         Terminate com.habitgarden.app:21917
+2027-01-01 11:18:58.536 xcodebuild[13633:47344] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2027-01-01 11:18:58.536 xcodebuild[13633:47344] [MT] IDELaunchParametersSnapshot: no debugger version
+2027-01-01 11:18:59.222 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =     4.51s         Setting up automation session
+    t =     9.17s         Wait for com.habitgarden.app to idle
+    t =    10.67s Terminate com.habitgarden.app:22666
+2027-01-01 11:19:08.029 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:19:08.031 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:19:08.042 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =    11.70s Open com.habitgarden.app with URL morningpage://open?u=https://www.iana.org/help/example-domains?a%3D1%26b%3D2
+    t =    11.71s     Launch com.habitgarden.app
+2027-01-01 11:19:09.014 xcodebuild[13633:47344] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2027-01-01 11:19:09.014 xcodebuild[13633:47344] [MT] IDELaunchParametersSnapshot: no debugger version
+2027-01-01 11:19:09.024 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =    12.93s         Setting up automation session
+    t =    18.24s         Wait for com.habitgarden.app to idle
+    t =    19.98s Waiting 40.0s for StaticText (First Match) to exist
+    t =    21.00s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    21.01s         Checking existence of `StaticText (First Match)`
+    t =    22.93s         Capturing element debug description
+    t =    23.00s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    23.00s         Checking existence of `StaticText (First Match)`
+    t =    27.22s         Capturing element debug description
+    t =    28.07s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    28.07s         Checking existence of `StaticText (First Match)`
+    t =    29.72s         Capturing element debug description
+    t =    30.03s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    30.04s         Checking existence of `StaticText (First Match)`
+    t =    37.10s Open com.habitgarden.app with URL morningpage://open?u=https://example.com/
+    t =    37.10s     Launch com.habitgarden.app
+2027-01-01 11:19:34.454 xcodebuild[13633:47344] [MT] IDELaunchParametersSnapshot: debugger version lookup failed for path '<nil>': noURL
+2027-01-01 11:19:34.454 xcodebuild[13633:47344] [MT] IDELaunchParametersSnapshot: no debugger version
+2027-01-01 11:19:35.200 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:19:35.611 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:19:35.747 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:19:36.164 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+    t =    40.34s         Setting up automation session
+    t =    46.13s         Wait for com.habitgarden.app to idle
+    t =    47.98s Waiting 40.0s for StaticText (First Match) to exist
+    t =    49.02s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    49.02s         Checking existence of `StaticText (First Match)`
+    t =    49.26s         Capturing element debug description
+    t =    49.98s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    49.98s         Checking existence of `StaticText (First Match)`
+    t =    50.07s         Capturing element debug description
+    t =    51.00s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    51.00s         Checking existence of `StaticText (First Match)`
+    t =    51.11s         Capturing element debug description
+    t =    51.98s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    51.98s         Checking existence of `StaticText (First Match)`
+    t =    52.26s         Capturing element debug description
+    t =    53.01s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    53.02s         Checking existence of `StaticText (First Match)`
+    t =    54.76s Tear Down
+Test Case '-[MyWidgetsUITests.OpenStoryTests testTappingAStoryOpensItsSource]' passed (56.090 seconds).
+Test Suite 'OpenStoryTests' passed at 2027-01-01 11:19:53.386.
+	 Executed 1 test, with 0 failures (0 unexpected) in 56.090 (56.091) seconds
+Test Suite 'MyWidgetsUITests.xctest' passed at 2027-01-01 11:19:53.387.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 450.791 (450.808) seconds
+Test Suite 'Selected tests' passed at 2027-01-01 11:19:53.387.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 450.791 (450.809) seconds
+2027-01-01 11:19:54.083 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:19:54.091 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:19:54.102 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:19:54.320 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:19:54.321 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:19:54.340 xcodebuild[13633:47344] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:19:54.969 xcodebuild[13633:47344] [MT] IDETestOperationsObserverDebug: 470.523 elapsed -- Testing started completed.
+2027-01-01 11:19:54.969 xcodebuild[13633:47344] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2027-01-01 11:19:54.969 xcodebuild[13633:47344] [MT] IDETestOperationsObserverDebug: 470.523 sec, +470.523 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/iPhoneWidgets/iPhoneWidgets/build/Logs/Test/Test-MyWidgets-2027.01.01_11-12-04-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

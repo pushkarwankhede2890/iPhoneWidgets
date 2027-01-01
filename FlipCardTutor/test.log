@@ -1,0 +1,56 @@
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project MyWidgets.xcodeproj -scheme MyWidgets -destination id=F852F897-E237-4900-A00E-504F5C61EED1 -derivedDataPath build "-only-testing:FlipCardTutorTests"
+
+2027-01-01 11:10:30.024 xcodebuild[11788:39370] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+Test Suite 'All tests' started at 2027-01-01 11:10:57.044.
+Test Suite 'FlipCardTutorTests.xctest' started at 2027-01-01 11:10:57.047.
+Test Suite 'DrawTests' started at 2027-01-01 11:10:57.047.
+Test Case '-[FlipCardTutorTests.DrawTests testDrawCards]' started.
+2027-01-01 11:10:57.642275+0000 MyWidgets[12961:44862] [XPCErrors] non-launching port is incompatible with service identifier "com.apple.PointerUI.pointeruid.default-service"
+Test Case '-[FlipCardTutorTests.DrawTests testDrawCards]' passed (36.749 seconds).
+Test Suite 'DrawTests' passed at 2027-01-01 11:11:33.808.
+	 Executed 1 test, with 0 failures (0 unexpected) in 36.749 (36.761) seconds
+Test Suite 'TutorTests' started at 2027-01-01 11:11:33.813.
+Test Case '-[FlipCardTutorTests.TutorTests testAIWordsReplaceOnlyUntouchedStarters]' started.
+Test Case '-[FlipCardTutorTests.TutorTests testAIWordsReplaceOnlyUntouchedStarters]' passed (0.014 seconds).
+Test Case '-[FlipCardTutorTests.TutorTests testButtons]' started.
+Test Case '-[FlipCardTutorTests.TutorTests testButtons]' passed (0.002 seconds).
+Test Case '-[FlipCardTutorTests.TutorTests testDayNumbers]' started.
+Test Case '-[FlipCardTutorTests.TutorTests testDayNumbers]' passed (0.014 seconds).
+Test Case '-[FlipCardTutorTests.TutorTests testDays]' started.
+Test Case '-[FlipCardTutorTests.TutorTests testDays]' passed (0.001 seconds).
+Test Case '-[FlipCardTutorTests.TutorTests testHarderWordsReplaceEasyOnesAfterAnUpdate]' started.
+Test Case '-[FlipCardTutorTests.TutorTests testHarderWordsReplaceEasyOnesAfterAnUpdate]' passed (0.050 seconds).
+Test Case '-[FlipCardTutorTests.TutorTests testNeverRepeatsAndLevelStopsAtTen]' started.
+Test Case '-[FlipCardTutorTests.TutorTests testNeverRepeatsAndLevelStopsAtTen]' passed (0.005 seconds).
+Test Case '-[FlipCardTutorTests.TutorTests testProblemsAreExplained]' started.
+Test Case '-[FlipCardTutorTests.TutorTests testProblemsAreExplained]' passed (0.003 seconds).
+Test Case '-[FlipCardTutorTests.TutorTests testReplies]' started.
+Test Case '-[FlipCardTutorTests.TutorTests testReplies]' passed (0.027 seconds).
+Test Case '-[FlipCardTutorTests.TutorTests testReview]' started.
+Test Case '-[FlipCardTutorTests.TutorTests testReview]' passed (0.002 seconds).
+Test Case '-[FlipCardTutorTests.TutorTests testSavingKeepsEverything]' started.
+Test Case '-[FlipCardTutorTests.TutorTests testSavingKeepsEverything]' passed (0.004 seconds).
+Test Case '-[FlipCardTutorTests.TutorTests testStarters]' started.
+Test Case '-[FlipCardTutorTests.TutorTests testStarters]' passed (0.003 seconds).
+Test Case '-[FlipCardTutorTests.TutorTests testStreak]' started.
+Test Case '-[FlipCardTutorTests.TutorTests testStreak]' passed (0.003 seconds).
+Test Suite 'TutorTests' passed at 2027-01-01 11:11:33.955.
+	 Executed 12 tests, with 0 failures (0 unexpected) in 0.128 (0.142) seconds
+Test Suite 'FlipCardTutorTests.xctest' passed at 2027-01-01 11:11:33.955.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 36.877 (36.908) seconds
+Test Suite 'All tests' passed at 2027-01-01 11:11:33.956.
+	 Executed 13 tests, with 0 failures (0 unexpected) in 36.877 (36.912) seconds
+2027-01-01 11:11:36.358 xcodebuild[11788:39370] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:11:36.390 xcodebuild[11788:39370] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:11:36.457 xcodebuild[11788:39370] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:11:36.960 xcodebuild[11788:39370] [MT] IDETestOperationsObserverDebug: 67.750 elapsed -- Testing started completed.
+2027-01-01 11:11:36.960 xcodebuild[11788:39370] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2027-01-01 11:11:36.960 xcodebuild[11788:39370] [MT] IDETestOperationsObserverDebug: 67.750 sec, +67.750 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/iPhoneWidgets/iPhoneWidgets/build/Logs/Test/Test-MyWidgets-2027.01.01_11-10-28-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started

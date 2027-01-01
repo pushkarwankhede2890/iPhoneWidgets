@@ -1,0 +1,57 @@
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project MyWidgets.xcodeproj -scheme MyWidgets -destination id=F852F897-E237-4900-A00E-504F5C61EED1 -derivedDataPath build "-only-testing:MorningPageTests"
+
+2027-01-01 11:06:50.562 xcodebuild[10357:35250] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:07:06.274783+0000 MyWidgets[10763:37812] [General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+Test Suite 'All tests' started at 2027-01-01 11:07:09.548.
+Test Suite 'MorningPageTests.xctest' started at 2027-01-01 11:07:09.549.
+Test Suite 'MorningPageTests' started at 2027-01-01 11:07:09.549.
+Test Case '-[MorningPageTests.MorningPageTests testAIProblemsAreExplained]' started.
+Test Case '-[MorningPageTests.MorningPageTests testAIProblemsAreExplained]' passed (0.011 seconds).
+Test Case '-[MorningPageTests.MorningPageTests testAITitles]' started.
+Test Case '-[MorningPageTests.MorningPageTests testAITitles]' passed (0.013 seconds).
+Test Case '-[MorningPageTests.MorningPageTests testDrawPages]' started.
+2027-01-01 11:07:09.792219+0000 MyWidgets[10763:36604] [XPCErrors] non-launching port is incompatible with service identifier "com.apple.PointerUI.pointeruid.default-service"
+2027-01-01 11:07:09.845701+0000 MyWidgets[10763:37817] [General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+Test Case '-[MorningPageTests.MorningPageTests testDrawPages]' passed (9.475 seconds).
+Test Case '-[MorningPageTests.MorningPageTests testGoogleNewsHeadline]' started.
+Test Case '-[MorningPageTests.MorningPageTests testGoogleNewsHeadline]' passed (0.013 seconds).
+Test Case '-[MorningPageTests.MorningPageTests testKeyPicksProvider]' started.
+Test Case '-[MorningPageTests.MorningPageTests testKeyPicksProvider]' passed (0.001 seconds).
+Test Case '-[MorningPageTests.MorningPageTests testLiveFeeds]' started.
+Test Case '-[MorningPageTests.MorningPageTests testLiveFeeds]' passed (1.499 seconds).
+Test Case '-[MorningPageTests.MorningPageTests testPagesWrap]' started.
+Test Case '-[MorningPageTests.MorningPageTests testPagesWrap]' passed (0.001 seconds).
+Test Case '-[MorningPageTests.MorningPageTests testRefreshBringsNewStories]' started.
+Test Case '-[MorningPageTests.MorningPageTests testRefreshBringsNewStories]' passed (0.003 seconds).
+Test Case '-[MorningPageTests.MorningPageTests testReplies]' started.
+Test Case '-[MorningPageTests.MorningPageTests testReplies]' passed (0.012 seconds).
+Test Case '-[MorningPageTests.MorningPageTests testRSS]' started.
+Test Case '-[MorningPageTests.MorningPageTests testRSS]' passed (0.003 seconds).
+Test Case '-[MorningPageTests.MorningPageTests testSixOClock]' started.
+Test Case '-[MorningPageTests.MorningPageTests testSixOClock]' passed (0.001 seconds).
+Test Case '-[MorningPageTests.MorningPageTests testStampAndDateline]' started.
+Test Case '-[MorningPageTests.MorningPageTests testStampAndDateline]' passed (0.004 seconds).
+Test Case '-[MorningPageTests.MorningPageTests testTappedStoryAlwaysWins]' started.
+Test Case '-[MorningPageTests.MorningPageTests testTappedStoryAlwaysWins]' passed (0.003 seconds).
+Test Case '-[MorningPageTests.MorningPageTests testWhenAnEditionIsDue]' started.
+Test Case '-[MorningPageTests.MorningPageTests testWhenAnEditionIsDue]' passed (0.001 seconds).
+Test Suite 'MorningPageTests' passed at 2027-01-01 11:07:20.645.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 11.039 (11.095) seconds
+Test Suite 'MorningPageTests.xctest' passed at 2027-01-01 11:07:20.645.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 11.039 (11.096) seconds
+Test Suite 'All tests' passed at 2027-01-01 11:07:20.664.
+	 Executed 14 tests, with 0 failures (0 unexpected) in 11.039 (11.115) seconds
+2027-01-01 11:07:21.313 xcodebuild[10357:35250] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:07:21.315 xcodebuild[10357:35250] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:07:21.319 xcodebuild[10357:35250] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2027-01-01 11:07:22.019 xcodebuild[10357:35250] [MT] IDETestOperationsObserverDebug: 31.799 elapsed -- Testing started completed.
+2027-01-01 11:07:22.019 xcodebuild[10357:35250] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2027-01-01 11:07:22.019 xcodebuild[10357:35250] [MT] IDETestOperationsObserverDebug: 31.799 sec, +31.799 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/iPhoneWidgets/iPhoneWidgets/build/Logs/Test/Test-MyWidgets-2027.01.01_11-06-49-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
