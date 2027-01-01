@@ -34,7 +34,7 @@ final class DrawTests: XCTestCase {
         review.startReview()
         let states: [(String, CardEntry)] = [
             ("0-front", CardEntry(date: now, tutor: study(6))),
-            ("1-back", CardEntry(date: now, tutor: study(6) { $0.flip("Meticulous") })),
+            ("1-back", CardEntry(date: now, tutor: study(1) { $0.flip("Meticulous") })),
             ("2-third", CardEntry(date: now, tutor: study(8) { gotIt(&$0); gotIt(&$0) })),
             ("3-long-back", CardEntry(date: now, tutor: study(10) { t in for _ in 0..<4 { gotIt(&t) }; t.flip("Quintessential") })),
             ("4-starter", CardEntry(date: now, tutor: starter, hasKey: false)),

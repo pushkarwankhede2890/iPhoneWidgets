@@ -21,7 +21,12 @@ struct Tutor: Codable, Equatable {
     static let perDay = 5
     static let topLevel = 10
 
+    /// Goes up when the words themselves change, as when they were made harder.
+    static let currentWordSet = 2
+
     private(set) var level = 1
+    /// Nil in progress saved before word sets had numbers. Must stay optional, or that progress could not be read.
+    private(set) var wordSet: Int?
     /// Every word ever learned. The one reviewed longest ago comes first.
     private(set) var learned: [Card] = []
     private(set) var streakCount = 0
@@ -68,6 +73,20 @@ struct Tutor: Codable, Equatable {
             card.filler = true
             queue.append(card)
         }
+    }
+
+    /// After an update with new words: swaps the ones still to learn. Level, streak and learned words stay. True if any were swapped.
+    mutating func refreshWords(from starters: [[Card]]) -> Bool {
+        guard wordSet != Self.currentWordSet else { return false }
+        wordSet = Self.currentWordSet
+        guard let today = day, !queue.isEmpty else { return false }
+        let finished = done
+        queue = []
+        day = nil
+        deal(on: today, from: starters)
+        queue = Array(queue.prefix(Self.perDay - finished.count))
+        done = finished
+        return true
     }
 
     /// How many words the AI should still write for today.

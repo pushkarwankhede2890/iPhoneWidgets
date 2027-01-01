@@ -9,7 +9,7 @@ Small, medium and large need iOS 17.
 ## How it works
 
 - **Again** sends the card to the back of the queue. **Got it** marks the word as learned, and it is never dealt again.
-- Finishing all five adds a day to your streak and moves you up one level, from 1 to 10. Skipping a whole day resets the streak, not the level.
+- Finishing all five adds a day to your streak and moves you up one level, from 1 to 10. Words start at medium (B2) and reach very difficult (C2) at level 8. Skipping a whole day resets the streak, not the level.
 - New words come after midnight. Words you did not finish come back first, and new ones make it up to five.
 - **Review** goes through five learned words, starting with those you have not seen for longest. It does not change your level or streak.
 - Every Flip Card Tutor widget shows the same cards. Small has one **Flip** button, which becomes ↻ (Again) and **Got it** once the card is turned.

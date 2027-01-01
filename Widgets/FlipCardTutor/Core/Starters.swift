@@ -1,6 +1,6 @@
 import Foundation
 
-/// Built-in words, five for each level. Used when there is no AI key or the AI cannot be reached.
+/// Built-in words, five for each level, from medium (B2) to difficult (C2). Used when there is no AI key or the AI cannot be reached.
 enum Starters {
     static let levels: [[Card]] = stride(from: 0, to: cards.count, by: Tutor.perDay).map {
         Array(cards[$0..<min($0 + Tutor.perDay, cards.count)])
@@ -13,31 +13,6 @@ enum Starters {
 
     /// word | how to say it | meaning | Hindi | example | synonyms
     private static let list = """
-    Repair|rih-PAIR|To fix something broken|मरम्मत करना|He will repair my phone by Friday.|fix, mend
-    Invite|in-VYTE|To ask someone to come|आमंत्रित करना|Let’s invite them for dinner.|ask, welcome
-    Quiet|KWY-uht|With very little noise|शांत|Find a quiet place to take the call.|silent, calm
-    Choose|CHOOZ|To pick the one you want|चुनना|You can choose any seat you like.|pick, select
-    Proud|PROWD|Pleased with what someone did|गर्व महसूस करने वाला|I’m so proud of you for trying.|pleased, satisfied
-    Polite|puh-LYTE|Showing good manners|विनम्र|She was polite even when upset.|courteous, respectful
-    Delay|dih-LAY|To make something late|देर करना|Rain may delay our flight.|postpone, hold up
-    Improve|im-PROOV|To get better, or make better|सुधारना|My English will improve with practice.|enhance, get better
-    Avoid|uh-VOYD|To stay away from something|से बचना|I avoid coffee after 5 PM.|dodge, keep away from
-    Curious|KYOOR-ee-uhs|Wanting to know more|जिज्ञासु|I’m curious, how did you do it?|interested, inquisitive
-    Confident|KON-fih-duhnt|Sure of yourself|आत्मविश्वासी|You sounded confident in the meeting.|self-assured, certain
-    Convince|kuhn-VINSS|To make someone believe or agree|यकीन दिलाना|It took me an hour to convince him.|persuade, win over
-    Reliable|rih-LY-uh-buhl|Able to be trusted|भरोसेमंद|We need a reliable internet connection.|dependable, trustworthy
-    Hesitate|HEZ-ih-tayt|To pause because you are unsure|हिचकिचाना|Don’t hesitate to call me.|pause, waver
-    Suggest|suhg-JEST|To offer an idea|सुझाव देना|Can you suggest a good restaurant?|propose, recommend
-    Clarify|KLAIR-ih-fy|To make something clearer|स्पष्ट करना|Could you clarify the last point?|explain, spell out
-    Priority|pry-OR-ih-tee|The thing that must come first|प्राथमिकता|Finishing this report is my priority.|main concern, first thing
-    Efficient|ih-FISH-uhnt|Working well without waste|कुशल|The new process is far more efficient.|productive, effective
-    Grateful|GRAYT-fuhl|Feeling thankful|आभारी|I’m grateful for your help today.|thankful, appreciative
-    Overwhelmed|oh-ver-WELMD|Having too much to handle|काम के बोझ से परेशान|I felt overwhelmed in my first week.|overloaded, swamped
-    Negotiate|nih-GOH-shee-ayt|To talk until both sides agree|समझौते की बातचीत करना|You can negotiate your salary.|bargain, discuss terms
-    Reluctant|rih-LUK-tuhnt|Not really wanting to do it|अनिच्छुक|He was reluctant to share the news.|unwilling, hesitant
-    Adapt|uh-DAPT|To change to suit something new|अनुकूल बनना|It takes time to adapt to a new city.|adjust, get used to
-    Acknowledge|ak-NOL-ij|To accept that something is true|स्वीकार करना|Let me first acknowledge my mistake.|admit, recognise
-    Consistent|kuhn-SIS-tuhnt|Staying the same over time|एक-समान, नियमित|Consistent practice beats long study.|steady, regular
     Meticulous|muh-TIK-yuh-luhs|Very careful about small details|बहुत बारीकी से काम करने वाला|She is meticulous about checking bills.|thorough, precise, careful
     Articulate|ar-TIK-yuh-luht|Able to express ideas clearly|स्पष्ट बोलने वाला|He is articulate, even under pressure.|eloquent, well-spoken
     Resilient|rih-ZIL-yuhnt|Quick to recover from difficulty|मुश्किल से जल्दी उबरने वाला|Small businesses had to be resilient.|tough, hardy
@@ -58,6 +33,31 @@ enum Starters {
     Astute|uh-STOOT|Quick to judge a situation well|चतुर, समझदार|That was an astute business decision.|shrewd, sharp, clever
     Contentious|kuhn-TEN-shuhs|Likely to cause an argument|विवादास्पद|Pay is always a contentious topic.|controversial, disputed
     Juxtapose|JUK-stuh-pohz|To put side by side to compare|तुलना के लिए साथ रखना|The photos juxtapose old and new Delhi.|contrast, set side by side
+    Alleviate|uh-LEE-vee-ayt|To make pain or a problem lighter|राहत देना, कम करना|This balm will alleviate the pain.|ease, relieve, lessen
+    Fastidious|fa-STID-ee-uhs|Very hard to please about details|हर बारीकी पर अड़ने वाला|He is fastidious about his desk.|fussy, particular
+    Vindicate|VIN-dih-kayt|To prove that someone was right|सही साबित करना|The results vindicate our decision.|justify, clear
+    Complacent|kuhm-PLAY-suhnt|Too satisfied to keep trying|आत्मसंतुष्ट|We can’t get complacent after one win.|smug, self-satisfied
+    Precarious|prih-KAIR-ee-uhs|Not safe, likely to go wrong|डाँवाडोल, अनिश्चित|His job is in a precarious position.|unstable, shaky, risky
+    Corroborate|kuh-ROB-uh-rayt|To support a claim with proof|पुष्टि करना|Two witnesses corroborate her story.|confirm, back up
+    Conundrum|kuh-NUN-druhm|A confusing, difficult problem|पेचीदा समस्या|Where to invest is a real conundrum.|puzzle, dilemma
+    Impeccable|im-PEK-uh-buhl|Without any fault|त्रुटिहीन, बेदाग|Her timing was impeccable.|flawless, perfect
+    Placate|PLAY-kayt|To make an angry person calm|मनाना, शांत करना|A refund may placate the customer.|soothe, appease, pacify
+    Volatile|VOL-uh-tyle|Likely to change suddenly|अस्थिर|The stock market is volatile this week.|unstable, changeable
+    Capitulate|kuh-PICH-uh-layt|To stop resisting and give in|हार मान लेना|They won’t capitulate on the price.|surrender, give in, yield
+    Superfluous|soo-PUR-floo-uhs|More than is needed|अनावश्यक, फ़ालतू|Please cut every superfluous slide.|unnecessary, excess
+    Disparage|dih-SPAIR-ij|To speak of as having little worth|नीचा दिखाना|Never disparage a former employer.|belittle, run down
+    Insidious|in-SID-ee-uhs|Harmful in a slow, hidden way|चुपचाप नुकसान करने वाला|Debt can be an insidious trap.|stealthy, sneaky
+    Taciturn|TASS-ih-turn|Saying very little|अल्पभाषी, कम बोलने वाला|My uncle is taciturn until tea arrives.|reserved, quiet
+    Ameliorate|uh-MEEL-yuh-rayt|To make a bad situation better|हालत सुधारना|A flyover may ameliorate the traffic.|improve, ease
+    Recalcitrant|rih-KAL-sih-truhnt|Stubbornly refusing to obey|ज़िद्दी, अड़ियल|Even recalcitrant clients paid on time.|defiant, stubborn
+    Ephemeral|ih-FEM-er-uhl|Lasting a very short time|क्षणिक|Online fame is often ephemeral.|fleeting, short-lived
+    Equivocate|ih-KWIV-uh-kayt|To avoid giving a clear answer|गोलमोल बात करना|Don’t equivocate, just say yes or no.|hedge, dodge
+    Sagacious|suh-GAY-shuhs|Wise, with good judgement|दूरदर्शी, बुद्धिमान|My grandmother gave sagacious advice.|wise, shrewd
+    Garrulous|GAIR-uh-luhs|Talking too much about small things|बातूनी|Our garrulous driver never stopped.|talkative, chatty
+    Vociferous|voh-SIF-er-uhs|Loud and forceful in opinion|ज़ोर-शोर से बोलने वाला|He is a vociferous critic of the plan.|outspoken, loud
+    Intransigent|in-TRAN-sih-juhnt|Refusing to change your position|समझौता न करने वाला|The union stayed intransigent on pay.|unyielding, inflexible
+    Pernicious|per-NISH-uhs|Very harmful, often unnoticed|घातक, हानिकारक|Gossip has a pernicious effect on teams.|harmful, damaging
+    Capricious|kuh-PRISH-uhs|Changing mood or mind suddenly|मनमौजी|The weather in the hills is capricious.|fickle, erratic
     Perspicacious|pur-spih-KAY-shuhs|Quick to notice and understand|तीक्ष्ण समझ वाला|A perspicacious editor spotted the flaw.|insightful, perceptive
     Equanimity|ek-wuh-NIM-ih-tee|Calmness in a hard situation|समभाव, धैर्य|She took the bad news with equanimity.|composure, calm
     Obfuscate|OB-fuh-skayt|To make hard to understand|जानबूझकर उलझाना|Don’t obfuscate the facts with jargon.|confuse, obscure

@@ -66,6 +66,7 @@ actor Classroom {
         let today = Day.number(now)
         // Built-in words go down first, so a slow AI never leaves an empty card.
         await Store.update {
+            if $0.refreshWords(from: Starters.levels) { Store.askedAt = .distantPast }
             guard $0.needsDeal(on: today) else { return }
             $0.deal(on: today, from: Starters.levels)
             Store.askedAt = .distantPast

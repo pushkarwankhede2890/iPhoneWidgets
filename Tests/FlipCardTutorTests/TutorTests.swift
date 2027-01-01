@@ -70,7 +70,7 @@ final class TutorTests: XCTestCase {
         XCTAssertTrue(t.queue.isEmpty)
         XCTAssertFalse(t.isFinished)
         XCTAssertEqual(t.wanted, 5)
-        t.fill(with: cards("Borrow", "REPAIR ", "New", "new"))
+        t.fill(with: cards("Borrow", "METICULOUS ", "New", "new"))
         XCTAssertEqual(t.queue.map(\.word), ["Borrow", "New"], "learned words and doubles are dropped")
     }
 
@@ -117,12 +117,35 @@ final class TutorTests: XCTestCase {
         XCTAssertEqual(try JSONDecoder().decode(Tutor.self, from: JSONEncoder().encode(t)), t)
     }
 
+    func testHarderWordsReplaceEasyOnesAfterAnUpdate() throws {
+        var t = Tutor()
+        t.deal(on: 100, from: [cards("a", "b", "c", "d", "e")])
+        t.gotIt("a", on: 100)
+        t.flip("b")
+        XCTAssertNil(try JSONDecoder().decode(Tutor.self, from: JSONEncoder().encode(t)).wordSet, "old progress can be read")
+        XCTAssertTrue(t.refreshWords(from: Starters.levels))
+        XCTAssertEqual(t.queue.map(\.word), Starters.levels[0].prefix(4).map(\.word))
+        XCTAssertEqual(t.learned.map(\.word), ["a"])
+        XCTAssertEqual(t.wanted, 4, "the AI may still replace them")
+        XCTAssertFalse(t.flipped)
+        XCTAssertFalse(t.needsDeal(on: 100))
+        let after = t
+        XCTAssertFalse(t.refreshWords(from: Starters.levels), "only once")
+        XCTAssertEqual(t, after)
+        var done = Tutor()
+        done.deal(on: 100, from: [cards("a", "b", "c", "d", "e")])
+        finish(&done, on: 100)
+        XCTAssertFalse(done.refreshWords(from: Starters.levels))
+        XCTAssertTrue(done.isFinished, "a finished day stays finished")
+    }
+
     func testStarters() {
         XCTAssertEqual(Starters.levels.map(\.count), Array(repeating: 5, count: 10))
         let all = Starters.levels.flatMap { $0 }
         XCTAssertEqual(Set(all.map(\.id)).count, 50)
         for c in all {
             XCTAssertLessThanOrEqual(c.meaning.count, 38, c.word)
+            XCTAssertLessThanOrEqual(c.hindi.count, 28, c.word)
             XCTAssertLessThanOrEqual(c.example.count, 46, c.word)
             XCTAssertTrue((2...3).contains(c.synonyms.count), c.word)
         }

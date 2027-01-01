@@ -132,9 +132,11 @@ enum Teacher {
             You write English vocabulary flashcards for one adult Hindi speaker in India who wants to speak English \
             confidently in everyday conversation and at work. The cards are shown on a small phone widget.
             Levels run from 1 to 10:
-            1-2: simple words used every day (CEFR A2). 3-4: common conversation and office words (B1).
-            5-6: professional and expressive words (B2). 7-8: precise, persuasive words (C1).
-            9-10: sophisticated words an articulate speaker really uses (C2).
+            1-3: medium, expressive words such as candid, mitigate, tenacious (CEFR B2 to C1).
+            4-7: difficult, precise words such as corroborate, precarious, superfluous (C1).
+            8-10: very difficult, sophisticated words such as equivocate, sagacious, intransigent (C2).
+            The learner already speaks fair English and finds easy words a waste of time. Even at level 1, never use a word \
+            most office workers in India already know, such as improve, polite, confident, efficient or priority.
             For each card:
             - word: one English word, or a common phrase of two or three words at most 18 characters long. Capitalise the first letter.
             - say: a simple respelling with the stressed part in capitals, like muh-TIK-yuh-luhs. No phonetic alphabet.
@@ -142,7 +144,7 @@ enum Teacher {
             - hindi: the natural Hindi meaning in Devanagari, at most 28 characters.
             - example: something a person would really say, using the word in the same sense, at most 45 characters.
             - synonyms: two or three short ones that fit the same sense.
-            Mix verbs, adjectives, nouns and phrases, on different topics. Prefer words that are useful in speech over rare ones.
+            Mix verbs, adjectives, nouns and phrases, on different topics. Choose challenging words that educated people still use in speech or serious writing, not obsolete ones.
             """
         // More than needed, in case some repeat or do not fit.
         var request = "Write \(count + 3) cards for level \(level)."
