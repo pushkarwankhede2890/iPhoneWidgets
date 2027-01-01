@@ -1,0 +1,135 @@
+# One app that holds all three widgets, because a free Apple ID allows only three sideloaded apps.
+# Each widget is built from its own folder in Widgets/ as a separate extension with its own storage.
+name: MyWidgets
+options:
+  bundleIdPrefix: com.habitgarden
+  deploymentTarget: { iOS: "17.0" }
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "2"
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  MyWidgets:
+    type: application
+    platform: iOS
+    sources: [App, Widgets/MorningPage/Shared]
+    dependencies:
+      - target: HabitGardenWidget
+      - target: MorningPageWidget
+      - target: FlipCardTutorWidget
+    settings:
+      # Habit Garden's own ids, here and on its widget: this installs as an update to it, which keeps the plant.
+      base: { PRODUCT_BUNDLE_IDENTIFIER: com.habitgarden.app }
+    info:
+      path: Generated/App.plist
+      properties:
+        CFBundleDisplayName: My Widgets
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        CFBundleURLTypes:
+          - CFBundleURLName: com.habitgarden.app
+            CFBundleURLSchemes: [morningpage]
+  HabitGardenWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Widgets/HabitGarden/Core
+      - path: Widgets/HabitGarden/Widget
+        excludes: [Info.plist]
+    settings:
+      base: { PRODUCT_BUNDLE_IDENTIFIER: com.habitgarden.app.widget }
+    info:
+      path: Generated/HabitGardenWidget.plist
+      properties:
+        CFBundleDisplayName: Habit Garden
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+  MorningPageWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Widgets/MorningPage/Core
+      - Widgets/MorningPage/Shared
+      - path: Widgets/MorningPage/Widget
+        excludes: [Info.plist]
+    settings:
+      base: { PRODUCT_BUNDLE_IDENTIFIER: com.habitgarden.app.morningpage }
+    info:
+      path: Generated/MorningPageWidget.plist
+      properties:
+        CFBundleDisplayName: Morning Page
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+  FlipCardTutorWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Widgets/FlipCardTutor/Core
+      - path: Widgets/FlipCardTutor/Widget
+        excludes: [Info.plist]
+    settings:
+      base: { PRODUCT_BUNDLE_IDENTIFIER: com.habitgarden.app.flipcardtutor }
+    info:
+      path: Generated/FlipCardTutorWidget.plist
+      properties:
+        CFBundleDisplayName: Flip Card Tutor
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+  HabitGardenTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - Tests/HabitGardenTests
+      - Widgets/HabitGarden/Core
+      - path: Widgets/HabitGarden/Widget
+        excludes: [HabitGardenWidget.swift, Info.plist]
+    dependencies:
+      - target: MyWidgets
+    settings:
+      base: { GENERATE_INFOPLIST_FILE: "YES" }
+  MorningPageTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - Tests/MorningPageTests
+      - Widgets/MorningPage/Core
+      - Widgets/MorningPage/Shared
+      - path: Widgets/MorningPage/Widget
+        excludes: [MorningPageWidget.swift, Info.plist]
+    dependencies:
+      - target: MyWidgets
+    settings:
+      base: { GENERATE_INFOPLIST_FILE: "YES" }
+  FlipCardTutorTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - Tests/FlipCardTutorTests
+      - Widgets/FlipCardTutor/Core
+      - path: Widgets/FlipCardTutor/Widget
+        excludes: [FlipCardTutorWidget.swift, Info.plist]
+    dependencies:
+      - target: MyWidgets
+    settings:
+      base: { GENERATE_INFOPLIST_FILE: "YES" }
+  MyWidgetsUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [Tests/UITests]
+    dependencies:
+      - target: MyWidgets
+    settings:
+      base: { GENERATE_INFOPLIST_FILE: "YES" }
+schemes:
+  MyWidgets:
+    build: { targets: { MyWidgets: all } }
+    test: { targets: [HabitGardenTests, MorningPageTests, FlipCardTutorTests, MyWidgetsUITests] }

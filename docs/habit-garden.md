@@ -4,7 +4,7 @@ An iPhone widget for one habit, "Read 10 pages". Tap **Done today** each day and
 
 Small, medium and large need iOS 17. Extra large needs iOS 27.
 
-![Every size, drawn in a browser](preview/preview.png)
+![Every size, drawn in a browser](previews/habit-garden/preview.png)
 
 ## How it works
 
@@ -16,11 +16,8 @@ Small, medium and large need iOS 17. Extra large needs iOS 27.
 - Extra large dates each milestone: the day it was reached, or the day it will be if you miss none.
 - Every Habit Garden widget shows the same plant. The days are kept on the iPhone, and deleting the app deletes them.
 
-## Install from Windows
+## Install
 
-1. Every push to `main` that changes this folder compiles the app on a GitHub Mac.
-2. When the run finishes, download `HabitGarden.ipa` from the `habit-garden-results` branch. The pictures there show every size as iOS draws it.
-3. Install it with Sideloadly, as described for [The Morning Page](../MorningPage/README.md). It is a separate app, so both can be installed.
-4. Open Habit Garden once, then add the widget from the Home Screen.
+It is part of the My Widgets app: see [Install from Windows](../README.md#install-from-windows).
 
-To change the habit, the number of days or when it droops, edit the top of `Core/Garden.swift`.
+To change the habit, the number of days or when it droops, edit the top of `Widgets/HabitGarden/Core/Garden.swift`.

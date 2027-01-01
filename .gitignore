@@ -1,0 +1,11 @@
+# Made by XcodeGen from project.yml
+*.xcodeproj
+Generated/
+
+# Build output
+build/
+out/
+Payload/
+*.ipa
+
+.DS_Store

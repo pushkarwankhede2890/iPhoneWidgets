@@ -1,0 +1,85 @@
+name: CI
+# Everything runs on ONE standard Mac, to stay inside GitHub's free plan (about 190 Mac minutes a month).
+# Never use xcode-27-xlarge here: larger machines are always paid.
+# Home Screen taps run only when the commit message contains [taps], or when started by hand.
+# They use the small size of each widget. Every size is a choice when starting by hand.
+on:
+  push:
+    branches: [main]
+    paths: [App/**, Widgets/**, Tests/**, project.yml, .github/workflows/ci.yml]
+  workflow_dispatch:
+    inputs:
+      every_size: { description: Tap every size of every widget (slow), type: boolean, default: false }
+permissions: { contents: write }
+concurrency: { group: my-widgets, cancel-in-progress: true }
+defaults:
+  run: { shell: bash }
+jobs:
+  build-and-test:
+    runs-on: xcode-27
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare
+        run: mkdir -p out && (which xcodegen || brew install xcodegen) && xcodegen generate
+      - name: Build the iPhone app without signing (Sideloadly signs it)
+        id: ipa
+        timeout-minutes: 10
+        run: |
+          set -o pipefail
+          xcodebuild build -project MyWidgets.xcodeproj -scheme MyWidgets \
+            -configuration Release -destination 'generic/platform=iOS' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO 2>&1 | tee out/ipa.log | tail -30
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/MyWidgets.app Payload/
+          for w in HabitGarden MorningPage FlipCardTutor; do test -d Payload/MyWidgets.app/PlugIns/${w}Widget.appex; done
+          zip -qry out/MyWidgets.ipa Payload
+      - name: Test each widget and draw every size
+        id: unit
+        timeout-minutes: 20
+        run: |
+          set -o pipefail
+          ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys,re; d=json.load(sys.stdin)['devices']; a=[x for k in sorted(d) if 'iOS' in k for x in d[k] if re.fullmatch(r'iPhone \d+( Pro)?', x['name'])]; print(a[-1]['udid'])")
+          echo "ID=$ID" >> "$GITHUB_ENV"
+          xcrun simctl boot "$ID" || true
+          xcodebuild build-for-testing -project MyWidgets.xcodeproj -scheme MyWidgets \
+            -destination "id=$ID" -derivedDataPath build CODE_SIGN_IDENTITY=- 2>&1 | tee out/test-build.log | tail -15
+          xcrun simctl bootstatus "$ID" -b
+          failed=0
+          for w in HabitGarden MorningPage FlipCardTutor; do
+            mkdir -p "out/$w"
+            TEST_RUNNER_SHOTS_DIR="$PWD/out/$w" xcodebuild test-without-building -project MyWidgets.xcodeproj -scheme MyWidgets \
+              -destination "id=$ID" -derivedDataPath build -only-testing:${w}Tests 2>&1 | tee "out/$w/test.log" | tail -20 || failed=1
+          done
+          exit $failed
+      - name: Use the widgets on a real Home Screen
+        id: taps
+        if: steps.unit.outcome == 'success' && (github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[taps]'))
+        timeout-minutes: 45
+        env: { EVERY_SIZE: "${{ inputs.every_size }}" }
+        run: |
+          set -o pipefail
+          mkdir -p out/home-screen
+          U=MyWidgetsUITests
+          only=(-only-testing:$U/OpenStoryTests -only-testing:$U/HabitGardenUITests/testSmall
+                -only-testing:$U/MorningPageUITests/testSmall -only-testing:$U/FlipCardTutorUITests/testSmall)
+          if [ "$EVERY_SIZE" = true ]; then only=(-only-testing:$U); fi
+          run() {
+            xcrun simctl bootstatus "$ID" -b
+            TEST_RUNNER_SHOTS_DIR="$PWD/out/home-screen" xcodebuild test-without-building -project MyWidgets.xcodeproj -scheme MyWidgets \
+              -destination "id=$ID" -derivedDataPath build "${only[@]}" 2>&1 | tee out/home-screen/test.log | tail -40
+          }
+          # The Mac sometimes loses sight of its simulators for a moment. Only then is a second try fair.
+          run || { grep -q "Unable to find a device" out/home-screen/test.log && sleep 20 && run; }
+      # Keeps the latest log, pictures and app file on the my-widgets-results branch.
+      - name: Save the results
+        if: always()
+        env: { TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p out && cd out
+          echo "commit=${{ github.sha }} ipa=${{ steps.ipa.outcome }} unit=${{ steps.unit.outcome }} taps=${{ steps.taps.outcome }}" | tee status.txt
+          git init -q -b my-widgets-results
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "Results for ${{ github.sha }}"
+          git push -qf "https://x-access-token:$TOKEN@github.com/${{ github.repository }}.git" my-widgets-results

@@ -1,5 +1,0 @@
-*.xcodeproj
-App/Info.plist
-Widget/Info.plist
-build/
-.DS_Store
